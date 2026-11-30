@@ -1,16 +1,17 @@
 {
- "as_of": "2026-11-27",
+ "as_of": "2026-11-30",
  "lookback_days": 7,
  "parties": {
   "LAB": {
-   "n_polls": 4,
-   "up": 1,
-   "down": 2,
+   "n_polls": 6,
+   "up": 2,
+   "down": 3,
    "same": 1,
-   "mean_change": -0.518,
+   "mean_change": -0.427,
    "p": 1.0,
    "flag": false,
    "firms": [
+    "bmg",
     "deltapoll",
     "moreincommon",
     "survation",
@@ -20,14 +21,15 @@
    "sentence": null
   },
   "CON": {
-   "n_polls": 4,
-   "up": 1,
-   "down": 2,
+   "n_polls": 6,
+   "up": 2,
+   "down": 3,
    "same": 1,
-   "mean_change": -0.017,
+   "mean_change": 0.062,
    "p": 1.0,
    "flag": false,
    "firms": [
+    "bmg",
     "deltapoll",
     "moreincommon",
     "survation",
@@ -37,14 +39,15 @@
    "sentence": null
   },
   "REF": {
-   "n_polls": 4,
+   "n_polls": 6,
    "up": 2,
-   "down": 1,
-   "same": 1,
-   "mean_change": 0.411,
+   "down": 2,
+   "same": 2,
+   "mean_change": -0.03,
    "p": 1.0,
    "flag": false,
    "firms": [
+    "bmg",
     "deltapoll",
     "moreincommon",
     "survation",
@@ -54,14 +57,15 @@
    "sentence": null
   },
   "LD": {
-   "n_polls": 4,
-   "up": 1,
+   "n_polls": 6,
+   "up": 2,
    "down": 1,
-   "same": 2,
-   "mean_change": -0.097,
+   "same": 3,
+   "mean_change": 0.027,
    "p": 1.0,
    "flag": false,
    "firms": [
+    "bmg",
     "deltapoll",
     "moreincommon",
     "survation",
@@ -71,14 +75,15 @@
    "sentence": null
   },
   "GRN": {
-   "n_polls": 4,
+   "n_polls": 6,
    "up": 1,
    "down": 0,
-   "same": 3,
-   "mean_change": 0.204,
+   "same": 5,
+   "mean_change": 0.277,
    "p": 1.0,
    "flag": false,
    "firms": [
+    "bmg",
     "deltapoll",
     "moreincommon",
     "survation",
