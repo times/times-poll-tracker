@@ -1,13 +1,13 @@
 {
- "as_of": "2026-11-30",
+ "as_of": "2026-12-01",
  "lookback_days": 7,
  "parties": {
   "LAB": {
-   "n_polls": 6,
-   "up": 2,
-   "down": 3,
-   "same": 1,
-   "mean_change": -0.427,
+   "n_polls": 7,
+   "up": 3,
+   "down": 2,
+   "same": 2,
+   "mean_change": 0.09,
    "p": 1.0,
    "flag": false,
    "firms": [
@@ -21,11 +21,11 @@
    "sentence": null
   },
   "CON": {
-   "n_polls": 6,
+   "n_polls": 7,
    "up": 2,
-   "down": 3,
-   "same": 1,
-   "mean_change": 0.062,
+   "down": 2,
+   "same": 3,
+   "mean_change": 0.098,
    "p": 1.0,
    "flag": false,
    "firms": [
@@ -39,12 +39,12 @@
    "sentence": null
   },
   "REF": {
-   "n_polls": 6,
-   "up": 2,
-   "down": 2,
-   "same": 2,
-   "mean_change": -0.03,
-   "p": 1.0,
+   "n_polls": 7,
+   "up": 1,
+   "down": 3,
+   "same": 3,
+   "mean_change": -0.412,
+   "p": 0.625,
    "flag": false,
    "firms": [
     "bmg",
@@ -57,11 +57,11 @@
    "sentence": null
   },
   "LD": {
-   "n_polls": 6,
+   "n_polls": 7,
    "up": 2,
    "down": 1,
-   "same": 3,
-   "mean_change": 0.027,
+   "same": 4,
+   "mean_change": 0.131,
    "p": 1.0,
    "flag": false,
    "firms": [
@@ -75,11 +75,11 @@
    "sentence": null
   },
   "GRN": {
-   "n_polls": 6,
-   "up": 1,
+   "n_polls": 7,
+   "up": 0,
    "down": 0,
-   "same": 5,
-   "mean_change": 0.277,
+   "same": 7,
+   "mean_change": 0.101,
    "p": 1.0,
    "flag": false,
    "firms": [
