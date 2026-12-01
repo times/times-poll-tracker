@@ -3,11 +3,11 @@
  "lookback_days": 7,
  "parties": {
   "LAB": {
-   "n_polls": 7,
+   "n_polls": 6,
    "up": 3,
    "down": 2,
-   "same": 2,
-   "mean_change": 0.09,
+   "same": 1,
+   "mean_change": 0.105,
    "p": 1.0,
    "flag": false,
    "firms": [
@@ -21,11 +21,11 @@
    "sentence": null
   },
   "CON": {
-   "n_polls": 7,
+   "n_polls": 6,
    "up": 2,
    "down": 2,
-   "same": 3,
-   "mean_change": 0.098,
+   "same": 2,
+   "mean_change": 0.115,
    "p": 1.0,
    "flag": false,
    "firms": [
@@ -39,11 +39,11 @@
    "sentence": null
   },
   "REF": {
-   "n_polls": 7,
+   "n_polls": 6,
    "up": 1,
    "down": 3,
-   "same": 3,
-   "mean_change": -0.412,
+   "same": 2,
+   "mean_change": -0.48,
    "p": 0.625,
    "flag": false,
    "firms": [
@@ -57,11 +57,11 @@
    "sentence": null
   },
   "LD": {
-   "n_polls": 7,
+   "n_polls": 6,
    "up": 2,
    "down": 1,
-   "same": 4,
-   "mean_change": 0.131,
+   "same": 3,
+   "mean_change": 0.153,
    "p": 1.0,
    "flag": false,
    "firms": [
@@ -75,11 +75,11 @@
    "sentence": null
   },
   "GRN": {
-   "n_polls": 7,
+   "n_polls": 6,
    "up": 0,
    "down": 0,
-   "same": 7,
-   "mean_change": 0.101,
+   "same": 6,
+   "mean_change": 0.118,
    "p": 1.0,
    "flag": false,
    "firms": [

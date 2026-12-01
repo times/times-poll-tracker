@@ -55,7 +55,12 @@ def process(mod, meta):
         if old["poll"]["tables_url"] != d["poll"]["tables_url"] and older and not newer:
             print(f"  = {pid}: kept the updated file, skipped {meta['url'].split('/')[-1]}")
             return "skipped"
-        if old["poll"]["tables_url"] != d["poll"]["tables_url"] and newer and not older:
+        if (old["poll"].get("extraction_status") == "headline_only"
+                and d["poll"].get("extraction_status") != "headline_only"):
+            # a stand-in from YouGov's tracker download: the full tables replace it (its headline won't match
+            # exactly, because the tracker folds Restore Britain and Your Party into Other)
+            print(f"  = {pid}: full tables replace the headline-only figures from the tracker download")
+        elif old["poll"]["tables_url"] != d["poll"]["tables_url"] and newer and not older:
             d["poll"]["notes"] = ((d["poll"]["notes"] or "") + f" Supersedes {old['poll']['tables_url']}.").strip()
         elif old["poll"]["tables_url"] != d["poll"]["tables_url"]:
             same = ({h["party_code"]: round(h["pct_from_tables"], 1) for h in old["headline"]} ==
