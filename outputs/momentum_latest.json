@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-01",
+ "as_of": "2026-12-03",
  "lookback_days": 7,
  "parties": {
   "LAB": {
@@ -7,7 +7,7 @@
    "up": 3,
    "down": 2,
    "same": 1,
-   "mean_change": 0.105,
+   "mean_change": 0.496,
    "p": 1.0,
    "flag": false,
    "firms": [
@@ -25,7 +25,7 @@
    "up": 2,
    "down": 2,
    "same": 2,
-   "mean_change": 0.115,
+   "mean_change": -0.086,
    "p": 1.0,
    "flag": false,
    "firms": [
@@ -43,7 +43,7 @@
    "up": 1,
    "down": 3,
    "same": 2,
-   "mean_change": -0.48,
+   "mean_change": -0.525,
    "p": 0.625,
    "flag": false,
    "firms": [
@@ -79,7 +79,7 @@
    "up": 0,
    "down": 0,
    "same": 6,
-   "mean_change": 0.118,
+   "mean_change": 0.168,
    "p": 1.0,
    "flag": false,
    "firms": [
