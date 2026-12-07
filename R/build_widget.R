@@ -20,20 +20,21 @@ PAGES <- list(
   "leans_block.html" = c("leans.html", "How each pollster leans"),
   "undecided_block.html" = c("undecided.html", "Undecided voters"))
 
-for (src in names(PAGES)) {
+build_page <- function(page, src) {
   f <- file.path(W, src)
-  if (!file.exists(f)) next
-  raw <- readBin(f, "raw", file.info(f)$size)
+  if (!file.exists(f)) return(invisible())
+  raw <- read_file_raw(f)
   if (any(raw > as.raw(127))) {
-    lines <- strsplit(rawToChar(raw), "\n", fixed = TRUE)[[1]]
-    bad <- which(vapply(lines, function(l) any(charToRaw(l) > as.raw(127)), TRUE))
-    stop(src, ": non-ASCII characters on line(s) ", paste(head(bad, 10), collapse = ", "))
+    bad <- str_split_1(rawToChar(raw), "\n") %>%
+      map_lgl(~ any(charToRaw(.x) > as.raw(127))) %>%
+      which()
+    stop(src, ": non-ASCII characters on line(s) ", str_c(head(bad, 10), collapse = ", "))
   }
-  block <- rawToChar(raw)
-  dest <- PAGES[[src]][1]; title <- PAGES[[src]][2]
-  page <- paste0("<!doctype html>\n<html lang=\"en-GB\">\n<head>\n<meta charset=\"utf-8\">\n",
-                 "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>", title, "</title>\n",
-                 "<style>body{margin:0;padding:16px;background:#fff}</style>\n</head>\n<body>\n", block, "\n</body>\n</html>\n")
-  write_text(page, file.path(W, dest))
-  cat(sprintf("widget/%s built from %s; ASCII-only\n", dest, src))
+  str_c("<!doctype html>\n<html lang=\"en-GB\">\n<head>\n<meta charset=\"utf-8\">\n",
+        "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>", page[2], "</title>\n",
+        "<style>body{margin:0;padding:16px;background:#fff}</style>\n</head>\n<body>\n", rawToChar(raw), "\n</body>\n</html>\n") %>%
+    write_text(file.path(W, page[1]))
+  cat(sprintf("widget/%s built from %s; ASCII-only\n", page[1], src))
 }
+
+iwalk(PAGES, build_page)

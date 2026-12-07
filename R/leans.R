@@ -9,34 +9,38 @@
 source("R/common.R")
 
 main <- function() {
-  he <- read_chr(outp("average_house_effects.csv"))
-  lean <- num(he$lean); sd <- num(he$lean_sd)
-  as_of <- he$as_of[nrow(he)]
-  end <- as.Date(as_of)
-  inp <- read_chr(outp("average_inputs.csv"))
-  inp <- inp[inp$included == "True", ]
-  ids <- unique(he$pollster_id)
-  ids <- ids[order(crank(firm_name(ids)))]
-  firms <- list()
-  for (f in ids) {
-    i <- which(he$pollster_id == f)
-    leans <- setNames(lapply(i, function(j) list(lean = pyround(lean[j], 1), margin = pyround(1.96 * sd[j], 1),
-                                                 clear = abs(lean[j]) > 1.96 * sd[j])), he$party[i])
-    mine <- inp$fieldwork_end[inp$pollster_id == f]
-    firms[[length(firms) + 1]] <- list(
-      id = f, name = unname(firm_name(f)),
-      polls_12m = sum(as.numeric(end - as.Date(mine)) <= 365),
-      last_poll = if (length(mine)) max(mine) else NULL, leans = leans)
-  }
-  out <- list(updated = now_utc(), as_of = as_of, parties = widget_parties_json(), firms = firms)
-  write_json_py(out, outp("leans.json"))
-  big <- NULL
-  for (f in firms) for (k in names(f$leans)) {
-    v <- f$leans[[k]]
-    if (v$clear && (is.null(big) || abs(v$lean) > abs(big$lean))) big <- list(name = f$name, party = k, lean = v$lean)
-  }
+  he <- read_chr(outp("average_house_effects.csv")) %>%
+    mutate(lean = num(lean), margin = 1.96 * num(lean_sd))
+  as_of <- last(he$as_of)
+  polls <- read_chr(outp("average_inputs.csv")) %>%
+    filter(included == "True") %>%
+    group_by(pollster_id) %>%
+    summarise(polls_12m = sum(as.numeric(as.Date(as_of) - as.Date(fieldwork_end)) <= 365),
+              last_poll = max(fieldwork_end))
+
+  firms <- he %>%
+    distinct(pollster_id) %>%
+    mutate(name = firm_name(pollster_id)) %>%
+    arrange(name) %>%
+    left_join(polls, by = "pollster_id") %>%
+    pmap(function(pollster_id, name, polls_12m, last_poll) {
+      mine <- he %>% filter(pollster_id == !!pollster_id)
+      list(id = pollster_id, name = name, polls_12m = coalesce(polls_12m, 0L), last_poll = last_poll,
+           leans = pmap(list(mine$lean, mine$margin), function(lean, margin)
+             list(lean = round_to(lean, 1), margin = round_to(margin, 1), clear = abs(lean) > margin)) %>%
+             set_names(mine$party))
+    })
+  list(updated = now_utc(), as_of = as_of, parties = widget_parties_json(), firms = firms) %>%
+    save_json(outp("leans.json"))
+
+  biggest <- he %>%
+    filter(abs(lean) > margin) %>%
+    mutate(name = firm_name(pollster_id), lean = round_to(lean, 1)) %>%
+    left_join(tibble(name = map_chr(firms, "name"), order = seq_along(firms)), by = "name") %>%
+    arrange(desc(abs(lean)), order) %>%
+    slice_head(n = 1)
   cat(sprintf("leans.json: %d pollsters as of %s; biggest clear lean: %s\n", length(firms), as_of,
-              if (is.null(big)) "None" else sprintf("('%s', '%s', %s)", big$name, big$party, pyfloat(big$lean))))
+              if (!nrow(biggest)) "None" else sprintf("('%s', '%s', %s)", biggest$name, biggest$party, num_str(biggest$lean))))
 }
 
 if (sys.nframe() == 0) main()

@@ -18,29 +18,31 @@ COLUMNS <- c(
 VALID_STATUS <- c("include", "include_provisional", "include_when_active", "list_only", "inactive")
 VALID_PROMPT <- c("first_screen", "second_screen", "not_named", "unknown")
 
-# one value as text, as Python's str() writes it; lists joined with ' ; '
+# one value as text (NULL -> "", TRUE -> "True", 2.0 -> "2.0"); lists joined with ' ; '
 flat <- function(v) {
   one <- function(x) if (is.null(x)) "" else if (is.logical(x)) (if (x) "True" else "False") else
-    if (is.double(x)) pyfloat(x) else as.character(x)
-  if (is.list(v)) return(paste(vapply(v, one, ""), collapse = " ; "))
-  one(v)
+    if (is.double(x)) num_str(x) else as.character(x)
+  if (is.list(v)) str_c(map_chr(v, one), collapse = " ; ") else one(v)
+}
+
+check_pollster <- function(p) {
+  pid <- p$pollster_id
+  if (!isTRUE(p$proposed_status %in% VALID_STATUS)) stop(pid, ": bad proposed_status")
+  for (k in c("restore_britain_prompt", "your_party_prompt")) {
+    if (!is.null(p[[k]]) && !(p[[k]] %in% VALID_PROMPT)) stop(pid, ": bad ", k)
+  }
 }
 
 main <- function() {
-  reg <- read_json_file(SRC)
-  ids <- character(0)
-  rows <- lapply(reg$pollsters, function(p) {
-    pid <- p$pollster_id
-    if (pid %in% ids) stop("duplicate pollster_id ", pid)
-    ids <<- c(ids, pid)
-    if (!isTRUE(p$proposed_status %in% VALID_STATUS)) stop(pid, ": bad proposed_status")
-    for (k in c("restore_britain_prompt", "your_party_prompt")) {
-      if (!is.null(p[[k]]) && !(p[[k]] %in% VALID_PROMPT)) stop(pid, ": bad ", k)
-    }
-    setNames(lapply(COLUMNS, function(c) flat(p[[c]])), COLUMNS)
-  })
-  write_pycsv(rbindlist(rows), OUT)
-  cat(sprintf("wrote %d pollsters to registry/pollsters.csv\n", length(rows)))
+  pollsters <- read_json_file(SRC)$pollsters
+  ids <- map_chr(pollsters, "pollster_id")
+  if (anyDuplicated(ids)) stop("duplicate pollster_id ", ids[duplicated(ids)][1])
+  walk(pollsters, check_pollster)
+  pollsters %>%
+    map(function(p) map(set_names(COLUMNS), ~ flat(p[[.x]]))) %>%
+    bind_rows() %>%
+    save_csv(OUT)
+  cat(sprintf("wrote %d pollsters to registry/pollsters.csv\n", length(pollsters)))
 }
 
 if (sys.nframe() == 0) main()

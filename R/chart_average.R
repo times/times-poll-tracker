@@ -6,30 +6,30 @@ source("R/common.R")
 suppressPackageStartupMessages(library(ggplot2))
 invisible(Sys.setlocale("LC_TIME", "C"))   # English month names
 
-P <- data.frame(code = c("LAB", "CON", "REF", "LD", "GRN"),
-                name = c("Labour", "Conservative", "Reform UK", "Lib Dem", "Green"),
-                col = c("#E4003B", "#4093B2", "#12B6CF", "#FAA61A", "#02A95B"), stringsAsFactors = FALSE)
+P <- tibble(code = c("LAB", "CON", "REF", "LD", "GRN"),
+            name = c("Labour", "Conservative", "Reform UK", "Lib Dem", "Green"),
+            col = c("#E4003B", "#4093B2", "#12B6CF", "#FAA61A", "#02A95B"))
 FROM <- as.Date("2024-08-09")   # first post-election poll (BMG)
 
-avg <- read_chr(outp("average_daily.csv"))
-avg <- avg[avg$party %in% P$code & avg$date >= iso(FROM), ]
-avg$date <- as.Date(avg$date); avg$share <- num(avg$share); avg$sd <- num(avg$sd)
-inp <- read_chr(outp("average_inputs.csv"))
-inp <- inp[inp$included == "True" & inp$fieldwork_end >= iso(FROM), ]
+avg <- read_chr(outp("average_daily.csv")) %>%
+  filter(party %in% P$code, date >= iso(FROM)) %>%
+  mutate(date = as.Date(date), share = num(share), sd = num(sd))
+inp <- read_chr(outp("average_inputs.csv")) %>%
+  filter(included == "True", fieldwork_end >= iso(FROM))
 last <- max(avg$date)
 
-pts <- do.call(rbind, lapply(P$code, function(k) data.frame(date = as.Date(inp$fieldwork_end), share = num(inp[[k]]), party = k)))
-ends <- do.call(rbind, lapply(P$code, function(k) {
-  a <- avg[avg$party == k, ]; a <- a[nrow(a), ]
-  data.frame(party = k, date = a$date, share = a$share, name = P$name[P$code == k])
-}))
-ends <- ends[order(-ends$share), ]
-ends$label_y <- ends$share
-for (i in seq_len(nrow(ends))[-1]) {          # keep end labels at least 1.4 points apart
-  if (ends$label_y[i - 1] - ends$label_y[i] < 1.4) ends$label_y[i] <- ends$label_y[i - 1] - 1.4
-}
-ends$label <- sprintf("%s %.0f", ends$name, ends$share)
-cols <- setNames(P$col, P$code)
+pts <- inp %>%
+  transmute(date = as.Date(fieldwork_end), across(all_of(P$code), num)) %>%
+  pivot_longer(-date, names_to = "party", values_to = "share") %>%
+  arrange(match(party, P$code))
+# end labels, kept at least 1.4 points apart
+ends <- avg %>%
+  slice_tail(n = 1, by = party) %>%
+  left_join(P %>% select(party = code, name), by = "party") %>%
+  arrange(desc(share)) %>%
+  mutate(label_y = accumulate(share, ~ if (.x - .y < 1.4) .x - 1.4 else .y),
+         label = sprintf("%s %.0f", name, share))
+cols <- set_names(P$col, P$code)
 quarters <- seq(as.Date("2024-10-01"), last + 75, by = "3 months")
 
 g <- ggplot() +
@@ -43,7 +43,7 @@ g <- ggplot() +
   geom_point(data = ends, aes(date, share, fill = party), shape = 21, colour = "white", size = 2.6, stroke = 0.8) +
   geom_text(data = ends, aes(date + 4, label_y, label = label), hjust = 0, size = 10 / .pt, colour = "#333333") +
   scale_colour_manual(values = cols, guide = "none") + scale_fill_manual(values = cols, guide = "none") +
-  scale_y_continuous(limits = c(0, 36), breaks = seq(0, 35, 5), labels = function(x) paste0(x, "%"), expand = c(0, 0)) +
+  scale_y_continuous(limits = c(0, 36), breaks = seq(0, 35, 5), labels = ~ str_c(.x, "%"), expand = c(0, 0)) +
   scale_x_date(limits = c(FROM, last + 20), breaks = quarters, date_labels = "%b %Y", expand = c(0, 0)) +
   labs(x = NULL, y = NULL,
        title = sprintf("Westminster voting intention: Times poll average and every poll, Aug 2024 to %s", format(last, "%b %Y")),

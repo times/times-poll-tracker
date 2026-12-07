@@ -6,12 +6,12 @@ source("R/common.R")
 suppressPackageStartupMessages(library(ggplot2))
 invisible(Sys.setlocale("LC_TIME", "C"))
 
-PANELS <- data.frame(
+PANELS <- tibble(
   dataset = c("ge2017", "ge2019", "ge2024", "live"),
   title = c("2017: Labour surge", "2019: Labour recovery", "2024: Labour slips", "2026: Burnham takes over"),
   from = as.Date(c("2017-04-10", "2019-10-20", "2024-05-15", "2026-06-15")),
   to = as.Date(c("2017-06-07", "2019-12-11", "2024-07-03", "2026-09-15")))
-STYLE <- data.frame(
+STYLE <- tibble(
   method = c("hindsight", "window_avg (v0.1)", "kalman_fast"),
   label = c("Hindsight (uses later polls)", "Old average (v0.1)", "New average (Kalman)"),
   colour = c("#999999", "#E89AA8", "#E4003B"),
@@ -19,29 +19,29 @@ STYLE <- data.frame(
   width = c(1.6, 2.0, 2.4) * 0.5)
 
 main <- function() {
-  rows <- read_chr(outp("replay_daily.csv"))
-  flags <- read_chr(outp("replay_momentum_flags.csv"))
-  lines <- list(); marks <- list()
-  for (k in seq_len(nrow(PANELS))) {
-    p <- PANELS[k, ]
-    r <- rows[rows$dataset == p$dataset & rows$method %in% STYLE$method &
-                as.Date(rows$date) >= p$from & as.Date(rows$date) <= p$to, ]
-    lines[[k]] <- data.frame(panel = p$title, method = r$method, date = as.Date(r$date), LAB = num(r$LAB))
-    f <- sort(flags$date[flags$dataset == p$dataset & flags$party == "LAB" &
-                           as.Date(flags$date) >= p$from & as.Date(flags$date) <= p$to])
-    if (length(f)) marks[[k]] <- data.frame(panel = p$title, date = as.Date(f[1]))
+  in_panel <- function(df) {
+    df %>%
+      inner_join(PANELS, by = "dataset") %>%
+      mutate(date = as.Date(date)) %>%
+      filter(date >= from, date <= to) %>%
+      mutate(panel = factor(title, PANELS$title))
   }
-  lines <- do.call(rbind, lines)
-  lines$panel <- factor(lines$panel, PANELS$title)
-  lines$method <- factor(lines$method, STYLE$method, STYLE$label)
-  marks <- do.call(rbind, marks)
-  if (!is.null(marks)) marks$panel <- factor(marks$panel, PANELS$title)
+  lines <- read_chr(outp("replay_daily.csv")) %>%
+    filter(method %in% STYLE$method) %>%
+    in_panel() %>%
+    transmute(panel, method = factor(method, STYLE$method, STYLE$label), date, LAB = num(LAB))
+  marks <- read_chr(outp("replay_momentum_flags.csv")) %>%
+    filter(party == "LAB") %>%
+    in_panel() %>%
+    arrange(date) %>%
+    slice_head(n = 1, by = panel) %>%
+    select(panel, date)
 
   g <- ggplot(lines, aes(date, LAB, colour = method, linetype = method, linewidth = method)) +
     geom_line() +
-    scale_colour_manual(values = setNames(STYLE$colour, STYLE$label), name = NULL) +
-    scale_linetype_manual(values = setNames(STYLE$linetype, STYLE$label), name = NULL) +
-    scale_linewidth_manual(values = setNames(STYLE$width, STYLE$label), name = NULL) +
+    scale_colour_manual(values = set_names(STYLE$colour, STYLE$label), name = NULL) +
+    scale_linetype_manual(values = set_names(STYLE$linetype, STYLE$label), name = NULL) +
+    scale_linewidth_manual(values = set_names(STYLE$width, STYLE$label), name = NULL) +
     scale_y_continuous(labels = function(x) sprintf("%.0f%%", x),
                        breaks = function(l) { b <- if (diff(l) > 6) 2 else 1; seq(b * ceiling(l[1] / b), l[2], by = b) }) +
     scale_x_date(date_labels = "%e %b") +
@@ -63,7 +63,7 @@ main <- function() {
           plot.caption = element_text(hjust = 0, size = 7.5, colour = "#666666"),
           legend.position = "top", legend.justification = "left",
           legend.key.width = unit(24, "pt"))
-  if (!is.null(marks))
+  if (nrow(marks))
     g <- g + geom_vline(data = marks, aes(xintercept = date), colour = "#333333", linewidth = 0.4,
                         linetype = "dotted") +
       geom_text(data = marks, aes(x = date, y = Inf, label = " momentum flag"), hjust = 0, vjust = 1.2,

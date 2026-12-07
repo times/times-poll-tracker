@@ -7,11 +7,10 @@
 # tracker data: no tables, no question wording. Source: Wikipedia, 'Opinion polling for the YEAR
 # United Kingdom general election' pages (CC BY-SA 4.0), fetched page archived in data/raw.
 # Wikipedia gives fieldwork dates only, so publication is assumed to be fieldwork end + 1 day.
-# The table reading copies pandas.read_html (the original Python), so the files rebuild identically.
+# The table reading follows pandas.read_html (how the files were first built), so they rebuild identically.
 
 source("R/common.R")
 source("R/scrape.R")
-suppressPackageStartupMessages(library(xml2))
 
 ELECTIONS <- list(
   "2024" = list(start = "2023-07-01", right = c(Ref = "REF")),
@@ -24,12 +23,10 @@ SHARES <- c("CON", "LAB", "LD", "SNP", "GRN", "REF", "PC", "OTH")
 
 wiki_url <- function(year) sprintf("https://en.wikipedia.org/wiki/Opinion_polling_for_the_%s_United_Kingdom_general_election", year)
 
-# ---------------------------------------------------------------- pandas.read_html, as far as needed
+# ---------------------------------------------------------------- reading the HTML tables
 
-PY_SPACE <- "[\\s\u001c-\u001f\u0085\u00a0\u1680\u2000-\u200a\u2028\u2029\u202f\u205f\u3000]"   # Python str whitespace
-py_strip <- function(s) gsub(sprintf("^%s+|%s+$", PY_SPACE, PY_SPACE), "", s, perl = TRUE)
-# pandas _remove_whitespace: strip, then runs of newlines or 2+ spaces -> one space
-cell_text <- function(node) gsub(sprintf("[\\r\\n]+|%s{2,}", PY_SPACE), " ", py_strip(xml_text(node)), perl = TRUE)
+# cell text: trimmed, then runs of newlines or 2+ spaces -> one space
+cell_text <- function(node) str_replace_all(trim(xml_text(node)), "[\\r\\n]+|\\s{2,}", " ")
 NA_STRINGS <- c("", "#N/A", "#N/A N/A", "#NA", "-1.#IND", "-1.#QNAN", "-NaN", "-nan", "1.#IND", "1.#QNAN",
                 "<NA>", "N/A", "NA", "NULL", "NaN", "None", "n/a", "nan", "null")
 NUM_RX <- "^[\\-\\+]?([0-9]+,|[0-9])*(\\.[0-9]*)?([0-9]?(E|e)\\-?[0-9]+)?$"
@@ -73,131 +70,134 @@ expand_rows <- function(trs) {
   out
 }
 
-# a table -> list(cols = level-0 header names, data = character matrix as str() of each pandas
-# value, so missing is "nan" and float columns print as "2003.0"), or NULL without a header
+# a column as text: all-number columns print as numbers ("2003", or "2003.0" if any are decimal or
+# missing), missing values as "nan"
+column_text <- function(v) {
+  na <- v %in% NA_STRINGS
+  if (!any(!na) || !all(str_detect(v[!na], FLOAT_RX))) return(replace(v, na, "nan"))
+  x <- suppressWarnings(as.numeric(v))
+  if (!any(na) && !any(str_detect(v, "[.eE]"))) format(x, scientific = FALSE, trim = TRUE) else num_str(x)
+}
+
+# a table -> list(cols = first header row's names, data = character matrix of cell text), or NULL
+# without a header
 read_table <- function(tab) {
   body <- c(xml_find_all(tab, ".//tbody//tr"), xml_find_all(tab, "./tr"))
   all_th <- function(tr) all(xml_name(xml_find_all(tr, "./td|./th")) == "th")
-  nh <- 0
-  while (nh < length(body) && all_th(body[[nh + 1]])) nh <- nh + 1
+  nh <- detect_index(body, negate(all_th)) - 1      # header rows: the leading rows of <th> only
+  if (nh < 0) nh <- length(body)
   if (nh == 0) return(NULL)
   head <- expand_rows(body[seq_len(nh)])
-  rows <- expand_rows(body[-seq_len(nh)])
-  rows <- rows[vapply(rows, function(r) length(r) > 1 || (length(r) == 1 && nzchar(py_strip(r))), TRUE)]
+  rows <- expand_rows(body[-seq_len(nh)]) %>%
+    keep(~ length(.x) > 1 || (length(.x) == 1 && trim(.x) != ""))
   width <- max(lengths(c(head, rows)))
   pad <- function(r) c(r, rep("", width - length(r)))
-  keep_head <- which(vapply(head, function(r) any(nzchar(r)), TRUE))
-  cols <- pad(head[[keep_head[1]]])
+  cols <- head %>%
+    detect(~ any(.x != "")) %>%
+    pad()
   if (!length(rows)) return(list(cols = cols, data = matrix("", 0, width)))
-  m <- do.call(rbind, lapply(rows, pad))
+  m <- exec(rbind, !!!map(rows, pad))
   # thousands separators come out of anything that looks like a number
-  hit <- grepl(",", m, fixed = TRUE) & grepl(NUM_RX, py_strip(m), perl = TRUE)
-  m[hit] <- gsub(",", "", m[hit], fixed = TRUE)
-  for (j in seq_len(width)) {
-    v <- m[, j]; na <- v %in% NA_STRINGS
-    if (any(!na) && all(grepl(FLOAT_RX, v[!na], perl = TRUE))) {
-      x <- suppressWarnings(as.numeric(v))
-      if (!any(na) && all(!grepl("[.eE]", v))) v <- format(x, scientific = FALSE, trim = TRUE)
-      else v <- pyfloat(x)
-    } else v[na] <- "nan"
-    m[, j] <- v
-  }
-  list(cols = cols, data = m)
+  hit <- str_detect(m, fixed(",")) & str_detect(trim(m), NUM_RX)
+  m[hit] <- str_remove_all(m[hit], fixed(","))
+  list(cols = cols, data = exec(cbind, !!!map(seq_len(width), ~ column_text(m[, .x]))))
 }
 
+# the visible tables of a page, <br> read as a line break
 read_html_tables <- function(path) {
-  html <- readChar(path, file.size(path), useBytes = TRUE)
-  html <- gsub("(<br\\b[^>]*>)", "\\1\n", html, perl = TRUE, ignore.case = TRUE)   # pandas: <br> -> newline
-  doc <- read_html(charToRaw(html), encoding = "UTF-8")
+  doc <- read_file(path) %>%
+    str_replace_all(regex("(<br\\b[^>]*>)", ignore_case = TRUE), "\\1\n") %>%
+    charToRaw() %>%
+    read_html(encoding = "UTF-8")
+  hidden <- function(nodes) str_detect(str_remove_all(xml_attr(nodes, "style", default = ""), " "), fixed("display:none"))
   tabs <- xml_find_all(doc, "//table")
-  tabs <- tabs[!grepl("display:none", gsub(" ", "", xml_attr(tabs, "style", default = "")), fixed = TRUE)]
-  for (t in tabs) {
+  tabs <- tabs[!hidden(tabs)]
+  walk(tabs, function(t) {
     xml_remove(xml_find_all(t, ".//style"))
-    for (e in xml_find_all(t, ".//*[@style]"))
-      if (grepl("display:none", gsub(" ", "", xml_attr(e, "style")), fixed = TRUE)) xml_remove(e)
-  }
-  lapply(tabs, read_table)
+    styled <- xml_find_all(t, ".//*[@style]")
+    xml_remove(styled[hidden(styled)])
+  })
+  map(tabs, read_table)
 }
 
 # ---------------------------------------------------------------- build
 
-pct_of <- function(v) {
-  m <- regmatches(v, regexec("^\\s*(\\d+(?:\\.\\d+)?)\\s*%", v, perl = TRUE))
-  vapply(m, function(x) if (length(x)) as.numeric(x[2]) else NA_real_, 0)
-}
+pct_of <- function(v) as.numeric(str_match(v, "^\\s*(\\d+(?:\\.\\d+)?)\\s*%")[, 2])
+
 dates_of <- function(s, year) {
-  s <- gsub("\u2014", "-", gsub("\u2013", "-", gsub("\\[.*?\\]", "", s, perl = TRUE)))
+  s <- s %>%
+    str_remove_all("\\[.*?\\]") %>%
+    str_replace_all("[\u2013\u2014]", "-")
   tryCatch(parse_fieldwork(s, default_year = year), error = function(e) NULL)
+}
+
+# the polls in one Wikipedia table (tables run newest year first, so the i-th is year - i + 1)
+table_polls <- function(t, tyear, mapping) {
+  col <- function(name, default = "") {
+    j <- match(name, t$cols)
+    if (is.na(j)) rep(default, nrow(t$data)) else t$data[, j]
+  }
+  pcol <- t$cols[str_detect(t$cols, "ollster|organisation")][1]
+  # each party's share: the sum of its columns, in the order mapping lists them
+  shares <- map(set_names(SHARES), function(code) {
+    present <- names(mapping)[mapping == code & names(mapping) %in% t$cols]
+    if (!length(present)) return(rep(0, nrow(t$data)))
+    reduce(present, function(acc, c) acc + coalesce(pct_of(col(c)), 0), .init = 0)
+  })
+  tibble(dates = t$data[, 1], area = col("Area", NA), client_col = col("Client", NA), n = col("Sample size"),
+         raw = trim(str_remove_all(col(pcol), "\\[.*?\\]|\\s*Archived .*$"))) %>%
+    bind_cols(as_tibble(shares)) %>%
+    filter(raw != "", raw != "nan", !str_detect(str_to_lower(raw), "election"), !str_detect(raw, "MRP"),
+           !"Area" %in% t$cols | area %in% c("GB", "UK"),
+           LAB != 0, CON != 0) %>%
+    mutate(has_client = "Client" %in% t$cols,
+           pollster = if_else(has_client, raw, str_remove(raw, "/.*$")),
+           client = case_when(has_client ~ client_col, str_detect(raw, "/") ~ str_remove(raw, "^[^/]*/"), .default = ""),
+           dd = map(dates, dates_of, year = tyear)) %>%
+    filter(!map_lgl(dd, is.null)) %>%
+    mutate(start = map_vec(dd, "start"), end = map_vec(dd, "end"))
 }
 
 build <- function(year, asof) {
   cfg <- ELECTIONS[[as.character(year)]]
   url <- wiki_url(year)
-  row <- archive("wikipedia_testset", paste0(url, "#asof=", asof),
+  row <- archive("wikipedia_testset", str_c(url, "#asof=", asof),
                  filename = sprintf("wiki_ge%s_%s.html", year, asof), fetch_url = url)
-  tabs <- Filter(Negate(is.null), read_html_tables(file.path(REPO, row$path)))
-  is_pcol <- function(c) grepl("ollster", c, fixed = TRUE) | grepl("organisation", c, fixed = TRUE)
-  polls <- Filter(function(t) all(c("Lab", "Con") %in% t$cols) && any(is_pcol(t$cols)) && nrow(t$data) > 100, tabs)
   mapping <- c(BASE[setdiff(names(BASE), names(cfg$right))], cfg$right)
-  mapping <- mapping[unique(c(names(BASE), names(cfg$right)))]      # dict order: BASE keys, then new ones
-  start <- as.Date(cfg$start)
-  out <- list()
-  for (i in seq_len(min(3, length(polls)))) {
-    t <- polls[[i]]; cols <- t$cols; d <- t$data
-    tyear <- as.integer(year) - (i - 1)              # tables run newest year first
-    get <- function(r, col, default = "") { j <- match(col, cols); if (is.na(j)) default else d[r, j] }
-    pcol <- cols[is_pcol(cols)][1]
-    for (r in seq_len(nrow(d))) {
-      raw <- py_strip(gsub("\\[.*?\\]|\\s*Archived .*$", "", get(r, pcol), perl = TRUE))
-      if (!nzchar(raw) || raw == "nan" || grepl("election", tolower(raw), fixed = TRUE) || grepl("MRP", raw, fixed = TRUE)) next
-      if ("Area" %in% cols && !(get(r, "Area") %in% c("GB", "UK"))) next
-      if ("Client" %in% cols) { pollster <- raw; client <- get(r, "Client") }
-      else {
-        k <- regexpr("/", raw, fixed = TRUE)
-        if (k > 0) { pollster <- substr(raw, 1, k - 1); client <- substr(raw, k + 1, nchar(raw)) }
-        else { pollster <- raw; client <- "" }
-      }
-      sh <- list()
-      for (col in names(mapping)) if (col %in% cols) {
-        code <- mapping[[col]]; v <- pct_of(get(r, col))
-        sh[[code]] <- (if (is.null(sh[[code]])) 0 else sh[[code]]) + (if (is.na(v)) 0 else v)
-      }
-      if (is.null(sh$LAB) || sh$LAB == 0 || is.null(sh$CON) || sh$CON == 0) next
-      dd <- dates_of(d[r, 1], tyear)
-      if (is.null(dd)) next
-      e <- dd$end
-      if (e < start || as.integer(format(e, "%Y")) > as.integer(year)) next
-      n <- gsub("\\D", "", get(r, "Sample size"), perl = TRUE)
-      firm <- gsub("[^a-z0-9]+", "", tolower(pollster))
-      out[[length(out) + 1]] <- c(list(poll_id = paste0(firm, "-", iso(e)), pollster_id = firm,
-                                       pollster = py_strip(pollster), client = py_strip(client),
-                                       sample_size = if (nzchar(n)) substr(n, 1, 6) else NA_character_,
-                                       fieldwork_start = iso(dd$start), fieldwork_end = iso(e),
-                                       published_assumed = iso(e + 1)),
-                                  lapply(setNames(SHARES, SHARES), function(k) if (is.null(sh[[k]])) 0 else sh[[k]]))
-    }
-  }
-  df <- rbindlist(out)
-  setDF(df)
-  df <- df[order(df$fieldwork_end, df$pollster_id, method = "radix"), ]
-  key <- paste(df$pollster_id, df$fieldwork_end, pyfloat(df$LAB), pyfloat(df$CON))
-  df <- df[!duplicated(key), ]
-  for (i in seq_len(nrow(df))) {                     # repeat ids get -b
-    while (df$poll_id[i] %in% df$poll_id[seq_len(i - 1)]) df$poll_id[i] <- paste0(df$poll_id[i], "-b")
-  }
+  mapping <- mapping[unique(c(names(BASE), names(cfg$right)))]      # BASE's columns first, then the new ones
+  polls <- read_html_tables(file.path(REPO, row$path)) %>%
+    compact() %>%
+    keep(~ all(c("Lab", "Con") %in% .x$cols) && any(str_detect(.x$cols, "ollster|organisation")) && nrow(.x$data) > 100) %>%
+    head(3) %>%
+    imap(~ table_polls(.x, as.integer(year) - (.y - 1), mapping)) %>%
+    bind_rows() %>%
+    filter(end >= as.Date(cfg$start), year(end) <= as.integer(year)) %>%
+    mutate(n = str_remove_all(n, "\\D"),
+           pollster_id = str_remove_all(str_to_lower(pollster), "[^a-z0-9]+"),
+           poll_id = str_c(pollster_id, "-", iso(end)),
+           pollster = trim(pollster), client = trim(client),
+           sample_size = if_else(n != "", str_sub(n, 1, 6), NA_character_),
+           fieldwork_start = iso(start), fieldwork_end = iso(end), published_assumed = iso(end + 1)) %>%
+    select(poll_id, pollster_id, pollster, client, sample_size, fieldwork_start, fieldwork_end, published_assumed,
+           all_of(SHARES)) %>%
+    arrange(fieldwork_end, pollster_id) %>%
+    distinct(pollster_id, fieldwork_end, LAB, CON, .keep_all = TRUE) %>%
+    mutate(repeat_no = row_number() - 1, .by = poll_id) %>%                  # repeat ids get -b
+    mutate(poll_id = str_c(poll_id, strrep("-b", repeat_no))) %>%
+    select(-repeat_no)
   dir.create(OUTDIR, showWarnings = FALSE)
   path <- file.path(OUTDIR, sprintf("wiki_ge%s_polls.csv", year))
-  write_pycsv(df, path)
-  cat(sprintf("GE%s: %d polls, %d pollsters, %s to %s\n", year, nrow(df), length(unique(df$pollster_id)),
-              df$fieldwork_end[1], df$fieldwork_end[nrow(df)]))
+  save_csv(polls, path)
+  cat(sprintf("GE%s: %d polls, %d pollsters, %s to %s\n", year, nrow(polls), n_distinct(polls$pollster_id),
+              first(polls$fieldwork_end), last(polls$fieldwork_end)))
   path
 }
 
 main <- function() {
   args <- commandArgs(TRUE)
   asof <- if ("--asof" %in% args) args[match("--asof", args) + 1] else iso(Sys.Date())
-  for (y in names(ELECTIONS)) build(y, asof)
-  write_text(paste0(
+  walk(names(ELECTIONS), build, asof = asof)
+  write_text(str_c(
     "# Test data\n\nGB/UK Westminster polls before the 2015, 2017, 2019 and 2024 general elections, from ",
     "Wikipedia's 'Opinion polling for the YEAR United Kingdom general election' pages (CC BY-SA 4.0). ",
     "Used only to test averaging methods (how fast each registers late-campaign shifts). MRPs and ",

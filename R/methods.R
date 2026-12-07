@@ -6,62 +6,80 @@
 
 # ---------------------------------------------------------------- loading
 
+# make sure a table has these columns (as empty text if missing)
+with_cols <- function(df, cols) {
+  for (k in setdiff(cols, names(df))) df[[k]] <- ""
+  df
+}
+
+# polls.csv, one row per poll (if a poll appears twice, the later row wins)
+poll_meta <- function() {
+  read_chr(outp("polls.csv")) %>%
+    filter(!duplicated(poll_id, fromLast = TRUE))
+}
+
 # Every poll in headlines_wide.csv, with whether the average uses it and why not, and its shares re-based to
 # 100 over the parties (GB-only shares where a pollster gives them, e.g. Survation).
 average_inputs <- function() {
-  polls <- read_chr(outp("polls.csv"))
-  polls <- polls[!duplicated(polls$poll_id, fromLast = TRUE), ]       # later rows win, as a Python dict does
-  rownames(polls) <- polls$poll_id
-  w <- read_chr(outp("headlines_wide.csv"))
-  w <- w[w$poll_id %in% polls$poll_id & w$fieldwork_end != "", ]
-  p <- polls[w$poll_id, ]
-  why <- rep(NA_character_, nrow(w))
-  col <- function(d, k) if (k %in% names(d)) d[[k]] else rep("", nrow(d))
-  set_why <- function(cond, reason) { i <- is.na(why) & cond; why[i] <<- reason[if (length(reason) > 1) i else 1] }
-  set_why(w$fieldwork_end < iso(START), "before the 2024 general election")
-  set_why(col(p, "series") != "" & col(p, "series") != p$pollster_id, "variant series")
-  set_why(!(col(p, "poll_type") %in% c("", "standard_vi")), col(p, "poll_type"))
-  set_why(col(p, "commissioner_type") %in% c("party", "campaign"), paste0("commissioned (", col(p, "commissioner_type"), ")"))
-  set_why(tolower(col(p, "weighted")) == "false", "unweighted")
-  gb <- sapply(ALL_PARTIES, function(k) num(col(w, paste0(k, "_gb"))))
-  pl <- sapply(ALL_PARTIES, function(k) num(col(w, k)))
-  if (nrow(w) == 1) { gb <- matrix(gb, 1); pl <- matrix(pl, 1); colnames(gb) <- colnames(pl) <- ALL_PARTIES }
-  use_gb <- rowSums(!is.na(gb)) > 0
-  sh <- pl
-  sh[use_gb, ] <- gb[use_gb, ]
-  sh[is.na(sh)] <- 0
-  tot <- rowSums(sh)                       # left to right, as Python's sum()
-  set_why(tot <= 0, "no headline")
-  ok <- tot > 0
-  sh[ok, ] <- sh[ok, ] / tot[ok] * 100
-  out <- data.frame(poll_id = w$poll_id, pollster_id = p$pollster_id, end = as.Date(w$fieldwork_end),
-                    rb_named = tolower(col(w, "rb_named")) == "true", excluded = why, stringsAsFactors = FALSE)
-  cbind(out, as.data.frame(sh))
+  meta <- poll_meta() %>%
+    with_cols(c("series", "poll_type", "commissioner_type", "weighted")) %>%
+    select(poll_id, pollster_id, series, poll_type, commissioner_type, weighted)
+
+  wide <- read_chr(outp("headlines_wide.csv")) %>%
+    with_cols(c(ALL_PARTIES, str_c(ALL_PARTIES, "_gb"), "rb_named")) %>%
+    filter(fieldwork_end != "") %>%
+    select(-pollster_id) %>%
+    inner_join(meta, by = "poll_id")
+
+  # shares: the GB re-base where a poll has one, re-based to 100 over the parties
+  shares <- wide %>%
+    select(poll_id, all_of(ALL_PARTIES), all_of(str_c(ALL_PARTIES, "_gb"))) %>%
+    mutate(row = row_number()) %>%
+    pivot_longer(-c(poll_id, row), names_to = c("party", "gb"), names_pattern = "^([A-Z]+)(_gb)?$",
+                 values_to = "share") %>%
+    mutate(share = num(share), gb = gb == "_gb") %>%
+    group_by(row) %>%
+    filter(gb == any(gb & !is.na(share))) %>%
+    mutate(share = coalesce(share, 0),
+           total = sum(share),
+           share = if_else(total > 0, share / total * 100, share)) %>%
+    ungroup()
+  totals <- shares %>% distinct(row, total)
+
+  wide %>%
+    mutate(row = row_number()) %>%
+    left_join(totals, by = "row") %>%
+    mutate(excluded = case_when(
+      fieldwork_end < iso(START) ~ "before the 2024 general election",
+      series != "" & series != pollster_id ~ "variant series",
+      !poll_type %in% c("", "standard_vi") ~ poll_type,
+      commissioner_type %in% c("party", "campaign") ~ str_c("commissioned (", commissioner_type, ")"),
+      str_to_lower(weighted) == "false" ~ "unweighted",
+      total <= 0 ~ "no headline")) %>%
+    transmute(poll_id, pollster_id, end = as.Date(fieldwork_end), rb_named = str_to_lower(rb_named) == "true",
+              excluded, row) %>%
+    left_join(shares %>% select(row, party, share) %>% pivot_wider(names_from = party, values_from = share),
+              by = "row") %>%
+    select(-row)
 }
 
 # The polls the average uses, with publication dates: the upload/post date where we have it, but never before
 # fieldwork ended; if missing or implausibly late (re-uploads), fieldwork end + 2 days; and never later than the
 # day we first downloaded the poll (so never in the future).
 load_tracker <- function(include_all = FALSE) {
-  inp <- average_inputs()
-  if (!include_all) inp <- inp[is.na(inp$excluded), ]
-  polls <- read_chr(outp("polls.csv"))
-  polls <- polls[!duplicated(polls$poll_id, fromLast = TRUE), ]
-  rownames(polls) <- polls$poll_id
-  meta <- polls[inp$poll_id, ]
-  pub <- as.Date(substr(meta$published_date, 1, 10), optional = TRUE)
-  bad <- is.na(pub) | pub < inp$end | as.numeric(pub - inp$end) > 14
-  pub[bad] <- inp$end[bad] + 2
-  seen <- as.Date(substr(meta$scraped_at, 1, 10), optional = TRUE)
-  cap <- !is.na(seen) & seen >= inp$end
-  pub[cap] <- pmin(pub[cap], seen[cap])
-  n <- ifelse(meta$sample_size_vi_unweighted != "", meta$sample_size_vi_unweighted, meta$sample_size_total)
-  out <- data.frame(poll_id = inp$poll_id, firm = inp$pollster_id, end = inp$end, published = pub,
-                    n = ifelse(n != "", as.integer(trunc(num(n))), NA_integer_), stringsAsFactors = FALSE)
-  out <- cbind(out, inp[, ALL_PARTIES])
-  out <- out[order(out$published, crank(out$firm), method = "radix"), ]
-  rownames(out) <- NULL
-  out
+  meta <- poll_meta() %>%
+    select(poll_id, published_date, scraped_at, sample_size_vi_unweighted, sample_size_total)
+  average_inputs() %>%
+    filter(include_all | is.na(excluded)) %>%
+    left_join(meta, by = "poll_id") %>%
+    mutate(published = as.Date(str_sub(published_date, 1, 10), optional = TRUE),
+           published = if_else(is.na(published) | published < end | published - end > 14, end + 2, published),
+           seen = as.Date(str_sub(scraped_at, 1, 10), optional = TRUE),
+           published = if_else(!is.na(seen) & seen >= end, pmin(published, seen), published),
+           n = if_else(sample_size_vi_unweighted != "", sample_size_vi_unweighted, sample_size_total),
+           n = if_else(n != "", as.integer(trunc(num(n))), NA_integer_)) %>%
+    select(poll_id, firm = pollster_id, end, published, n, all_of(ALL_PARTIES)) %>%
+    arrange(published, byte_rank(firm))
 }
 
 share_of <- function(polls, party) if (party %in% names(polls)) polls[[party]] else rep(0, nrow(polls))
@@ -88,7 +106,7 @@ kalman_run <- function(polls, start, end, party, q = 0.15, q_fast = NULL, flags 
   firms <- sort(unique(polls$firm), method = "radix")
   y_all <- share_of(polls, party)
   first <- polls$published <= start + 30
-  l0 <- if (any(first)) np_sum(y_all[first]) / sum(first) else 25.0
+  l0 <- if (any(first)) pairwise_sum(y_all[first]) / sum(first) else 25.0
   m <- length(firms) + 1
   x <- c(l0, rep(0, m - 1))
   P <- diag(c(sd_l0^2, rep(sd_h^2, m - 1)), m)
@@ -98,9 +116,9 @@ kalman_run <- function(polls, start, end, party, q = 0.15, q_fast = NULL, flags 
   ndays <- as.integer(end - d0) + 1
   f_level <- f_sd <- rep(NA_real_, ndays)
   if (smooth) { XP <- XF <- vector("list", ndays); PP <- PF <- vector("list", ndays) }
-  hist_r <- hist_s <- lapply(firms, function(f) numeric(0)); names(hist_r) <- names(hist_s) <- firms
+  hist_r <- hist_s <- map(set_names(firms), ~ numeric(0))
   resid_rows <- list()
-  counts <- setNames(integer(length(firms)), firms)
+  counts <- set_names(integer(length(firms)), firms)
   fl_days <- if (!is.null(flags)) rownames(flags) else character(0)
   prev_day <- NULL
   for (t in seq_len(ndays)) {
@@ -166,8 +184,8 @@ kalman_run <- function(polls, start, end, party, q = 0.15, q_fast = NULL, flags 
     smoothed <- data.frame(date = dates[keep_s], level = s_level[keep_s], sd = s_sd[keep_s])
   }
   resid <- if (length(resid_rows)) data.frame(
-    date = do.call(c, lapply(resid_rows, `[[`, 1)), firm = vapply(resid_rows, `[[`, "", 2),
-    resid = vapply(resid_rows, `[[`, 0, 3), n_prior = vapply(resid_rows, function(r) as.integer(r[[4]]), 0L)) else NULL
+    date = reduce(map(resid_rows, 1), c), firm = map_chr(resid_rows, 2),
+    resid = map_dbl(resid_rows, 3), n_prior = map_int(resid_rows, ~ as.integer(.x[[4]]))) else NULL
   list(filtered = filtered, smoothed = smoothed, resid = resid, x = x, P = P, firms = firms)
 }
 
@@ -176,22 +194,13 @@ kalman_run <- function(polls, start, end, party, q = 0.15, q_fast = NULL, flags 
 # For each poll, the same pollster's previous poll (published before it and within max_gap days): the latest by
 # publication date, then fieldwork end; the earlier-listed one if they tie.
 prev_index <- function(polls, max_gap = 60) {
-  prev <- rep(NA_integer_, nrow(polls))
-  for (f in unique(polls$firm)) {
-    idx <- which(polls$firm == f)
-    for (j in idx) {
-      gap <- as.numeric(polls$published[j] - polls$published[idx])
-      cand <- idx[gap > 0 & gap <= max_gap]
-      if (!length(cand)) next
-      best <- cand[1]
-      for (c in cand[-1]) {
-        if (polls$published[c] > polls$published[best] ||
-            (polls$published[c] == polls$published[best] && polls$end[c] > polls$end[best])) best <- c
-      }
-      prev[j] <- best
-    }
-  }
-  prev
+  rows <- polls %>% transmute(row = row_number(), firm, published, end)
+  prev <- rows %>%
+    inner_join(rows, by = "firm", suffix = c("", "_prev"), relationship = "many-to-many") %>%
+    filter(published_prev < published, published - published_prev <= max_gap) %>%
+    arrange(row, desc(published_prev), desc(end_prev), row_prev) %>%
+    distinct(row, .keep_all = TRUE)
+  prev$row_prev[match(seq_len(nrow(polls)), prev$row)]
 }
 with_prev <- function(polls) { attr(polls, "prev") <- prev_index(polls); polls }
 
@@ -231,7 +240,7 @@ momentum_flags <- function(polls, start, end, on_p = 0.05, off_p = 0.2, min_move
   if (is.null(attr(polls, "prev"))) polls <- with_prev(polls)
   days <- seq(start, end, by = "day")
   out <- matrix(0L, length(days), length(MAIN), dimnames = list(iso(days), MAIN))
-  state <- setNames(integer(length(MAIN)), MAIN)
+  state <- set_names(integer(length(MAIN)), MAIN)
   for (t in seq_along(days)) {
     m <- momentum(polls, days[t] - 1, p_cut = on_p, min_move = min_move, ...)
     for (k in MAIN) {
@@ -249,19 +258,23 @@ momentum_flags <- function(polls, start, end, on_p = 0.05, off_p = 0.2, min_move
 
 # Test-set polls (Wikipedia lists for past elections, testdata/): publication assumed fieldwork end + 1 day
 load_testset <- function(path) {
-  r <- read_chr(path)
   ks <- c("CON", "LAB", "LD", "SNP", "GRN", "REF", "PC", "OTH")
-  sh <- sapply(ks, function(k) { v <- num(r[[k]]); v[is.na(v)] <- 0; v })
-  tot <- rowSums(sh)
-  tot[tot == 0] <- 100
-  out <- data.frame(poll_id = r$poll_id, firm = r$pollster_id, end = as.Date(r$fieldwork_end),
-                    published = as.Date(r$published_assumed),
-                    n = ifelse(r$sample_size != "", suppressWarnings(as.integer(r$sample_size)), NA_integer_),
-                    stringsAsFactors = FALSE)
-  out <- cbind(out, as.data.frame(sh / tot * 100))
-  out <- out[order(out$published, crank(out$firm)), ]
-  rownames(out) <- NULL
-  out
+  polls <- read_chr(path) %>% mutate(row = row_number())
+  shares <- polls %>%
+    select(row, all_of(ks)) %>%
+    pivot_longer(-row, names_to = "party", values_to = "share") %>%
+    mutate(share = coalesce(num(share), 0)) %>%
+    group_by(row) %>%
+    mutate(total = sum(share), share = share / if_else(total == 0, 100, total) * 100) %>%
+    ungroup() %>%
+    select(-total) %>%
+    pivot_wider(names_from = party, values_from = share)
+  polls %>%
+    transmute(row, poll_id, firm = pollster_id, end = as.Date(fieldwork_end), published = as.Date(published_assumed),
+              n = if_else(sample_size != "", suppressWarnings(as.integer(sample_size)), NA_integer_)) %>%
+    left_join(shares, by = "row") %>%
+    select(-row) %>%
+    arrange(published, byte_rank(firm))
 }
 
 # The v0.1 windowed average on one day, from polls published by then (NULL if fewer than 3 pollsters)
@@ -270,7 +283,7 @@ window_average <- function(polls, day, window = 28, half_poll = 7.0, half_firm =
   ok <- which(polls$published <= day & age >= 0 & age < window)
   firms <- unique(polls$firm[ok])
   if (length(firms) < min_firms) return(NULL)
-  est <- setNames(numeric(length(MAIN)), MAIN); wsum <- 0
+  est <- set_names(numeric(length(MAIN)), MAIN); wsum <- 0
   for (f in firms) {
     j <- ok[polls$firm[ok] == f]
     w <- 0.5^(age[j] / half_poll)
@@ -290,7 +303,7 @@ kalman_forward <- function(polls, start, end, party, q = 0.04, adaptive = FALSE,
                            qh = 0.002, sd_h = 2.5, tau = 1.0, deff = 2.0, sd_l0 = 10.0) {
   y_all <- share_of(polls, party)
   first <- polls$published <= start + 30
-  x <- if (any(first)) np_sum(y_all[first]) / sum(first) else 25.0
+  x <- if (any(first)) pairwise_sum(y_all[first]) / sum(first) else 25.0
   P <- matrix(sd_l0^2, 1, 1)
   firms <- character(0)
   by_day <- split(seq_len(nrow(polls)), as.integer(polls$published))
@@ -344,7 +357,7 @@ kalman_forward <- function(polls, start, end, party, q = 0.04, adaptive = FALSE,
   }
   dates <- d0 + (seq_len(ndays) - 1)
   keep <- dates >= start
-  list(level = setNames(level[keep], iso(dates[keep])),
+  list(level = set_names(level[keep], iso(dates[keep])),
        resid = data.frame(date = as.Date(rd, origin = "1970-01-01"), firm = rf, resid = rr, n_prior = rn, stringsAsFactors = FALSE))
 }
 

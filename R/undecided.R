@@ -34,130 +34,127 @@ SQUEEZE_MAX_SHARE <- 0.5    # follow-up sample must be under half the first ques
 POOL_DAYS <- 182            # few polls ask the follow-up, so pool six months
 KALMAN_Q <- 0.08
 
-# poll_id -> list of tables (key "question_ref\x1ftable_base", in file order) -> list(sh = party shares, n)
+# the Total column of every crosstab table of these polls: each table's size (unweighted, else weighted) and
+# its shares by party
 load_totals <- function(poll_ids) {
-  files <- sort(Sys.glob(outp("crosstabs", "*.csv")), method = "radix")
-  cols <- c("poll_id", "question_ref", "table_base", "break_std", "party_code", "pct", "n_unweighted_col", "n_weighted_col")
-  ct <- rbindlist(lapply(files, function(f) fread(f, colClasses = "character", na.strings = NULL, select = cols,
-                                                  encoding = "UTF-8", showProgress = FALSE)))
-  ct <- ct[poll_id %chin% poll_ids & break_std == "total" & party_code != ""]
-  ct[, q := trimws(question_ref)]
-  ct[, v := num(pct)]
-  ct[, nu := num(n_unweighted_col)]
-  ct[, nv := ifelse(!is.na(nu) & nu != 0, nu, num(n_weighted_col))]
-  tabs <- ct[, .(n = { i <- which(!is.na(nv) & nv != 0); if (length(i)) nv[i[1]] else NA_real_ }), by = .(poll_id, q, table_base)]
-  sh <- ct[!is.na(v), .(v = sum(v)), by = .(poll_id, q, table_base, party_code)]
-  tkey <- function(d) paste(d$poll_id, d$q, d$table_base, sep = "\x1f")
-  shares <- split(setNames(sh$v, sh$party_code), factor(tkey(sh), levels = tkey(tabs)))
-  out <- list()
-  for (i in seq_len(nrow(tabs))) {
-    pid <- tabs$poll_id[i]
-    if (is.null(out[[pid]])) out[[pid]] <- list()
-    out[[pid]][[paste(tabs$q[i], tabs$table_base[i], sep = "\x1f")]] <- list(sh = shares[[i]], n = tabs$n[i])
-  }
-  out
+  ct <- Sys.glob(outp("crosstabs", "*.csv")) %>%
+    sort(method = "radix") %>%
+    map_dfr(read_chr) %>%
+    filter(poll_id %in% poll_ids, break_std == "total", party_code != "") %>%
+    mutate(q = trimws(question_ref), v = num(pct), nu = num(n_unweighted_col),
+           nv = if_else(nonzero(nu), nu, num(n_weighted_col)))
+  list(tables = ct %>% summarise(n = first(nv[nonzero(nv)]), .by = c(poll_id, q, table_base)) %>%
+         mutate(order = row_number()),
+       shares = ct %>% filter(!is.na(v)) %>% summarise(v = sum(v), .by = c(poll_id, q, table_base, party_code)))
+}
+
+# per table: the parties' total, don't know, and each party's share of those naming a party
+table_sums <- function(shares) {
+  shares %>%
+    summarise(parties = sum(v[party_code %in% PARTY]), dk = sum(v[party_code == "DK"]), has_dk = any(party_code == "DK"),
+              .by = c(poll_id, q, table_base))
 }
 
 main <- function() {
-  polls <- load_tracker()
-  tabs <- load_totals(polls$poll_id)
+  polls <- load_tracker() %>% mutate(order = row_number())
+  totals <- load_totals(polls$poll_id)
+  sums <- table_sums(totals$shares)
   end <- max(polls$published)
-  inputs <- list(); und <- list()
-  pool <- list(w = 0, still = 0, polls = 0, lean = setNames(numeric(6), c(MAIN, "OTH")))
-  pool_year <- pool
-  add <- function(pl, w, still_pct, s, named) {
-    pl$w <- pl$w + w
-    pl$still <- pl$still + w * still_pct
-    for (k in PARTY) if (named) {
-      kk <- if (k %in% MAIN) k else "OTH"
-      pl$lean[[kk]] <- pl$lean[[kk]] + w * get0(s, k) / named * 100
-    }
-    pl$polls <- pl$polls + 1
-    pl
-  }
-  get0 <- function(v, k) if (k %in% names(v)) v[[k]] else 0
-  for (i in seq_len(nrow(polls))) {
-    p <- polls[i, ]
-    t <- tabs[[p$poll_id]]
-    first <- NULL
-    for (k in FIRST[[p$firm]]) {
-      key <- paste(k[1], k[2], sep = "\x1f")
-      if (!is.null(t[[key]]) && "DK" %in% names(t[[key]]$sh)) { first <- t[[key]]; break }
-    }
-    if (is.null(first)) next
-    sh <- first$sh
-    parties <- sum(sh[names(sh) %in% PARTY])
-    if (parties + sh[["DK"]] <= 0) next
-    u <- sh[["DK"]] / (parties + sh[["DK"]]) * 100
-    n <- if (truthy(first$n)) as.integer(trunc(first$n)) else p$n
-    und[[length(und) + 1]] <- data.frame(poll_id = p$poll_id, firm = p$firm, end = p$end, published = p$published,
-                                         n = n, UND = u, stringsAsFactors = FALSE)
-    row <- list(poll_id = p$poll_id, pollster_id = p$firm, published = iso(p$published), undecided = pyround(u, 1),
-                n = if (truthy(n)) n else NA_integer_, squeeze_n = NA_integer_, squeeze_still_dk = NA_real_)
-    for (k in MAIN) row[[paste0("lean_", k)]] <- NA_real_
-    # the follow-up put to the undecided
-    sq <- NULL
-    for (key in names(t)) {
-      parts <- strsplit(key, "\x1f", fixed = TRUE)[[1]]
-      if (parts[1] %in% SQUEEZE[[p$firm]] && identical(parts[2], "vi_squeeze")) { sq <- t[[key]]; break }
-    }
-    if (!is.null(sq) && truthy(sq$n) && truthy(first$n) && sq$n < SQUEEZE_MAX_SHARE * first$n) {
-      s <- sq$sh
-      named <- sum(s[names(s) %in% PARTY])
-      still <- get0(s, "DK")
-      age <- as.numeric(end - p$published)
-      if (named + still > 0) {
-        row$squeeze_n <- as.integer(trunc(sq$n))
-        row$squeeze_still_dk <- pyround(still / (named + still) * 100, 1)
-        for (k in MAIN) row[[paste0("lean_", k)]] <- if (named) pyround(get0(s, k) / named * 100, 1) else NA_real_
-        still_pct <- still / (named + still) * 100
-        if (age <= POOL_DAYS) pool <- add(pool, sq$n, still_pct, s, named)
-        else if (age >= 365 && age <= 365 + POOL_DAYS) pool_year <- add(pool_year, sq$n, still_pct, s, named)
-      }
-    }
-    inputs[[length(inputs) + 1]] <- as.data.frame(row, stringsAsFactors = FALSE)
-  }
-  inputs <- do.call(rbind, inputs)
-  write_pycsv(inputs, outp("undecided_inputs.csv"))
 
-  und <- do.call(rbind, und)
-  und <- und[order(und$published, crank(und$firm)), ]
-  r <- kalman_run(und, START, end, "UND", q = KALMAN_Q, smooth = TRUE)
-  s <- r$smoothed
-  write_pycsv(data.frame(date = iso(s$date), undecided = pyround(s$level, 2), sd = pyround(s$sd, 2)),
-              outp("undecided_daily.csv"))
+  # 1. each poll's first voting intention question: the pollster's first table in FIRST with a don't know
+  first_spec <- imap_dfr(FIRST, ~ tibble(firm = .y, q = map_chr(.x, 1), table_base = map_chr(.x, 2), pref = seq_along(.x)))
+  und <- polls %>%
+    select(order, poll_id, firm, end, published, poll_n = n) %>%
+    inner_join(first_spec, by = "firm", relationship = "many-to-many") %>%
+    inner_join(totals$tables %>% select(-order), by = c("poll_id", "q", "table_base")) %>%
+    inner_join(sums %>% filter(has_dk), by = c("poll_id", "q", "table_base")) %>%
+    slice_min(pref, n = 1, by = poll_id) %>%
+    filter(parties + dk > 0) %>%
+    arrange(order) %>%
+    mutate(table_n = n, UND = dk / (parties + dk) * 100,
+           n = if_else(nonzero(table_n), as.integer(trunc(table_n)), poll_n))
 
-  pooled <- function(pl) {
-    if (!pl$w) return(NULL)
-    list(polls = as.integer(pl$polls), still_undecided = pyround(pl$still / pl$w, 1),
-         lean = lapply(as.list(pl$lean), function(v) pyround(v / pl$w, 1)))
+  # 2. the follow-up put to the undecided, used only if asked of under half the first question's sample
+  squeeze_spec <- imap_dfr(SQUEEZE, ~ tibble(firm = .y, q = .x))
+  squeeze <- und %>%
+    select(order, poll_id, firm, published, table_n) %>%
+    inner_join(squeeze_spec, by = "firm", relationship = "many-to-many") %>%
+    inner_join(totals$tables %>% filter(table_base == "vi_squeeze"), by = c("poll_id", "q"),
+               suffix = c("", "_sq")) %>%
+    slice_min(order_sq, n = 1, by = poll_id) %>%
+    filter(nonzero(n), nonzero(table_n), n < SQUEEZE_MAX_SHARE * table_n) %>%
+    inner_join(sums, by = c("poll_id", "q", "table_base")) %>%
+    mutate(named = parties, still = dk, age = as.numeric(end - published)) %>%
+    filter(named + still > 0) %>%
+    arrange(order)
+  leans <- squeeze %>%
+    select(poll_id, q, table_base, named) %>%
+    cross_join(tibble(party_code = MAIN)) %>%
+    left_join(totals$shares, by = c("poll_id", "q", "table_base", "party_code")) %>%
+    transmute(poll_id, party_code, lean = if_else(named != 0, round_to(coalesce(v, 0) / named * 100, 1), NA_real_)) %>%
+    pivot_wider(names_from = party_code, values_from = lean, names_prefix = "lean_")
+
+  und %>%
+    left_join(squeeze %>% transmute(poll_id, squeeze_n = as.integer(trunc(n)),
+                                    squeeze_still_dk = round_to(still / (named + still) * 100, 1)), by = "poll_id") %>%
+    left_join(leans, by = "poll_id") %>%
+    mutate(pollster_id = firm, published = iso(published), undecided = round_to(UND, 1),
+           n = if_else(nonzero(n), n, NA_integer_)) %>%
+    select(poll_id, pollster_id, published, undecided, n, squeeze_n, squeeze_still_dk, all_of(str_c("lean_", MAIN))) %>%
+    save_csv(outp("undecided_inputs.csv"))
+
+  # the undecided line: the same Kalman filter as the headline average, with a lean per pollster
+  und <- und %>% arrange(published, byte_rank(firm))
+  smoothed <- kalman_run(und, START, end, "UND", q = KALMAN_Q, smooth = TRUE)$smoothed
+  smoothed %>%
+    transmute(date = iso(date), undecided = round_to(level, 2), sd = round_to(sd, 2)) %>%
+    save_csv(outp("undecided_daily.csv"))
+
+  # which way the undecided lean: the follow-ups pooled over the last six months (and the same six months a year
+  # earlier), weighted by sample size; parties other than the five go into OTH
+  pool <- function(rows) {
+    if (!nrow(rows)) return(NULL)
+    weight <- sum(rows$n)
+    lean <- rows %>%
+      select(order, poll_id, q, table_base, n, named) %>%
+      filter(named != 0) %>%
+      cross_join(tibble(party_code = PARTY, k = seq_along(PARTY))) %>%
+      left_join(totals$shares %>% select(poll_id, q, table_base, party_code, v),
+                by = c("poll_id", "q", "table_base", "party_code")) %>%
+      arrange(order, k) %>%
+      mutate(group = if_else(party_code %in% MAIN, party_code, "OTH"), add = n * coalesce(v, 0) / named * 100) %>%
+      summarise(lean = sum(add), .by = group)
+    lean <- set_names(lean$lean, lean$group)[c(MAIN, "OTH")]
+    list(polls = nrow(rows), still_undecided = round_to(sum(rows$n * (rows$still / (rows$named + rows$still) * 100)) / weight, 1),
+         lean = map(as.list(coalesce(lean, 0)), ~ round_to(.x / weight, 1)))
   }
-  days <- iso(s$date)
-  last <- days[length(days)]
-  pick <- weekly(days)
-  pick <- pick[pick >= iso(START + 35)]
-  lv <- setNames(s$level, days)
-  year_ago <- days[which.min(abs(as.numeric(s$date - (s$date[length(days)] - 365))))]
-  recent <- !is.na(inputs$squeeze_n) & as.numeric(end - as.Date(inputs$published)) <= POOL_DAYS
-  sq_firms <- sort(unique(inputs$pollster_id[recent]), method = "radix")
-  a <- read_chr(outp("average_daily.csv"))
-  a <- a[a$date == max(a$date), ]
-  allv <- setNames(num(a$share), a$party)
-  all_voters <- c(lapply(setNames(MAIN, MAIN), function(k) pyround(allv[[k]], 1)),
-                  list(OTH = pyround(100 - sum(allv[MAIN]), 1)))
-  out <- list(updated = now_utc(), latest_date = last, all_voters = all_voters, parties = widget_parties_json(),
-              latest = pyround(lv[[last]], 1), year_ago = pyround(lv[[year_ago]], 1),
-              dates = as.list(pick), series = as.list(pyround(unname(lv[pick]), 1)),
+  lean_now <- pool(squeeze %>% filter(age <= POOL_DAYS))
+  lean_year_ago <- pool(squeeze %>% filter(age >= 365, age <= 365 + POOL_DAYS))
+
+  days <- iso(smoothed$date)
+  last_day <- last(days)
+  pick <- weekly(days) %>% keep(~ .x >= iso(START + 35))
+  level <- set_names(smoothed$level, days)
+  year_ago <- days[which.min(abs(as.numeric(smoothed$date - (last(smoothed$date) - 365))))]
+  avg <- read_chr(outp("average_daily.csv")) %>% filter(date == max(date))
+  shares <- set_names(num(avg$share), avg$party)
+  out <- list(updated = now_utc(), latest_date = last_day,
+              all_voters = c(map(set_names(MAIN), ~ round_to(shares[[.x]], 1)), list(OTH = round_to(100 - sum(shares[MAIN]), 1))),
+              parties = widget_parties_json(),
+              latest = round_to(level[[last_day]], 1), year_ago = round_to(level[[year_ago]], 1),
+              dates = as.list(pick), series = as.list(round_to(unname(level[pick]), 1)),
               n_polls = nrow(und), pollsters = as.list(sort(unique(und$firm), method = "radix")),
-              lean_now = pooled(pool), lean_year_ago = pooled(pool_year), lean_pollsters = as.list(sq_firms),
+              lean_now = lean_now, lean_year_ago = lean_year_ago,
+              lean_pollsters = as.list(sort(unique(squeeze$firm[squeeze$age <= POOL_DAYS]), method = "radix")),
               lean_months = as.integer(POOL_DAYS %/% 30))
-  write_json_py(out, outp("undecided.json"))
-  fmt_pool <- function(x) if (is.null(x)) "None" else
-    sprintf("%d polls, %s%% still undecided, lean %s", x$polls, pyfloat(x$still_undecided),
-            paste(sprintf("%s %s", names(x$lean), vapply(x$lean, pyfloat, "")), collapse = ", "))
+  save_json(out, outp("undecided.json"))
+
+  pool_text <- function(x) if (is.null(x)) "None" else
+    sprintf("%d polls, %s%% still undecided, lean %s", x$polls, num_str(x$still_undecided),
+            str_c(names(x$lean), " ", map_chr(x$lean, num_str), collapse = ", "))
   cat(sprintf("undecided: %d polls from %d firms; latest %s%% (a year ago %s%%); lean (last %d days, %s): %s; a year earlier: %s\n",
-              nrow(und), length(out$pollsters), pyfloat(out$latest), pyfloat(out$year_ago), POOL_DAYS,
-              paste(sq_firms, collapse = ", "), fmt_pool(out$lean_now), fmt_pool(out$lean_year_ago)))
+              nrow(und), length(out$pollsters), num_str(out$latest), num_str(out$year_ago), POOL_DAYS,
+              str_c(unlist(out$lean_pollsters), collapse = ", "), pool_text(lean_now), pool_text(lean_year_ago)))
 }
 
 if (sys.nframe() == 0) main()

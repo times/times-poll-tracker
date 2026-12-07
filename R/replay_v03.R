@@ -29,22 +29,41 @@ VARIANTS <- list(
 # first day on, days on, and times it switched off, for one party between a and b
 flag_stats <- function(flags, a, b, party) {
   days <- as.Date(rownames(flags))
-  i <- which(days >= a & days <= b)
-  on <- flags[i, party] != 0
-  first <- if (any(on)) iso(days[i][which(on)[1]]) else NA_character_
-  switches <- if (length(on) > 1) sum(on[-length(on)] & !on[-1]) else 0L
-  list(first = first, days = sum(on), switches = as.integer(switches))
+  on <- flags[days >= a & days <= b, party] != 0
+  in_window <- days[days >= a & days <= b]
+  list(first = if (any(on)) iso(in_window[which(on)[1]]) else NA_character_, days = sum(on),
+       switches = as.integer(sum(head(on, -1) & !tail(on, -1))))
 }
 
 # the momentum check with no hysteresis: on exactly on the days it fires
 raw_flags <- function(polls, a, b) {
   days <- seq(a, b, by = "day")
-  out <- matrix(0L, length(days), length(MAIN), dimnames = list(iso(days), MAIN))
-  for (t in seq_along(days)) {
-    m <- momentum(polls, days[t] - 1)
-    for (k in MAIN) if (m[[k]]$flag) out[t, k] <- if (m[[k]]$mean_change > 0) 1L else -1L
-  }
-  out
+  days %>%
+    as.list() %>%
+    map(~ momentum(polls, .x - 1) %>% map_int(function(m) if (m$flag) (if (m$mean_change > 0) 1L else -1L) else 0L)) %>%
+    do.call(rbind, .) %>%
+    `dimnames<-`(list(iso(days), MAIN))
+}
+
+score_variant <- function(polls, kw, start, end, fa, fb, flags, hs) {
+  per_party <- map_dfr(MAIN, function(k) {
+    r <- kalman_run(polls, start, end, k, q = kw$q, q_fast = kw$q_fast, flags = if (isTRUE(kw$adaptive)) flags,
+                    firm_noise = isTRUE(kw$firm_noise), smooth = TRUE)
+    resid <- r$resid %>% filter(n_prior >= 3)
+    focus <- resid %>% filter(date >= fa, date <= fb)
+    smoothed <- set_names(r$smoothed$level, iso(r$smoothed$date))
+    both <- intersect(names(hs), names(smoothed))
+    live <- jumpiness(r$filtered$level)
+    history <- jumpiness(r$smoothed$level)
+    tibble(mae_all = mean_of(abs(resid$resid)), mae_focus = if (nrow(focus)) mean_of(abs(focus$resid)) else NaN,
+           lj = live[1], lr = live[2], hj = history[1], hr = history[2],
+           gap = mean_of(map_dbl(both, ~ abs(smoothed[[.x]] - hs[[.x]][[k]]))))
+  })
+  per_party %>%
+    summarise(mae_all = mean_of(mae_all), mae_focus = mean_of(mae_focus),
+              live_change_per_day = mean_of(lj), live_reversals_per_100d = mean_of(lr),
+              history_change_per_day = mean_of(hj), history_reversals_per_100d = mean_of(hr),
+              history_gap_to_hindsight = mean_of(gap))
 }
 
 run_v03 <- function(name, polls) {
@@ -55,65 +74,38 @@ run_v03 <- function(name, polls) {
   cat(sprintf("\n=== %s (%d polls); focus %s\n", name, nrow(polls), cfg$label))
   fl_h <- momentum_flags(polls, start - 30, end)
   fl_r <- raw_flags(polls, start - 30, end)
-  hs <- list()
-  for (d in as.list(seq(start, end, by = "day"))) { h <- hindsight(polls, d); if (!is.null(h)) hs[[iso(d)]] <- h }
-  scores <- list()
+  days <- seq(start, end, by = "day")
+  hs <- compact(map(set_names(as.list(days), iso(days)), ~ hindsight(polls, .x)))
+
   cat(sprintf("  %-15s %8s %9s | live: %7s %8s | history: %7s %8s %15s\n", "variant", "MAE all", "MAE focus",
               "chg/day", "rev/100d", "chg/day", "rev/100d", "gap v hindsight"))
-  for (v in names(VARIANTS)) {
-    kw <- VARIANTS[[v]]
-    adaptive <- isTRUE(kw$adaptive)
-    mae_all <- mae_f <- lj <- lr <- hj <- hr <- gap <- numeric(0)
-    for (k in MAIN) {
-      r <- kalman_run(polls, start, end, k, q = kw$q, q_fast = kw$q_fast, flags = if (adaptive) fl_h else NULL,
-                      firm_noise = isTRUE(kw$firm_noise), smooth = TRUE)
-      ok <- r$resid$n_prior >= 3
-      res <- abs(r$resid$resid[ok])
-      resf <- abs(r$resid$resid[ok & r$resid$date >= fa & r$resid$date <= fb])
-      mae_all <- c(mae_all, mean_of(res))
-      mae_f <- c(mae_f, if (length(resf)) mean_of(resf) else NaN)
-      j <- jumpiness(r$filtered$level); lj <- c(lj, j[1]); lr <- c(lr, j[2])
-      j <- jumpiness(r$smoothed$level); hj <- c(hj, j[1]); hr <- c(hr, j[2])
-      sm <- setNames(r$smoothed$level, iso(r$smoothed$date))
-      dd <- names(hs)[names(hs) %in% names(sm)]
-      gap <- c(gap, mean_of(vapply(dd, function(d) abs(sm[[d]] - hs[[d]][[k]]), 0)))
-    }
-    row <- list(dataset = name, variant = v, mae_all = mean_of(mae_all), mae_focus = mean_of(mae_f),
-                live_change_per_day = mean_of(lj), live_reversals_per_100d = mean_of(lr),
-                history_change_per_day = mean_of(hj), history_reversals_per_100d = mean_of(hr),
-                history_gap_to_hindsight = mean_of(gap))
-    scores[[length(scores) + 1]] <- lapply(row, function(x) if (is.double(x)) pyround(x, 3) else x)
+  scores <- imap_dfr(VARIANTS, function(kw, v) {
+    row <- score_variant(polls, kw, start, end, fa, fb, fl_h, hs)
     cat(sprintf("  %-15s %8.3f %9.3f | %6s%7.3f %8.1f | %9s%7.3f %8.1f %15.2f\n", v, row$mae_all, row$mae_focus, "",
                 row$live_change_per_day, row$live_reversals_per_100d, "", row$history_change_per_day,
                 row$history_reversals_per_100d, row$history_gap_to_hindsight))
-  }
-  flags_out <- list()
+    tibble(dataset = name, variant = v, row %>% mutate(across(everything(), ~ round_to(.x, 3))))
+  })
+
   cat("  momentum flag in focus window (first / days on / times it switched off):\n")
-  for (k in c("LAB", "CON", "REF")) {
+  flags <- map_dfr(c("LAB", "CON", "REF"), function(k) {
     r1 <- flag_stats(fl_r, fa, fb, k); h1 <- flag_stats(fl_h, fa, fb, k)
-    cat(sprintf("    %s: raw %s / %d / %d   hysteresis %s / %d / %d\n", k, if (is.na(r1$first)) "-" else r1$first, r1$days,
-                r1$switches, if (is.na(h1$first)) "-" else h1$first, h1$days, h1$switches))
-    flags_out[[length(flags_out) + 1]] <- list(dataset = name, party = k, raw_first = r1$first, raw_days = r1$days,
-                                               raw_switch_offs = r1$switches, hyst_first = h1$first, hyst_days = h1$days,
-                                               hyst_switch_offs = h1$switches)
-  }
-  wr <- lapply(MAIN, function(k) flag_stats(fl_r, start, end, k))
-  wh <- lapply(MAIN, function(k) flag_stats(fl_h, start, end, k))
-  tot <- function(l, w) sum(vapply(l, function(x) as.integer(x[[w]]), 0L))
+    cat(sprintf("    %s: raw %s / %d / %d   hysteresis %s / %d / %d\n", k, coalesce(r1$first, "-"), r1$days,
+                r1$switches, coalesce(h1$first, "-"), h1$days, h1$switches))
+    tibble(dataset = name, party = k, raw_first = r1$first, raw_days = r1$days, raw_switch_offs = r1$switches,
+           hyst_first = h1$first, hyst_days = h1$days, hyst_switch_offs = h1$switches)
+  })
+  whole <- function(fl) map_dfr(MAIN, ~ as_tibble(flag_stats(fl, start, end, .x)))
+  wr <- whole(fl_r); wh <- whole(fl_h)
   cat(sprintf("  whole period, all parties: raw %d flag-days, %d switch-offs; hysteresis %d flag-days, %d switch-offs\n",
-              tot(wr, "days"), tot(wr, "switches"), tot(wh, "days"), tot(wh, "switches")))
-  list(scores, flags_out)
+              sum(wr$days), sum(wr$switches), sum(wh$days), sum(wh$switches)))
+  list(scores = scores, flags = flags)
 }
 
 main_v03 <- function() {
-  allscores <- list(); allflags <- list()
-  sets <- test_sets()
-  for (name in names(sets)) {
-    r <- run_v03(name, sets[[name]])
-    allscores <- c(allscores, r[[1]]); allflags <- c(allflags, r[[2]])
-  }
-  write_pycsv(rbindlist(allscores), outp("replay_v03_scores.csv"))
-  write_pycsv(rbindlist(allflags), outp("replay_v03_flags.csv"))
+  results <- imap(test_sets(), ~ run_v03(.y, .x))
+  save_csv(map_dfr(results, "scores"), outp("replay_v03_scores.csv"))
+  save_csv(map_dfr(results, "flags"), outp("replay_v03_flags.csv"))
 }
 
 if (sys.nframe() == 0) main_v03()

@@ -26,78 +26,58 @@ SEEN_COLS <- c("pollster_id", "url", "source_page_url", "published_at", "sha256"
 DEFAULT_START <- "2024-07-05"
 
 load_seen <- function() {
-  if (!file.exists(SEEN)) return(setNames(data.frame(matrix(character(0), 0, length(SEEN_COLS))), SEEN_COLS))
-  s <- read_chr(SEEN)
-  last <- s[!duplicated(s$url, fromLast = TRUE), ]
-  last[match(unique(s$url), last$url), ]
+  if (!file.exists(SEEN)) return(as_tibble(set_names(rep(list(character(0)), length(SEEN_COLS)), SEEN_COLS)))
+  latest_per_url(read_chr(SEEN))
 }
+
 save_seen <- function(seen) {
-  seen <- seen[order(seen$pollster_id, seen$published_at, seen$url, method = "radix"), SEEN_COLS]
-  write_pycsv(seen, SEEN)
+  seen %>%
+    arrange(pollster_id, published_at, url) %>%
+    select(all_of(SEEN_COLS)) %>%
+    save_csv(SEEN)
 }
 
+# each firm's latest fieldwork end (YouGov's headline-only weeks don't count: their PDFs may still come)
 latest_by_firm <- function() {
-  p <- outp("polls.csv")
-  if (!file.exists(p)) return(list())
-  r <- read_chr(p)
-  r <- r[r$extraction_status != "headline_only" | r$pollster_id != "yougov", ]
-  out <- list()
-  for (i in seq_len(nrow(r))) out[[r$pollster_id[i]]] <- max(if (is.null(out[[r$pollster_id[i]]])) "" else out[[r$pollster_id[i]]], r$fieldwork_end[i])
-  out
+  if (!file.exists(outp("polls.csv"))) return(list())
+  read_chr(outp("polls.csv")) %>%
+    filter(extraction_status != "headline_only" | pollster_id != "yougov") %>%
+    summarise(latest = max(fieldwork_end), .by = pollster_id) %>%
+    with(as.list(set_names(latest, pollster_id)))
 }
 
-read_master <- function(name) { p <- outp(name); if (file.exists(p)) read_chr(p) else data.frame() }
+read_master <- function(name) if (file.exists(outp(name))) read_chr(outp(name)) else tibble()
 
 # merge freshly extracted polls into the master CSVs (replace by poll_id)
 merge_polls <- function(new_polls) {
   if (!length(new_polls)) return(invisible())
-  ids <- unique(vapply(new_polls, function(d) d$poll$poll_id, ""))
-  tables <- list("polls.csv" = lapply(new_polls, function(d) d$poll),
-                 "headlines.csv" = do.call(c, lapply(new_polls, function(d) d$headline)),
-                 "questions.csv" = do.call(c, lapply(new_polls, function(d) d$questions)),
-                 "options.csv" = do.call(c, lapply(new_polls, function(d) d$options)))
-  for (name in names(tables)) {
-    old <- read_master(name); add <- tables[[name]]
-    cols <- unique(c(names(old), unlist(lapply(add, names), use.names = FALSE)))
-    if (nrow(old)) old <- old[!(old$poll_id %in% ids), , drop = FALSE]
-    new <- if (length(add)) records_df(add, unique(unlist(lapply(add, names), use.names = FALSE))) else NULL
-    rows <- rbindlist(list(old, new), fill = TRUE, use.names = TRUE)
-    setDF(rows)
-    for (k in setdiff(cols, names(rows))) rows[[k]] <- ""
-    rows <- rows[, cols, drop = FALSE]
-    rows[is.na(rows)] <- ""
-    if (name == "polls.csv") rows <- rows[order(rows$fieldwork_end, rows$pollster_id, method = "radix"), , drop = FALSE]
-    write_pycsv(rows, outp(name))
-  }
-  # wide headlines: rebuilt from the merged long table + polls
-  polls <- read_master("polls.csv"); heads <- read_master("headlines.csv"); opts <- read_master("options.csv")
-  by <- list(); by_gb <- list()
-  pct <- pyround(parse_num_text(heads$pct_from_tables), 2)
-  gb <- if ("pct_gb" %in% names(heads)) heads$pct_gb else rep("", nrow(heads))
-  for (i in seq_len(nrow(heads))) {
-    by[[heads$poll_id[i]]][[heads$party_code[i]]] <- pct[i]
-    if (nzchar(gb[i])) by_gb[[heads$poll_id[i]]][[heads$party_code[i]]] <- pyround(parse_num_text(gb[i]), 2)
-  }
-  rb <- unique(opts$poll_id[opts$party_code == "RB"])
-  wide <- lapply(seq_len(nrow(polls)), function(i) {
-    p <- polls[i, ]
-    row <- lapply(setNames(WIDE_FIELDS, WIDE_FIELDS), function(k) if (k %in% names(p)) p[[k]] else NULL)
-    b <- by[[p$poll_id]]
-    for (k in PARTIES) row <- pyset(row, k, if (is.null(b)) NULL else b[[k]])
-    if (!is.null(by_gb[[p$poll_id]])) for (k in PARTIES) row <- pyset(row, paste0(k, "_gb"), by_gb[[p$poll_id]][[k]])
-    row$rb_named <- p$poll_id %in% rb
-    row
+  ids <- unique(map_chr(new_polls, ~ .x$poll$poll_id))
+  tables <- list("polls.csv" = map(new_polls, "poll"),
+                 "headlines.csv" = list_c(map(new_polls, "headline")),
+                 "questions.csv" = list_c(map(new_polls, "questions")),
+                 "options.csv" = list_c(map(new_polls, "options")))
+  iwalk(tables, function(add, name) {
+    old <- read_master(name)
+    if (nrow(old)) old <- filter(old, !poll_id %in% ids)
+    rows <- bind_rows(old, records_df(add)) %>%
+      mutate(across(everything(), ~ replace_na(.x, "")))
+    if (name == "polls.csv") rows <- arrange(rows, fieldwork_end, pollster_id)
+    save_csv(rows, outp(name))
   })
-  write_records(wide, outp("headlines_wide.csv"))
+  # wide headlines: rebuilt from the merged long table + polls
+  heads <- read_master("headlines.csv")
+  head_records <- tibble(poll_id = heads$poll_id, party_code = heads$party_code,
+                         pct_from_tables = parse_num_text(heads$pct_from_tables),
+                         pct_gb = if ("pct_gb" %in% names(heads)) parse_num_text(heads$pct_gb) else NA_real_) %>%
+    pmap(list)
+  rb <- read_master("options.csv") %>%
+    filter(party_code == "RB") %>%
+    pull(poll_id) %>%
+    unique()
+  wide_rows(pmap(read_master("polls.csv"), list), head_records, rb) %>%
+    write_records(outp("headlines_wide.csv"))
   # crosstabs: merged into the per-pollster-year files
-  write_crosstabs(do.call(c, lapply(new_polls, function(d) d$results)), replace_ids = ids)
-}
-
-top5 <- function(h) {
-  if (!length(h)) return("")
-  v <- vapply(h, function(x) as.numeric(x$pct_from_tables), 0); k <- vapply(h, function(x) x$party_code, "")
-  o <- order(-v)[seq_len(min(5, length(v)))]
-  paste(sprintf("%s %.0f", k[o], v[o]), collapse = ", ")
+  write_crosstabs(list_c(map(new_polls, "results")), replace_ids = ids)
 }
 
 # YouGov weeks with an article but no results PDF yet: headline (and the spreadsheet's breaks) from
@@ -109,41 +89,94 @@ yougov_tracker_weeks <- function(mod, last) {
     cat(sprintf("  ! yougov tracker download failed: %s\n", conditionMessage(meta)))
     return(list())
   }
-  have <- vapply(list.files(file.path(EXTRACTED, "yougov"), "\\.json$", full.names = TRUE),
-                 function(f) read_json_file(f)$poll$fieldwork_end, "")
-  polls <- mod$parse_tracker(file.path(REPO, meta$path), meta, have)$polls
-  out <- list()
-  for (d in polls) {
-    if (!is.null(last) && d$poll$fieldwork_end <= last) next
-    write_extracted(d)
-    d$poll$extracted_json <- file.path("data", "extracted", "yougov", paste0(d$poll$poll_id, ".json"))
-    out[[length(out) + 1]] <- d
-    cat(sprintf("  + %s  %s  (headline only, from YouGov's tracker download)\n", d$poll$poll_id, top5(d$headline)))
-  }
-  out
+  have <- list.files(file.path(EXTRACTED, "yougov"), "\\.json$", full.names = TRUE) %>%
+    map_chr(~ read_json_file(.x)$poll$fieldwork_end)
+  mod$parse_tracker(file.path(REPO, meta$path), meta, have)$polls %>%
+    discard(~ !is.null(last) && .x$poll$fieldwork_end <= last) %>%
+    map(function(d) {
+      write_extracted(d)
+      d$poll$extracted_json <- file.path("data", "extracted", "yougov", str_c(d$poll$poll_id, ".json"))
+      cat(sprintf("  + %s  %s  (headline only, from YouGov's tracker download)\n", d$poll$poll_id, top5(d$headline)))
+      d
+    })
 }
 
 # --seed: record every archived file (and the poll it became) so the updater never re-fetches it
 seed <- function() {
-  by_url <- list()
-  for (f in Sys.glob(file.path(EXTRACTED, "*", "*.json"))) {
-    p <- jsonlite::fromJSON(f, simplifyVector = FALSE)$poll
-    by_url[[p$tables_url]] <- c(by_url[[p$tables_url]], p$poll_id)
-  }
-  seen <- load_seen(); man <- load_manifest()
-  add <- list()
-  for (i in seq_len(NROW(man))) {
-    m <- man[i, ]
-    if (m$url %in% seen$url) next
-    ids <- sort(by_url[[m$url]], method = "radix")
-    g <- function(k) if (k %in% names(m) && !is.na(m[[k]])) m[[k]] else ""
-    add[[length(add) + 1]] <- data.frame(pollster_id = m$pollster_id, url = m$url, source_page_url = g("source_page_url"),
-      published_at = g("published_at"), sha256 = m$sha256, status = if (length(ids)) "ok" else "skipped_or_duplicate",
-      poll_id = paste(ids, collapse = ";"), first_seen = substr(g("fetched_at"), 1, 10), extra = "")
-  }
-  seen <- do.call(rbind, c(list(seen), add))
+  polls_by_url <- Sys.glob(file.path(EXTRACTED, "*", "*.json")) %>%
+    map(~ jsonlite::fromJSON(.x, simplifyVector = FALSE)$poll) %>%
+    { tibble(url = map_chr(., "tables_url"), poll_id = map_chr(., "poll_id")) } %>%
+    summarise(poll_id = str_c(sort(poll_id, method = "radix"), collapse = ";"), .by = url)
+  seen <- load_seen()
+  added <- load_manifest() %>%
+    filter(!url %in% seen$url) %>%
+    left_join(polls_by_url, by = "url") %>%
+    transmute(pollster_id, url, source_page_url, published_at, sha256,
+              status = if_else(is.na(poll_id), "skipped_or_duplicate", "ok"),
+              poll_id = coalesce(poll_id, ""), first_seen = str_sub(fetched_at, 1, 10), extra = "")
+  seen <- bind_rows(seen, added)
   save_seen(seen)
   cat(sprintf("files_seen.csv: %d files (%d became polls)\n", nrow(seen), sum(seen$status == "ok")))
+}
+
+# one newly discovered file: download it (unless archived already), parse it, and return the polls it
+# became plus its files_seen row; NULL if the download failed (so it is retried next time)
+check_file <- function(pid, mod, found, man, today) {
+  row <- if (!is.null(man) && found$url %in% man$url) filter(man, url == found$url) else
+    tryCatch(archive(pid, found$url, found$page_url, found$published_at), error = function(e) e)
+  if (inherits(row, "error")) {
+    log_error(pid, found$url, conditionMessage(row))
+    cat(sprintf("  ! download failed %s: %s\n", found$url, conditionMessage(row)))
+    return(NULL)
+  }
+  dir <- file.path(EXTRACTED, pid)
+  before <- list.files(dir, "\\.json$")
+  status <- process(mod, found_meta(row, found))
+  after <- list.files(dir, "\\.json$")
+  made <- setdiff(after, before)
+  if (!length(made) && status == "ok")      # it replaced a poll already there
+    made <- keep(after, ~ identical(read_json_file(file.path(dir, .x))$poll$tables_url, found$url))
+  polls <- map(made, function(f) {
+    d <- read_json_file(file.path(dir, f))
+    d$poll$extracted_json <- file.path("data", "extracted", pid, f)
+    d
+  })
+  extra <- found[setdiff(names(found), c("url", "page_url", "published_at"))] %>%
+    keep(has_value)
+  list(polls = polls,
+       seen = tibble(pollster_id = pid, url = found$url,
+                     source_page_url = if (has_value(found$page_url)) found$page_url else "",
+                     published_at = if (has_value(found$published_at)) found$published_at else "",
+                     sha256 = row$sha256, status = status, poll_id = str_c(map_chr(polls, ~ .x$poll$poll_id), collapse = ";"),
+                     first_seen = today, extra = if (length(extra)) json_text(extra, spaced = TRUE) else ""))
+}
+
+# one firm: discover files since its latest poll less the lookback, and check each one not seen before
+check_firm <- function(pid, last, seen, man, lookback, dry) {
+  mod <- SCRAPERS[[pid]]
+  since <- if (!is.null(last)) iso(as.Date(last) - lookback) else DEFAULT_START
+  cat(sprintf("== %s: checking files since %s (latest poll %s)\n", pid, since, last %||% "none"))
+  found <- tryCatch(mod$discover(since), error = function(e) e)
+  if (inherits(found, "error")) {
+    log_error(pid, "discover", conditionMessage(found))
+    cat(sprintf("  ! discovery failed: %s\n", conditionMessage(found)))
+    return(list(pid = pid, summary = "discovery failed", progress = "check FAILED (see above)"))
+  }
+  found <- found %>%
+    discard(~ .x$url %in% seen$url) %>%
+    { .[!duplicated(map_chr(., "url"))] }
+  if (dry) walk(found, ~ cat(sprintf("  new: %s\n", .x$url)))
+  checked <- if (dry) list() else map(found, ~ check_file(pid, mod, .x, man, iso(Sys.Date())))
+  polls <- list_c(map(checked, "polls")) %||% list()
+  n_new <- length(found)
+  if (pid == "yougov" && length(mod_flag(mod, "MISSING_PDF", NULL)) && !dry) {
+    added <- yougov_tracker_weeks(mod, last)
+    polls <- c(polls, added)
+    n_new <- n_new + length(added)
+  }
+  list(pid = pid, polls = polls, seen = bind_rows(map(checked, "seen")),
+       summary = sprintf("%d new file(s)", n_new),
+       progress = if (!n_new) "nothing new" else sprintf("%d new file%s", n_new, if (n_new > 1) "s" else ""))
 }
 
 update_main <- function() {
@@ -155,84 +188,27 @@ update_main <- function() {
   if (!length(pids)) pids <- names(SCRAPERS)
   if (!is.null(SCRAPERS$ipsos)) assign("USE_PAGES_SEEN", TRUE, envir = SCRAPERS$ipsos)
   seen <- load_seen(); latest <- latest_by_firm(); man <- load_manifest()
-  today <- iso(Sys.Date())
-  new_polls <- list(); summary <- list()
-  total <- length(pids); t0 <- Sys.time()
-  progress <- function(i, pid, msg) {
-    bar <- paste0(strrep("#", i), strrep("-", total - i))
-    cat(sprintf("[%s] %2d/%d  %s: %s (%.0fs so far)\n", bar, i, total, firm_name(pid), msg, as.numeric(Sys.time() - t0, units = "secs")))
+  t0 <- Sys.time()
+  firms <- imap(pids, function(pid, i) {
+    r <- check_firm(pid, latest[[pid]], seen, man, lookback, dry)
+    bar <- str_c(strrep("#", i), strrep("-", length(pids) - i))
+    cat(sprintf("[%s] %2d/%d  %s: %s (%.0fs so far)\n", bar, i, length(pids), firm_name(pid), r$progress,
+                as.numeric(Sys.time() - t0, units = "secs")))
     flush.console()
-  }
-  for (i in seq_along(pids)) {
-    pid <- pids[i]; mod <- SCRAPERS[[pid]]
-    last <- latest[[pid]]
-    since <- if (!is.null(last)) iso(as.Date(last) - lookback) else DEFAULT_START
-    cat(sprintf("== %s: checking files since %s (latest poll %s)\n", pid, since, if (is.null(last)) "none" else last))
-    found_new <- 0
-    cands <- tryCatch(mod$discover(since), error = function(e) e)
-    if (inherits(cands, "error")) {
-      log_error(pid, "discover", conditionMessage(cands))
-      cat(sprintf("  ! discovery failed: %s\n", conditionMessage(cands)))
-      summary[[length(summary) + 1]] <- c(pid, "discovery failed")
-      progress(i, pid, "check FAILED (see above)")
-      next
-    }
-    for (found in cands) {
-      if (found$url %in% seen$url) next
-      found_new <- found_new + 1
-      if (dry) { cat(sprintf("  new: %s\n", found$url)); next }
-      row <- if (!is.null(man) && found$url %in% man$url) man[man$url == found$url, ] else
-        tryCatch(archive(pid, found$url, found$page_url, found$published_at), error = function(e) e)
-      if (inherits(row, "error")) {
-        log_error(pid, found$url, conditionMessage(row))
-        cat(sprintf("  ! download failed %s: %s\n", found$url, conditionMessage(row)))
-        next                                               # not recorded as seen, so retried next time
-      }
-      meta <- as.list(row)
-      for (k in setdiff(names(found), "url")) meta <- pyset(meta, k, found[[k]])
-      meta <- pyset(meta, "page_url", found$page_url); meta <- pyset(meta, "published_at", found$published_at)
-      dir <- file.path(EXTRACTED, pid)
-      before <- list.files(dir, "\\.json$")
-      status <- process(mod, meta)
-      after <- list.files(dir, "\\.json$")
-      made <- setdiff(after, before)
-      if (!length(made) && status == "ok")
-        made <- after[vapply(after, function(f) identical(read_json_file(file.path(dir, f))$poll$tables_url, found$url), TRUE)]
-      ids <- character(0)
-      for (f in made) {
-        d <- read_json_file(file.path(dir, f))
-        d$poll$extracted_json <- file.path("data", "extracted", pid, f)
-        new_polls[[length(new_polls) + 1]] <- d
-        ids <- c(ids, d$poll$poll_id)
-      }
-      extra <- found[setdiff(names(found), c("url", "page_url", "published_at"))]
-      extra <- Filter(py_truthy, extra)
-      seen <- seen[seen$url != found$url, ]
-      seen <- rbind(seen, data.frame(pollster_id = pid, url = found$url,
-                                     source_page_url = if (py_truthy(found$page_url)) found$page_url else "",
-                                     published_at = if (py_truthy(found$published_at)) found$published_at else "",
-                                     sha256 = row$sha256, status = status, poll_id = paste(ids, collapse = ";"),
-                                     first_seen = today, extra = if (length(extra)) to_pyjson(extra, py_default = TRUE) else "",
-                                     stringsAsFactors = FALSE))
-    }
-    if (pid == "yougov" && length(mget("MISSING_PDF", envir = mod, ifnotfound = list(NULL))[[1]]) && !dry) {
-      added <- yougov_tracker_weeks(mod, last)
-      new_polls <- c(new_polls, added); found_new <- found_new + length(added)
-    }
-    summary[[length(summary) + 1]] <- c(pid, sprintf("%d new file(s)", found_new))
-    progress(i, pid, if (!found_new) "nothing new" else sprintf("%d new file%s", found_new, if (found_new > 1) "s" else ""))
-  }
+    r
+  })
+  new_polls <- list_c(map(firms, "polls")) %||% list()
   if (!dry) {
     merge_polls(new_polls)
-    save_seen(seen)
+    save_seen(bind_rows(seen, map(firms, "seen")))
     if (!is.null(SCRAPERS$ipsos) && exists("save_pages_seen", envir = SCRAPERS$ipsos)) SCRAPERS$ipsos$save_pages_seen()
   }
   cat("\nSummary:\n")
-  for (s in summary) cat(sprintf("  %-13s %s\n", s[1], s[2]))
+  walk(firms, ~ cat(sprintf("  %-13s %s\n", .x$pid, .x$summary)))
   if (length(new_polls)) {
     cat("\nNew or updated polls:\n")
-    fe <- vapply(new_polls, function(d) d$poll$fieldwork_end, "")
-    for (d in new_polls[order(fe, method = "radix")]) cat(sprintf("  %-32s %s\n", d$poll$poll_id, top5(d$headline)))
+    new_polls[order(map_chr(new_polls, ~ .x$poll$fieldwork_end), method = "radix")] %>%
+      walk(~ cat(sprintf("  %-32s %s\n", .x$poll$poll_id, top5(.x$headline))))
   } else if (!dry) cat("\nNo new polls.\n")
 }
 

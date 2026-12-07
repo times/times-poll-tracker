@@ -15,8 +15,8 @@
 yougov <- local({
   PID <- "yougov"
   SCRAPER <- "yougov@0.1"
-  API <- paste0("https://api-test.yougov.com/public-content/content?type=article&limit=50&offset=%d",
-                "&site=yougov.com&language=en-gb&article_type=ArticlePage&category=politics")
+  API <- str_c("https://api-test.yougov.com/public-content/content?type=article&limit=50&offset=%d",
+               "&site=yougov.com&language=en-gb&article_type=ArticlePage&category=politics")
   ARTICLE <- "https://yougov.com/en-gb/articles/%s-%s"
 
   GROUP_OF <- c(
@@ -33,33 +33,42 @@ yougov <- local({
   AGES <- c("18-24", "25-49", "50-64", "65+", "18-29", "30-39", "40-49", "50-59", "60+", "25-34", "35-44",
             "45-54", "55-64", "65-74", "75+", "16-24", "18-34", "35-54", "55+", "35-49")
   VOCAB <- c("Total", names(GROUP_OF), AGES)
-  KEYS <- setNames(c(VOCAB, "Reform UK"), c(gsub(" ", "", VOCAB, fixed = TRUE), "Reform"))  # 'UK' can wrap away
-  KEYS <- KEYS[order(-nchar(names(KEYS)), method = "radix")]
-  HEADS <- strsplit(c("Region in England", "Vote in 2024 GE", "EU Ref 2016", "Gender", "Age", "Country",
-                      "Socio-economic classification", "(NS-SEC)", "Westminster VI", "Social Grade"), " ", fixed = TRUE)
+  # column labels with spaces removed -> label, longest first ('UK' can wrap away from 'Reform')
+  KEYS <- set_names(c(VOCAB, "Reform UK"), c(str_remove_all(VOCAB, " "), "Reform"))
+  KEYS <- KEYS[order(-str_length(names(KEYS)), method = "radix")]
+  # group headings printed above the column labels, longest first
+  HEADS <- str_split(c("Region in England", "Vote in 2024 GE", "EU Ref 2016", "Gender", "Age", "Country",
+                       "Socio-economic classification", "(NS-SEC)", "Westminster VI", "Social Grade"), " ")
   HEADS <- HEADS[order(-lengths(HEADS))]
 
-  group_ <- function(tok) if (tok %in% names(GROUP_OF)) GROUP_OF[[tok]] else if (grepl("^\\d+(-\\d+|\\+)$", tok, perl = TRUE)) "Age" else "?"
+  group_ <- function(tok) if (tok %in% names(GROUP_OF)) GROUP_OF[[tok]] else if (str_detect(tok, "^\\d+(-\\d+|\\+)$")) "Age" else "?"
 
   MISSING_PDF <- character(0)   # VI articles found with no results PDF (update.R then reads the tracker download)
 
+  # an article's results PDF, or NULL (noted in MISSING_PDF)
+  article_pdf <- function(it) {
+    page <- sprintf(ARTICLE, it$id, it$slug)
+    pdfs <- str_extract_all(resp_body_string(http_get(page)), "https://[^\"'\\\\ ]+/VotingIntention[^\"'\\\\ /]*\\.pdf")[[1]]
+    if (!length(pdfs)) {
+      cat(sprintf("  yougov: no results PDF on %s\n", page))
+      MISSING_PDF <<- c(MISSING_PDF, page)
+      return(NULL)
+    }
+    list(url = pdfs[1], page_url = page, published_at = str_sub(it$published_at, 1, 10), title = it$title)
+  }
+
+  # the API lists newest first, 50 at a time: page back until articles are older than since
   discover <- function(since) {
     off <- 0; out <- list()
     repeat {
-      d <- resp_body_json(http_get(sprintf(API, off)))
-      items <- d$data
+      items <- resp_body_json(http_get(sprintf(API, off)))$data
       if (!length(items)) return(out)
-      for (it in items) {
-        pub <- substr(it$published_at, 1, 10)
-        if (startsWith(it$slug, "voting-intention") && pub >= since) {
-          page <- sprintf(ARTICLE, it$id, it$slug)
-          html <- resp_body_string(http_get(page))
-          pdfs <- regmatches(html, gregexpr("https://[^\"'\\\\ ]+/VotingIntention[^\"'\\\\ /]*\\.pdf", html, perl = TRUE))[[1]]
-          if (length(pdfs)) out[[length(out) + 1]] <- list(url = pdfs[1], page_url = page, published_at = pub, title = it$title)
-          else { cat(sprintf("  yougov: no results PDF on %s\n", page)); MISSING_PDF <<- c(MISSING_PDF, page) }
-        }
-      }
-      if (min(vapply(items, function(it) substr(it$published_at, 1, 10), "")) < since) return(out)
+      out <- items %>%
+        keep(~ str_starts(.x$slug, "voting-intention") && str_sub(.x$published_at, 1, 10) >= since) %>%
+        map(article_pdf) %>%
+        compact() %>%
+        c(out, .)
+      if (min(map_chr(items, ~ str_sub(.x$published_at, 1, 10))) < since) return(out)
       off <- off + 50
     }
   }
@@ -72,189 +81,180 @@ yougov <- local({
   KNOWN_WORDING <- c(
     YG_HEADLINE = "HEADLINE VOTING INTENTION Westminster Voting Intention",
     YG_GENERIC = "If there were a general election held tomorrow, which party would you vote for?",
-    YG_CONSTITUENCY = paste("Now, thinking specifically about your own constituency, if there were a general",
+    YG_CONSTITUENCY = str_c("Now, thinking specifically about your own constituency, if there were a general ",
                             "election held tomorrow and these were the parties standing, which party would you vote for?"),
     YG_OTHER_FOLLOWUP = "And which of these parties would you vote for?")
   SAMPLE <- "(?i)(un)?weighted\\s*sample"
   TEXT_ONLY <- "(?i)^(\\*|\\[|Fieldwork|Sample size|\\d{1,2}\\s*-\\s*\\d{1,2}$)"
   NUMROW <- "^(.*?[A-Za-z)\\]].*?)\\s+((?:(?:\\d+|\\*|-)\\s*)+)$"
-  collapse_ <- function(s) tolower(gsub("[\\W_]", "", if (is.null(s)) "" else s, perl = TRUE))
-  nums_ <- function(s) { t <- strsplit(py_strip(s), "\\s+", perl = TRUE)[[1]]; ifelse(t == "-", NA_real_, ifelse(t == "*", 0, suppressWarnings(as.numeric(t)))) }
+  collapse_ <- function(s) str_to_lower(str_remove_all(s %||% "", "[\\W_]"))
+  # a run of values: '-' is blank, '*' is under 0.5%
+  nums_ <- function(s) {
+    t <- str_split_1(trim(s), "\\s+")
+    case_when(t == "-" ~ NA_real_, t == "*" ~ 0, .default = suppressWarnings(as.numeric(t)))
+  }
 
-  rows_ <- function(lines) lapply(lines, function(l) {
-    l <- py_strip(l)
-    if (grepl(TEXT_ONLY, l, perl = TRUE)) return(list(label = l, nums = NULL))
+  # each line as list(label, nums): text only, a label with values, or values only
+  rows_ <- function(lines) map(lines, function(l) {
+    l <- trim(l)
+    if (str_detect(l, TEXT_ONLY)) return(list(label = l, nums = NULL))
     m <- re_search(NUMROW, l)
-    if (!is.null(m)) return(list(label = py_strip(m[2]), nums = nums_(m[3])))
-    if (grepl("^(?:(?:\\d+|\\*|-)\\s*)+$", l, perl = TRUE)) return(list(label = NULL, nums = nums_(l)))
+    if (!is.null(m)) return(list(label = trim(m[2]), nums = nums_(m[3])))
+    if (str_detect(l, "^(?:(?:\\d+|\\*|-)\\s*)+$")) return(list(label = NULL, nums = nums_(l)))
     list(label = l, nums = NULL)
   })
 
+  # Group rows into question blocks. Walked in order: a question's text can run over several lines
+  # until its first option row, and a '*' note ends the block.
   split_questions <- function(rows) {
     blocks <- list(); cur <- 0
     for (r in rows) {
-      if (is.null(r$nums) && !is.null(r$label) && nzchar(r$label)) {
-        st <- names(QUESTION_STARTS)[startsWith(collapse_(r$label), collapse_(names(QUESTION_STARTS)))]
+      if (is.null(r$nums) && !is.null(r$label) && r$label != "") {
+        st <- names(QUESTION_STARTS)[str_starts(collapse_(r$label), fixed(collapse_(names(QUESTION_STARTS))))]
         if (length(st)) { blocks[[length(blocks) + 1]] <- list(ref = QUESTION_STARTS[[st[1]]], text = r$label, rows = list()); cur <- length(blocks) }
         else if (cur > 0 && !length(blocks[[cur]]$rows)) blocks[[cur]]$text <- c(blocks[[cur]]$text, r$label)
-        else if (startsWith(r$label, "*")) cur <- 0
+        else if (str_starts(r$label, fixed("*"))) cur <- 0
         next
       }
-      if (cur > 0 && !is.null(r$label) && nzchar(r$label) && !grepl(SAMPLE, r$label, perl = TRUE))
+      if (cur > 0 && !is.null(r$label) && r$label != "" && !str_detect(r$label, SAMPLE))
         blocks[[cur]]$rows[[length(blocks[[cur]]$rows) + 1]] <- r
     }
     blocks
   }
 
-  greedy <- function(sq) {
-    out <- character(0); i <- 1; n <- nchar(sq)
-    while (i <= n) {
-      rest <- substring(sq, i); k <- names(KEYS)[startsWith(rest, names(KEYS))][1]
-      if (is.na(k)) { i <- i + 1; next }
-      out <- c(out, KEYS[[k]]); i <- i + nchar(k)
-    }
-    out
-  }
-
-  drop_heads <- function(k) {
-    k <- k[order(k$x), ]; keep <- rep(TRUE, nrow(k)); i <- 1
-    while (i <= nrow(k)) {
-      hit <- 0
-      for (g in HEADS) { n <- length(g); if (i + n - 1 <= nrow(k) && all(k$text[i:(i + n - 1)] == g)) { hit <- n; break } }
-      if (hit) { keep[i:(i + hit - 1)] <- FALSE; i <- i + hit } else i <- i + 1
-    }
-    k[keep, ]
-  }
-
   # column labels from the header words above the first sample row, by position
   columns_ <- function(pg, pno) {
     L <- pg$lines; W <- pg$words
-    si <- which(grepl(SAMPLE, L$text, perl = TRUE) & grepl("\\d", L$text, perl = TRUE))[1]
+    si <- which(str_detect(L$text, SAMPLE) & str_detect(L$text, "\\d"))[1]
     if (is.na(si)) stop(sprintf("p%d: no sample rows", pno))
-    fi <- which(seq_len(nrow(L)) < si & grepl("(?i)^(Fieldwork|Sample size)", L$text, perl = TRUE))
+    fi <- which(seq_len(nrow(L)) < si & str_detect(L$text, "(?i)^(Fieldwork|Sample size)"))
     top <- if (length(fi)) max(fi) + 1 else 1
-    vw <- W[W$line == L$id[si] & grepl("^\\d+$", W$text, perl = TRUE), ]; vw <- vw[order(vw$x), ]
-    cx <- vw$x + vw$width / 2
-    hw <- W[W$line %in% L$id[seq_len(nrow(L)) >= top & seq_len(nrow(L)) < si], ]
-    if (nrow(hw)) hw <- do.call(rbind, lapply(split(hw, hw$line), drop_heads))
-    hw <- hw[hw$x + hw$width > cx[1] - (if (length(cx) > 1) (cx[2] - cx[1]) / 2 else 20), ]
-    col <- vapply(hw$x + hw$width / 2, function(c) which.min(abs(cx - c)), 1L)
-    labs <- vapply(seq_along(cx), function(j) {
-      k <- hw[col == j, ]; k <- k[order(k$line, k$x), ]
-      m <- greedy(gsub("\\s+", "", paste(k$text, collapse = ""), perl = TRUE))
-      if (length(m) != 1) stop(sprintf("p%d: column %d header '%s' not read", pno, j, paste(k$text, collapse = " ")))
+    values <- W %>% filter(line == L$id[si], str_detect(text, "^\\d+$")) %>% arrange(x)
+    cx <- values$x + values$width / 2                   # column centres, from the sample row
+    hw <- filter(W, line %in% L$id[seq_len(nrow(L)) >= top & seq_len(nrow(L)) < si])
+    if (nrow(hw)) hw <- split(hw, hw$line) %>% map(drop_phrases, HEADS) %>% bind_rows()
+    left_edge <- cx[1] - (if (length(cx) > 1) (cx[2] - cx[1]) / 2 else 20)
+    hw <- hw %>%
+      filter(x + width > left_edge) %>%
+      mutate(col = map_int(x + width / 2, ~ which.min(abs(cx - .x))))
+    labs <- map_chr(seq_along(cx), function(j) {
+      k <- hw %>% filter(col == j) %>% arrange(line, x)
+      m <- unname(KEYS[greedy_keys(str_remove_all(str_c(k$text, collapse = ""), "\\s+"), names(KEYS))])
+      if (length(m) != 1) stop(sprintf("p%d: column %d header '%s' not read", pno, j, str_c(k$text, collapse = " ")))
       m
-    }, "")
+    })
     if (labs[1] != "Total") stop(sprintf("p%d: first column is '%s', not Total", pno, labs[1]))
-    list(labels = labs, nw = nums_(sub("^[^\\d]*", "", L$text[si], perl = TRUE)), si = si)
+    list(labels = labs, nw = nums_(str_remove(L$text[si], "^[^\\d]*")), si = si)
   }
 
+  # one page: its new questions and options, its crosstab results, and headline values
   page_ <- function(pg, pno, poll_id, state) {
-    res <- list(); opts <- list(); qs <- list(); head_ <- list()
     rows <- rows_(pg$lines$text)
     blocks <- split_questions(rows)
     if (!length(blocks)) return(NULL)
-    for (b in blocks) {
-      if (b$ref %in% c(state$seen_q, vapply(qs, `[[`, "", "question_ref"))) next
-      qtext <- paste(b$text, collapse = " ")
+    new_blocks <- blocks %>%
+      discard(~ .x$ref %in% state$seen_q) %>%
+      { .[!duplicated(map_chr(., "ref"))] }
+    qs <- imap(new_blocks, function(b, i) {
+      qtext <- str_c(b$text, collapse = " ")
       base <- re_search("\\[(.*?)\\]", qtext)
-      wording <- py_strip(gsub("\\s*\\[.*?\\]\\s*", " ", qtext, perl = TRUE))
+      wording <- trim(str_replace_all(qtext, "\\s*\\[.*?\\]\\s*", " "))
       if (collapse_(wording) == collapse_(KNOWN_WORDING[[b$ref]])) wording <- KNOWN_WORDING[[b$ref]]
-      q <- list(poll_id = poll_id, question_ref = b$ref, stage = STAGE[[b$ref]], wording = wording)
-      q <- pyset(q, "base_text", if (is.null(base)) NULL else paste(strsplit(py_strip(base[2]), "\\s+", perl = TRUE)[[1]], collapse = " "))
-      q$order_in_questionnaire <- length(state$questions) + length(qs) + 1L
-      qs[[length(qs) + 1]] <- q
-      for (pos in seq_along(b$rows))
-        opts[[length(opts) + 1]] <- pyset(list(poll_id = poll_id, question_ref = b$ref, position = pos, label = b$rows[[pos]]$label),
-                                          "party_code", or_null(party_code1(b$rows[[pos]]$label)))
-    }
+      list(poll_id = poll_id, question_ref = b$ref, stage = STAGE[[b$ref]], wording = wording,
+           base_text = if (is.null(base)) NULL else str_squish(base[2]),
+           order_in_questionnaire = length(state$questions) + i)
+    })
+    opts <- new_blocks %>%
+      map(function(b) imap(b$rows, ~ list(poll_id = poll_id, question_ref = b$ref, position = .y, label = .x$label,
+                                          party_code = or_null(party_code1(.x$label))))) %>%
+      concat()
+
     cs <- columns_(pg, pno)
-    cols <- cs$labels; ncols <- length(cols)
-    colspec <- lapply(cols, function(c) if (c == "Total") c("Total", "Total") else c(group_(c), c))
+    ncols <- length(cs$labels)
+    spec <- tibble(label = cs$labels, group = if_else(label == "Total", "Total", map_chr(label, group_)))
     # 2025 layout: a current-VI block (Con Lab Lib Dem Reform UK) precedes the 2024-vote block
-    party <- which(vapply(colspec, `[`, "", 1) == "Vote in 2024 GE")
-    labs <- vapply(colspec[party], `[`, "", 2)
-    if (anyDuplicated(labs)) {
-      seen_l <- character(0)
-      for (i in party) {
-        if (colspec[[i]][2] %in% seen_l) break
-        seen_l <- c(seen_l, colspec[[i]][2]); colspec[[i]][1] <- "Voting intention"
-      }
-    }
-    samp <- Filter(function(r) !is.null(r$label) && grepl(SAMPLE, r$label, perl = TRUE) && length(r$nums) >= 1, rows)
-    nu <- nw <- rep(NA_real_, ncols)
-    for (r in samp) if (startsWith(tolower(r$label), "unw")) nu <- r$nums else nw <- r$nums
+    party <- which(spec$group == "Vote in 2024 GE")
+    first_repeat <- which(duplicated(spec$label[party]))[1]
+    if (!is.na(first_repeat)) spec$group[party[seq_len(first_repeat - 1)]] <- "Voting intention"
+    samp <- rows %>% keep(~ !is.null(.x$label) && str_detect(.x$label, SAMPLE) && length(.x$nums) >= 1)
+    unw <- map_lgl(samp, ~ str_starts(str_to_lower(.x$label), "unw"))
+    nu <- last(map(samp[unw], "nums")) %||% rep(NA_real_, ncols)
+    nw <- last(map(samp[!unw], "nums")) %||% rep(NA_real_, ncols)
     if (length(nu) != ncols || length(nw) != ncols) stop(sprintf("p%d: sample rows don't match %d columns", pno, ncols))
-    done <- state$total_done
-    for (b in blocks) for (r in b$rows) {
-      v <- r$nums
-      if (length(v) == ncols + 1) v <- v[-1]          # drop previous-wave Total
-      else if (length(v) != ncols) stop(sprintf("p%d %s %s: %d values, %d cols", pno, b$ref, r$label, length(v), ncols))
-      key <- paste(b$ref, r$label, sep = "\r")
-      for (j in seq_len(ncols)) {
-        if (is.na(v[j]) || (j == 1 && key %in% done)) next   # Total columns repeat on later pages
-        rec <- list(poll_id = poll_id, question_ref = b$ref, table_base = "as_published",
-                    break_var = colspec[[j]][1], break_label = colspec[[j]][2], break_std = break_std(colspec[[j]][1], colspec[[j]][2]),
-                    option_label = r$label)
-        rec <- pyset(rec, "party_code", or_null(party_code1(r$label)))
-        rec$pct <- v[j]; rec <- pyset(rec, "n_weighted", NULL)
-        rec <- pyset(rec, "n_unweighted_col", or_null(nu[j])); rec <- pyset(rec, "n_weighted_col", or_null(nw[j]))
-        res[[length(res) + 1]] <- rec
-      }
-      done <- c(done, key)
-      if (b$ref == "YG_HEADLINE") {
-        code <- party_code1(r$label); key2 <- if (is.na(code)) "\001" else code
-        head_[[key2]] <- (if (is.null(head_[[key2]])) 0 else head_[[key2]]) + v[1]
-      }
-    }
-    list(results = res, options = opts, questions = qs, headline = head_, total_done = done)
+
+    # every option row of every block; the Total column repeats on later pages, so it is kept once
+    opt_rows <- blocks %>%
+      map(function(b) map(b$rows, ~ list(ref = b$ref, label = .x$label, v = .x$nums))) %>%
+      concat() %>%
+      map(function(r) {
+        if (length(r$v) == ncols + 1) r$v <- r$v[-1]          # drop previous-wave Total
+        else if (length(r$v) != ncols) stop(sprintf("p%d %s %s: %d values, %d cols", pno, r$ref, r$label, length(r$v), ncols))
+        r$key <- str_c(r$ref, "\r", r$label)
+        r
+      })
+    keys <- map_chr(opt_rows, "key")
+    total_done <- keys %in% state$total_done | duplicated(keys)
+    res <- map2(opt_rows, total_done, function(r, done) {
+      keep(seq_len(ncols), ~ !is.na(r$v[.x]) && !(.x == 1 && done)) %>%
+        map(~ list(poll_id = poll_id, question_ref = r$ref, table_base = "as_published",
+                   break_var = spec$group[.x], break_label = spec$label[.x], break_std = break_std(spec$group[.x], spec$label[.x]),
+                   option_label = r$label, party_code = or_null(party_code1(r$label)), pct = r$v[.x], n_weighted = NULL,
+                   n_unweighted_col = or_null(nu[.x]), n_weighted_col = or_null(nw[.x])))
+    }) %>%
+      concat()
+    head_ <- opt_rows %>%
+      keep(~ .x$ref == "YG_HEADLINE") %>%
+      reduce(function(acc, r) {
+        code <- coalesce(party_code1(r$label), "\001")
+        acc[[code]] <- (acc[[code]] %||% 0) + r$v[1]
+        acc
+      }, .init = list())
+    list(results = res, options = opts, questions = qs, headline = head_, total_done = c(state$total_done, keys))
   }
 
   parse <- function(path, meta) {
     lay <- pdf_layout(path)
-    pages <- vapply(lay, function(p) paste(p$lines$text, collapse = "\n"), "")
+    pages <- map_chr(lay, ~ str_c(.x$lines$text, collapse = "\n"))
     first <- pages[1]
     m <- re_search("(?i)Sample size:\\s*([\\d,]+)\\s+(?:adults in (\\w+)|(\\w+) adults)", first)
-    n_total <- if (is.null(m)) NULL else as.integer(gsub(",", "", m[2], fixed = TRUE))
-    geo <- if (is.null(m)) "GB" else if (nzchar(m[3])) m[3] else m[4]
-    fw <- py_strip(re_search("Fieldwork:\\s*(.+)", first)[2])
+    n_total <- if (is.null(m)) NULL else as.integer(str_remove_all(m[2], ","))
+    geo <- if (is.null(m)) "GB" else if (m[3] != "") m[3] else m[4]
+    fw <- trim(re_search("Fieldwork:\\s*(.+)", first)[2])
     d <- parse_fieldwork(fw)
     poll_id <- sprintf("%s-%s", PID, iso(d$end))
     client <- re_search("(?m)^(YouGov[^\\n]*Survey Results)", first)
 
-    state <- list(results = list(), options = list(), questions = list(), headline = list(), seen_q = character(0), total_done = character(0))
-    for (pg in seq_along(pages)) {
-      t <- pages[pg]
-      if (!grepl("(?i)Sample\\s*size:", t, perl = TRUE) || grepl("Weighting Data", t, fixed = TRUE) || grepl("YouGov weights", t, fixed = TRUE)) next
+    # pages in order: a question is read once (its first page), and so is each option's Total
+    tables_page <- str_detect(pages, "(?i)Sample\\s*size:") & !str_detect(pages, fixed("Weighting Data")) &
+      !str_detect(pages, fixed("YouGov weights"))
+    state <- reduce(which(tables_page), function(state, pg) {
       upd <- page_(lay[[pg]], pg, poll_id, state)
-      if (is.null(upd)) next
-      state$results <- c(state$results, upd$results); state$options <- c(state$options, upd$options)
-      state$questions <- c(state$questions, upd$questions)
-      state$seen_q <- c(state$seen_q, vapply(upd$questions, `[[`, "", "question_ref"))
-      state$total_done <- upd$total_done
-      if (length(upd$headline) && !length(state$headline)) state$headline <- upd$headline
-    }
-    method_page <- pages[grepl("YouGov weights", pages, fixed = TRUE)][1]
+      if (is.null(upd)) return(state)
+      list(results = c(state$results, upd$results), options = c(state$options, upd$options),
+           questions = c(state$questions, upd$questions),
+           headline = if (length(upd$headline) && !length(state$headline)) upd$headline else state$headline,
+           seen_q = c(state$seen_q, map_chr(upd$questions, "question_ref")), total_done = upd$total_done)
+    }, .init = list(results = list(), options = list(), questions = list(), headline = list(),
+                    seen_q = character(0), total_done = character(0)))
+    method_page <- pages[str_detect(pages, fixed("YouGov weights"))][1]
     wt <- if (is.na(method_page)) NULL else re_search("(?s)(YouGov weights GB political surveys.*?carried out online\\.)", method_page)
-    bpc <- re_search("(YouGov is a member of the British Polling Council[^\\n]*)", paste(pages, collapse = "\n"))
-    hq <- Filter(function(q) q$question_ref == "YG_HEADLINE", state$questions)
-    hl_note <- if (length(hq)) hq[[1]]$base_text else NULL
+    bpc <- re_search("(YouGov is a member of the British Polling Council[^\\n]*)", str_c(pages, collapse = "\n"))
+    hl_note <- state$questions %>% keep(~ .x$question_ref == "YG_HEADLINE") %>% pluck(1, "base_text")
     poll <- new_poll(
-      PID, poll_id = poll_id, client = if (!is.null(client) && grepl("Times", client[2], fixed = TRUE)) "Sky / The Times" else NULL,
+      PID, poll_id = poll_id, client = if (!is.null(client) && str_detect(client[2], "Times")) "Sky / The Times" else NULL,
       commissioner_type = "media", fieldwork_start = iso(d$start), fieldwork_end = iso(d$end),
       published_date = meta$published_at, geography_sampled = geo, geography_vi_base = geo,
       panel_provider = "YouGov panel", sample_size_total = n_total,
-      weighting_text = if (is.null(wt)) NULL else paste(strsplit(py_strip(wt[2]), "\\s+", perl = TRUE)[[1]], collapse = " "),
+      weighting_text = if (is.null(wt)) NULL else str_squish(wt[2]),
       headline_table_ref = "YG_HEADLINE", headline_definition_text = hl_note,
-      headline_method = if (!is.null(hl_note) && grepl("MRP", hl_note, fixed = TRUE)) "mrp_modelled" else "direct",
-      bpc_statement = if (is.null(bpc)) NULL else py_strip(bpc[2]),
+      headline_method = if (!is.null(hl_note) && str_detect(hl_note, "MRP")) "mrp_modelled" else "direct",
+      bpc_statement = if (is.null(bpc)) NULL else trim(bpc[2]),
       source_page_url = meta$page_url, tables_url = meta$url, raw_file = meta$path,
       raw_sha256 = meta$sha256, scraper = SCRAPER, fieldwork_text = fw,
       notes = "Headline shares are YouGov's MRP projection from the constituency question, not a direct tabulation.")
     if (!length(state$headline)) poll$extraction_status <- "auto_no_headline"
     list(poll = poll, questions = state$questions, options = state$options, results = state$results,
-         headline = lapply(names(state$headline), function(k) list(poll_id = poll_id, party_code = if (k == "\001") NULL else k,
-                                                                   pct_from_tables = state$headline[[k]])))
+         headline = headline_records(poll_id, state$headline))
   }
 
   # ---------------------------------------------------------------- tracker spreadsheet backfill
@@ -268,69 +268,90 @@ yougov <- local({
             filename = sprintf("tracker_voting-intention_%s.xlsx", today), fetch_url = TRACKER)
   }
 
+  # a row's label (column A), or NULL if blank
+  lab <- function(S, i) { v <- cell_value(S, i, 1); if (is.null(v) || identical(v, "")) NULL else v }
+
+  # label -> value down one date column (a later row with the same label wins; a blank one drops it)
+  column_values <- function(S, j) {
+    reduce(seq_len(nrow(S$type))[-1], function(acc, i) {
+      k <- lab(S, i)
+      if (!is.null(k)) acc[[as.character(k)]] <- cell_value(S, i, j)
+      acc
+    }, .init = list())
+  }
+
+  # crosstab records for one date column, from every sheet (one sheet per break)
+  tracker_results <- function(sheets, j, poll_id) {
+    imap(sheets, function(S, sh) {
+      gv <- case_when(sh == "All adults" ~ "Total",
+                      sh %in% c("Conservative", "Labour", "Liberal Democrat", "Reform UK") ~ "Vote in 2024 GE",
+                      str_detect(sh, "Remain|Leave") ~ "EU Ref 2016",
+                      sh %in% c("Male", "Female") ~ "Gender",
+                      str_detect(sh, "^\\d") ~ "Age",
+                      sh %in% c("ABC1", "C2DE") ~ "Social grade",
+                      .default = "Region")
+      ub <- detect_index(seq_len(nrow(S$type)), ~ identical(lab(S, .x), "Unweighted base"))
+      nb <- if (ub) cell_value(S, ub, j)
+      seq_len(nrow(S$type))[-1] %>%
+        map(function(i) {
+          k <- lab(S, i); v <- cell_value(S, i, j)
+          if (is.null(k) || k %in% c("Unweighted base", "Base") || is.null(v)) return(NULL)
+          list(poll_id = poll_id, question_ref = "YG_TRACKER", table_base = "tracker_headline",
+               break_var = gv, break_label = sh, break_std = break_std(gv, sh), option_label = k,
+               party_code = or_null(party_code1(k)), pct = round_to(v * 100, 2), n_weighted = NULL,
+               n_unweighted_col = nb, n_weighted_col = NULL)
+        }) %>%
+        compact()
+    }) %>%
+      unname() %>%
+      concat()
+  }
+
   # Headline-only polls from YouGov's tracker download for weeks with no results PDF. Columns are
   # dated by fieldwork end; values are rounded headline shares (the MRP headline: they match the
   # PDFs), with 'Other' including Restore Britain and Your Party. `have` = fieldwork_end dates
-  # already covered by a PDF. Returns list(polls, checks).
+  # already covered by a PDF, whose headlines are returned as checks instead. Returns list(polls, checks).
   parse_tracker <- function(path, meta, have) {
     wb <- xl_open(path); on.exit(xl_close(wb))
-    sheets <- setNames(lapply(wb$sheets, function(n) xl_sheet(wb, n)), wb$sheets)
+    sheets <- map(set_names(wb$sheets), ~ xl_sheet(wb, .x))
     A <- sheets[["All adults"]]
-    lab <- function(S, i) { v <- cell_value(S, i, 1); if (is.null(v) || identical(v, "")) NULL else v }
     question <- cell_value(A, 1, 1)
     dcols <- which(A$type[1, ] != "")[-1]
-    dates <- substr(A$str[1, dcols], 1, 10)
-    polls <- list(); checks <- list()
-    for (q in seq_along(dates)) {
-      j <- dcols[q]; dte <- dates[q]
-      rows <- list()
-      for (i in seq_len(nrow(A$type))[-1]) { k <- lab(A, i); if (!is.null(k)) rows[[as.character(k)]] <- cell_value(A, i, j) }
-      head_ <- list()
-      for (k in names(rows)) {
-        v <- rows[[k]]
-        if (is.numeric(v) && !(k %in% c("Unweighted base", "Base"))) {
-          code <- party_code1(k); head_[[if (is.na(code)) "\001" else code]] <- pyround(v * 100, 2)
-        }
-      }
-      if (dte %in% have) { checks[[dte]] <- head_; next }
-      poll_id <- sprintf("%s-%s", PID, dte)
-      results <- list()
-      for (sh in names(sheets)) {
-        S <- sheets[[sh]]
-        gv <- if (sh == "All adults") "Total" else if (sh %in% c("Conservative", "Labour", "Liberal Democrat", "Reform UK")) "Vote in 2024 GE"
-          else if (grepl("Remain", sh, fixed = TRUE) || grepl("Leave", sh, fixed = TRUE)) "EU Ref 2016"
-          else if (sh %in% c("Male", "Female")) "Gender" else if (grepl("^\\d", sh, perl = TRUE)) "Age"
-          else if (sh %in% c("ABC1", "C2DE")) "Social grade" else "Region"
-        ub <- which(vapply(seq_len(nrow(S$type)), function(i) identical(lab(S, i), "Unweighted base"), TRUE))[1]
-        nb <- if (is.na(ub)) NULL else cell_value(S, ub, j)
-        for (i in seq_len(nrow(S$type))[-1]) {
-          k <- lab(S, i); v <- cell_value(S, i, j)
-          if (is.null(k) || k %in% c("Unweighted base", "Base") || is.null(v)) next
-          rec <- list(poll_id = poll_id, question_ref = "YG_TRACKER", table_base = "tracker_headline",
-                      break_var = gv, break_label = sh, break_std = break_std(gv, sh), option_label = k)
-          rec <- pyset(rec, "party_code", or_null(party_code1(k)))
-          rec$pct <- pyround(v * 100, 2); rec <- pyset(rec, "n_weighted", NULL)
-          rec <- pyset(rec, "n_unweighted_col", nb); rec <- pyset(rec, "n_weighted_col", NULL)
-          results[[length(results) + 1]] <- rec
-        }
-      }
-      poll <- new_poll(
-        PID, poll_id = poll_id, client = "Sky / The Times", commissioner_type = "media",
-        fieldwork_start = NULL, fieldwork_end = dte, published_date = NULL, panel_provider = "YouGov panel",
-        sample_size_vi_unweighted = rows[["Unweighted base"]], headline_table_ref = "YG_TRACKER",
-        headline_definition_text = "YouGov voting intention tracker download (headline figures, rounded)",
-        headline_method = "mrp_modelled_assumed", source_page_url = TRACKER_PAGE, tables_url = TRACKER,
-        raw_file = meta$path, raw_sha256 = meta$sha256, scraper = paste0(SCRAPER, "+tracker"),
-        extraction_status = "headline_only",
-        notes = paste0("From YouGov's tracker spreadsheet: headline only, rounded, no fieldwork start or ",
-                       "question detail; Other includes Restore Britain and Your Party. Column date taken ",
-                       "as fieldwork end. Headline method before 10 Mar 2026 not confirmed."))
-      polls[[length(polls) + 1]] <- list(
-        poll = poll, questions = list(pyset(list(poll_id = poll_id, question_ref = "YG_TRACKER", stage = "vi_headline_derived",
-                                                 wording = question), "base_text", NULL) |> c(list(order_in_questionnaire = 1L))),
-        options = list(), results = results,
-        headline = lapply(names(head_), function(k) list(poll_id = poll_id, party_code = if (k == "\001") NULL else k, pct_from_tables = head_[[k]])))
-    }
+    weeks <- map2(dcols, str_sub(A$str[1, dcols], 1, 10), function(j, dte) {
+      rows <- column_values(A, j)
+      shares <- rows %>%
+        keep(is.numeric) %>%
+        discard_at(c("Unweighted base", "Base")) %>%
+        { reduce2(names(.), unname(.), function(acc, k, v) {
+            acc[[coalesce(party_code1(k), "\001")]] <- round_to(v * 100, 2)
+            acc
+          }, .init = list()) }
+      list(j = j, date = dte, rows = rows, shares = shares)
+    })
+    checks <- weeks %>%
+      keep(~ .x$date %in% have) %>%
+      reduce(function(acc, w) { acc[[w$date]] <- w$shares; acc }, .init = list())
+    polls <- weeks %>%
+      discard(~ .x$date %in% have) %>%
+      map(function(w) {
+        poll_id <- sprintf("%s-%s", PID, w$date)
+        poll <- new_poll(
+          PID, poll_id = poll_id, client = "Sky / The Times", commissioner_type = "media",
+          fieldwork_start = NULL, fieldwork_end = w$date, published_date = NULL, panel_provider = "YouGov panel",
+          sample_size_vi_unweighted = w$rows[["Unweighted base"]], headline_table_ref = "YG_TRACKER",
+          headline_definition_text = "YouGov voting intention tracker download (headline figures, rounded)",
+          headline_method = "mrp_modelled_assumed", source_page_url = TRACKER_PAGE, tables_url = TRACKER,
+          raw_file = meta$path, raw_sha256 = meta$sha256, scraper = str_c(SCRAPER, "+tracker"),
+          extraction_status = "headline_only",
+          notes = str_c("From YouGov's tracker spreadsheet: headline only, rounded, no fieldwork start or ",
+                        "question detail; Other includes Restore Britain and Your Party. Column date taken ",
+                        "as fieldwork end. Headline method before 10 Mar 2026 not confirmed."))
+        list(poll = poll,
+             questions = list(list(poll_id = poll_id, question_ref = "YG_TRACKER", stage = "vi_headline_derived",
+                                   wording = question, base_text = NULL, order_in_questionnaire = 1L)),
+             options = list(), results = tracker_results(sheets, w$j, poll_id),
+             headline = headline_records(poll_id, w$shares))
+      })
     list(polls = polls, checks = checks)
   }
   environment()

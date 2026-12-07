@@ -15,61 +15,67 @@ suppressPackageStartupMessages(library(httr2))
 
 IDS <- outp("datawrapper_chart_ids.json")
 API <- "https://api.datawrapper.de/v3"
-P <- data.frame(code = c("LAB", "CON", "REF", "LD", "GRN"),
-                name = c("Labour", "Conservative", "Reform UK", "Lib Dem", "Green"),
-                col = c("#E4003B", "#0087DC", "#12B6CF", "#FAA61A", "#02A95B"), stringsAsFactors = FALSE)
+P <- tibble(code = c("LAB", "CON", "REF", "LD", "GRN"),
+            name = c("Labour", "Conservative", "Reform UK", "Lib Dem", "Green"),
+            col = c("#E4003B", "#0087DC", "#12B6CF", "#FAA61A", "#02A95B"))
 FROM <- "2024-07-05"
 
 call_dw <- function(method, path, body = NULL, ctype = "application/json", raw = FALSE) {
-  req <- request(paste0(API, path)) |> req_method(method) |> req_timeout(120) |>
-    req_headers(Authorization = paste("Bearer", Sys.getenv("DW_KEY")))
-  if (!is.null(body)) {
-    req <- if (is.character(body)) req_body_raw(req, body, type = ctype) else
-      req_body_raw(req, toJSON(body, auto_unbox = TRUE, null = "null"), type = "application/json")
-  }
+  req <- request(str_c(API, path)) %>%
+    req_method(method) %>%
+    req_timeout(120) %>%
+    req_headers(Authorization = str_c("Bearer ", Sys.getenv("DW_KEY")))
+  if (is.character(body)) req <- req_body_raw(req, body, type = ctype)
+  else if (!is.null(body)) req <- req_body_raw(req, toJSON(body, auto_unbox = TRUE, null = "null"), type = "application/json")
   resp <- req_perform(req)
   if (raw) return(resp_body_raw(resp))
-  if (grepl("^application/json", resp_content_type(resp) %||% "") && length(resp_body_raw(resp))) resp_body_json(resp) else NULL
+  if (str_detect(resp_content_type(resp) %||% "", "^application/json") && length(resp_body_raw(resp))) resp_body_json(resp)
 }
 
+# one row per day of the average (the five lines), plus one row per poll on its fieldwork-end date with that
+# poll's shares in the 'poll' columns
 build_csv <- function() {
-  a <- read_chr(outp("average_daily.csv"))
-  a <- a[a$date >= FROM, ]
-  days <- sort(unique(a$date), method = "radix")
-  polls <- read_chr(outp("average_inputs.csv"))
-  polls <- polls[polls$included == "True" & polls$fieldwork_end >= FROM, ]
-  header <- c("Date", P$name, paste(P$name, "poll"))
-  rows <- character(0)
-  for (d in days) {
-    ad <- a[a$date == d, ]
-    line <- vapply(P$code, function(k) if (k %in% ad$party) sprintf("%.1f", num(ad$share[ad$party == k])) else "", "")
-    dp <- polls[polls$fieldwork_end == d, ]
-    if (!nrow(dp)) rows <- c(rows, paste(c(d, line, rep("", nrow(P))), collapse = ","))
-    for (j in seq_len(nrow(dp))) {
-      rows <- c(rows, paste(c(d, line, vapply(P$code, function(k) sprintf("%.0f", num(dp[[k]][j])), "")), collapse = ","))
-    }
-  }
-  list(text = paste0(paste(c(paste(header, collapse = ","), rows), collapse = "\n"), "\n"),
-       n_polls = nrow(polls), last = days[length(days)])
+  avg <- read_chr(outp("average_daily.csv")) %>%
+    filter(date >= FROM)
+  lines <- avg %>%
+    filter(party %in% P$code) %>%
+    transmute(Date = date, series = P$name[match(party, P$code)], share = sprintf("%.1f", num(share))) %>%
+    pivot_wider(names_from = series, values_from = share)
+  polls <- read_chr(outp("average_inputs.csv")) %>%
+    filter(included == "True", fieldwork_end >= FROM)
+  dots <- polls %>%
+    transmute(Date = fieldwork_end, across(all_of(P$code), ~ sprintf("%.0f", num(.x)))) %>%
+    rename_with(~ str_c(P$name[match(.x, P$code)], " poll"), all_of(P$code))
+  rows <- tibble(Date = sort(unique(avg$date), method = "radix")) %>%
+    left_join(lines, by = "Date") %>%
+    left_join(dots, by = "Date", relationship = "one-to-many")
+  rows[setdiff(c(P$name, str_c(P$name, " poll")), names(rows))] <- NA_character_    # a series with no data yet
+  rows <- rows %>%
+    select(Date, all_of(c(P$name, str_c(P$name, " poll")))) %>%
+    mutate(across(everything(), ~ replace_na(.x, "")))
+  text <- c(str_c(names(rows), collapse = ","), exec(str_c, !!!rows, sep = ",")) %>%
+    str_c(collapse = "\n")
+  list(text = str_c(text, "\n"), n_polls = nrow(polls), last = last(rows$Date))
 }
 
 metadata <- function(n_polls, last) {
-  lines <- list(); colors <- list()
-  for (i in seq_len(nrow(P))) {
-    nm <- P$name[i]
-    lines[[nm]] <- list(width = "style1", symbols = list(enabled = FALSE), directLabel = TRUE)
-    lines[[paste(nm, "poll")]] <- list(width = "invisible", opacity = 0.35, directLabel = FALSE,
-                                       symbols = list(on = "every", size = 3, style = "fill", enabled = TRUE, opacity = 0.35))
-  }
-  for (i in seq_len(nrow(P))) colors[[P$name[i]]] <- P$col[i]
-  for (i in seq_len(nrow(P))) colors[[paste(P$name[i], "poll")]] <- P$col[i]
+  series <- as.vector(rbind(P$name, str_c(P$name, " poll")))           # Labour, Labour poll, Conservative, ...
+  lines <- map(set_names(series), function(s) {
+    if (str_ends(s, " poll")) {
+      list(width = "invisible", opacity = 0.35, directLabel = FALSE,
+           symbols = list(on = "every", size = 3, style = "fill", enabled = TRUE, opacity = 0.35))
+    } else {
+      list(width = "style1", symbols = list(enabled = FALSE), directLabel = TRUE)
+    }
+  })
+  colors <- as.list(set_names(c(P$col, P$col), c(P$name, str_c(P$name, " poll"))))
   list(
     describe = list(
       intro = "Westminster voting intention, % (the Times poll average and every poll since the 2024 general election)",
-      `source-name` = paste("YouGov, More in Common, Find Out Now, Opinium, Survation, BMG, Freshwater Strategy,",
+      `source-name` = str_c("YouGov, More in Common, Find Out Now, Opinium, Survation, BMG, Freshwater Strategy, ",
                             "Trajectory, Ipsos, Deltapoll; Times analysis"),
       byline = ""),
-    annotate = list(notes = paste0(
+    annotate = list(notes = str_c(
       "Dots are individual polls (", n_polls, " since 5 July 2024), read from each pollster's own data tables. ",
       "Lines are the Times average: a Kalman filter that allows for each pollster's house effect, with the history ",
       "smoothed using later polls. Latest: ", last, ". Great Britain.")),
@@ -90,17 +96,17 @@ main <- function() {
   if (is.null(cid)) {
     cid <- call_dw("POST", "/charts", list(title = "The Times poll tracker", type = "d3-lines"))$id
     ids$poll_tracker <- cid
-    write_text(paste0(to_pyjson(ids, indent = 1), "\n"), IDS)
+    write_text(str_c(json_text(ids, indent = 1), "\n"), IDS)
     data_only <- FALSE
   }
-  call_dw("PUT", paste0("/charts/", cid, "/data"), b$text, ctype = "text/csv")
-  if (!data_only) call_dw("PATCH", paste0("/charts/", cid), list(language = "en-GB", metadata = metadata(b$n_polls, b$last)))
+  call_dw("PUT", str_c("/charts/", cid, "/data"), b$text, ctype = "text/csv")
+  if (!data_only) call_dw("PATCH", str_c("/charts/", cid), list(language = "en-GB", metadata = metadata(b$n_polls, b$last)))
   cat(sprintf("chart %s: %d rows, %d polls, latest %s (%s); draft, not published\n", cid,
-              lengths(regmatches(b$text, gregexpr("\n", b$text))) - 1, b$n_polls, b$last,
+              str_count(b$text, "\n") - 1, b$n_polls, b$last,
               if (data_only) "data only" else "data + settings"))
   cat(sprintf("edit: https://app.datawrapper.de/chart/%s/visualize\n", cid))
   tryCatch({
-    png <- call_dw("GET", paste0("/charts/", cid, "/export/png?width=900&zoom=2&plain=false"), raw = TRUE)
+    png <- call_dw("GET", str_c("/charts/", cid, "/export/png?width=900&zoom=2&plain=false"), raw = TRUE)
     writeBin(png, outp("datawrapper_tracker_preview.png"))
     cat("preview: outputs/datawrapper_tracker_preview.png\n")
   }, error = function(e) cat(sprintf("no preview export (%s)\n", conditionMessage(e))))
