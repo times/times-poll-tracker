@@ -24,8 +24,10 @@ It works on any machine with a copy of this repo, even with none of the old raw 
 
 **First time on a new machine:**
 
+The code is all R (4.3 or later). Install the packages it uses once:
+
 ```bash
-python3 -m pip install --user -r requirements.txt
+Rscript -e 'install.packages(c("jsonlite", "httr2", "xml2", "pdftools", "digest", "data.table", "ggplot2"))'
 ```
 
 ## The ten pollsters
@@ -67,7 +69,7 @@ It's a Kalman filter with house effects. It runs faster when a "momentum check" 
 
 ## Group averages
 
-`tracker/groups.py` builds the average for different groups from the crosstabs:
+`R/groups.R` builds the average for different groups from the crosstabs:
 - sex;
 - age (18-34, 35-64, 65+);
 - social grade (ABC1, C2DE);
@@ -80,8 +82,8 @@ Each group is measured against its own poll. For every poll, the method takes th
 
 ## Pollster leans and undecided voters
 
-- **Leans** (`tracker/leans.py`): the average estimates a lean for each pollster and party. The widget shows it relative to the other firms (centred), with a margin of error taken from the filter. A pale figure means the lean is within that margin.
-- **Undecided** (`tracker/undecided.py`): "don't know" as a share of people who would vote, from each firm's first voting intention question (won't vote and refused are left out), smoothed with a lean per firm.
+- **Leans** (`R/leans.R`): the average estimates a lean for each pollster and party. The widget shows it relative to the other firms (centred), with a margin of error taken from the filter. A pale figure means the lean is within that margin.
+- **Undecided** (`R/undecided.R`): "don't know" as a share of people who would vote, from each firm's first voting intention question (won't vote and refused are left out), smoothed with a lean per firm.
   - Which way the undecided lean comes from follow-up questions put only to the undecided. That's Ipsos and More in Common, pooled over six months.
   - A follow-up is only used if it was asked of under half the first question's sample.
   - YouGov's follow-up goes to everyone, so it isn't used. BMG's follow-up table is misread by its parser, so it's left out until that parser is fixed.
@@ -97,35 +99,40 @@ Each group is measured against its own poll. For every poll, the method takes th
 
 Each block has a standalone page with the same name (`flows.html`, `leans.html`, `undecided.html`).
 
-- `react/PollTracker.jsx`: the headline tracker as a React component (React 16.8+, no other dependencies, styles included). `<PollTracker />` reads `widget.json` from GitHub; pass `src` for another URL or `data` to skip the fetch. To preview it with no build step, serve the repo root (`python3 -m http.server`) and open `/widget/react/demo.html`. It isn't built from the block, so a change to `poll_tracker_block.html` needs making here too.
+- `react/PollTracker.jsx`: the headline tracker as a React component (React 16.8+, no other dependencies, styles included). `<PollTracker />` reads `widget.json` from GitHub; pass `src` for another URL or `data` to skip the fetch. To preview it with no build step, serve the repo root with any static file server and open `/widget/react/demo.html`. It isn't built from the block, so a change to `poll_tracker_block.html` needs making here too.
 
-It reads `outputs/widget.json` live from this repo (the `data-src` attribute). It shows the headline averages large, a simplified chart (past year or since the election), any momentum flag, and the latest polls. The fonts and styles are those of the Times budget calculators. The file is ASCII-only: rebuild the standalone pages with `python3 scripts/build_widget.py` after editing a block.
+It reads `outputs/widget.json` live from this repo (the `data-src` attribute). It shows the headline averages large, a simplified chart (past year or since the election), any momentum flag, and the latest polls. The fonts and styles are those of the Times budget calculators. The file is ASCII-only: rebuild the standalone pages with `Rscript R/build_widget.R` after editing a block.
 
 ## Datawrapper
 
-Chart `3Jawe` (draft). It shows the average lines plus every poll as dots, and is built by `scripts/datawrapper_tracker.py`. Use `--data-only` for refreshes so hand edits in Datawrapper stay.
+Chart `3Jawe` (draft). It shows the average lines plus every poll as dots, and is built by `R/datawrapper_tracker.R`. Use `--data-only` for refreshes so hand edits in Datawrapper stay.
 
 ## Rebuilding from scratch (needs the raw files)
 
 ```bash
-python3 -m tracker.run --since 2024-07-01   # discover and download everything (slow)
-python3 -m tracker.run --reparse            # re-read archived files after a parser change
-python3 -m tracker.build_tables             # rebuild outputs from per-poll JSON
-python3 -m tracker.update --seed            # rebuild registry/files_seen.csv from the local archive
-python3 -m tracker.testdata && python3 -m tracker.replay && python3 -m tracker.replay_v03   # method tests
+Rscript R/run.R --since 2024-07-01   # discover and download everything (slow)
+Rscript R/run.R --reparse            # re-read archived files after a parser change
+Rscript R/build_tables.R             # rebuild outputs from per-poll JSON
+Rscript R/update.R --seed            # rebuild registry/files_seen.csv from the local archive
+Rscript R/testdata.R && Rscript R/replay.R && Rscript R/replay_v03.R   # method tests
 ```
 
-## Code (`tracker/`)
+## Code (`R/`)
+
+All the code is R, run with `Rscript` from the repo root.
 
 | File | What it does |
 |---|---|
-| `scrapers/<pollster>.py` | How each pollster's polls are found and read |
-| `common.py` | Downloads, archive, dates, party codes, table parsers |
-| `update.py` | The incremental updater |
-| `average.py`, `methods.py` | The average, the Kalman filter and the momentum check |
-| `momentum.py` | Momentum check outputs |
-| `widget_data.py` | `widget.json` |
-| `replay*.py`, `testdata.py` | Method tests on past elections (Wikipedia poll lists, test use only) |
+| `scrapers/<pollster>.R` | How each pollster's polls are found and read |
+| `common.R`, `scrape.R` | Shared helpers; downloads, archive, dates, party codes, spreadsheet and PDF table readers |
+| `update.R` | The incremental updater |
+| `run.R`, `build_tables.R` | Full download or re-parse, and rebuilding the master CSVs from per-poll JSON |
+| `average.R`, `methods.R` | The average, the Kalman filter and the momentum check |
+| `momentum.R` | Momentum check outputs |
+| `widget_data.R`, `groups.R`, `leans.R`, `undecided.R` | Data for the widgets |
+| `chart_average.R`, `datawrapper_tracker.R`, `build_widget.R` | Quick-look chart, Datawrapper refresh, standalone widget pages |
+| `summary.R` | The summary printed at the end of `./update.sh` |
+| `replay*.R`, `testdata.R`, `chart_replay.R` | Method tests on past elections (Wikipedia poll lists, test use only) |
 
 ## Notes
 

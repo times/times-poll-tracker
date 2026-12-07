@@ -4,10 +4,10 @@
 
 | | Code | Outputs |
 |---|---|---|
-| Average | `tracker/average.py` (filter in `tracker/methods.py`) | `outputs/average_daily.csv` (Kalman, published), `average_house_effects.csv`, `average_window_daily.csv` (v0.1, comparison and Restore Britain), `average_inputs.csv` |
-| Momentum check | `tracker/momentum.py` | `outputs/momentum_latest.json`, `momentum_daily.csv` |
-| Replay test | `tracker/replay.py` | `outputs/replay_scores.csv`, `replay_snapshots.csv`, `replay_momentum_flags.csv`, `replay_daily.csv` |
-| Charts | `scripts/chart_average.py`, `scripts/chart_replay.py` | `outputs/chart_average.png`, `outputs/chart_replay.png` |
+| Average | `R/average.R` (filter in `R/methods.R`) | `outputs/average_daily.csv` (Kalman, published), `average_house_effects.csv`, `average_window_daily.csv` (v0.1, comparison and Restore Britain), `average_inputs.csv` |
+| Momentum check | `R/momentum.R` | `outputs/momentum_latest.json`, `momentum_daily.csv` |
+| Replay test | `R/replay.R` | `outputs/replay_scores.csv`, `replay_snapshots.csv`, `replay_momentum_flags.csv`, `replay_daily.csv` |
+| Charts | `R/chart_average.R`, `R/chart_replay.R` | `outputs/chart_average.png`, `outputs/chart_replay.png` |
 
 ## Which polls go in
 
@@ -50,7 +50,7 @@ v0.2 was accurate but looked jumpy. That had two causes:
 1. The chart drew the history from each day's real-time estimate.
 2. The live estimate moved with every poll.
 
-v0.3 changes three things, all tested by replay (`tracker/replay_v03.py`, `outputs/replay_v03_scores.csv`):
+v0.3 changes three things, all tested by replay (`R/replay_v03.R`, `outputs/replay_v03_scores.csv`):
 
 1. **The history is smoothed with later polls.** It uses a Rauch-Tung-Striebel smoother over the same filter. The latest point is still the forward-only live estimate, so the warning is untouched. Past days are revised as new polls arrive, as on any serious tracker.
    - Effect: the drawn line's direction reversals fall from 19–37 per 100 days to 3–11, staying within 0.3–0.6 points of the hindsight benchmark.

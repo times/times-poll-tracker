@@ -135,7 +135,10 @@ parse_fieldwork <- function(text, default_year = NA) {
   s <- as.Date(sprintf("%04d-%02d-%02d", yr[1], mon[1], day[1]))
   e <- as.Date(sprintf("%04d-%02d-%02d", yr[n], mon[n], day[n]))
   if (is.na(s) || is.na(e)) stop(sprintf("bad date in %s", text))
-  if (s > e) s <- as.Date(sprintf("%04d-%02d-%02d", yr[1] - 1, mon[1], day[1]))   # '30 December - 2 January 2027'
+  if (s > e && mon[1] == mon[n] && yr[1] == yr[n]) {        # 'Thursday 30th to Wednesday 5th November': month left off the start
+    pm <- if (mon[1] == 1) c(yr[1] - 1, 12) else c(yr[1], mon[1] - 1)
+    s <- as.Date(sprintf("%04d-%02d-%02d", pm[1], pm[2], day[1]))
+  } else if (s > e) s <- as.Date(sprintf("%04d-%02d-%02d", yr[1] - 1, mon[1], day[1]))   # '30 December - 2 January 2027'
   list(start = s, end = e)
 }
 
@@ -866,4 +869,74 @@ write_crosstabs <- function(rows, replace_ids = NULL) {
     write_pycsv(df, path)
   }
   length(touched)
+}
+
+# ---------------------------------------------------------------- PDFs
+
+# Text of each page from pdftools (layout mode), runs of spaces collapsed and blank lines dropped,
+# so a table row reads "Label 12 34 56" as pypdf gave it. Empty cells drop out, as they did there.
+pdf_pages <- function(path) {
+  vapply(pdftools::pdf_text(path), function(p) {
+    l <- py_strip(gsub("[ \t ]+", " ", strsplit(p, "\n", fixed = TRUE)[[1]], perl = TRUE))
+    paste(l[nzchar(l)], collapse = "\n")
+  }, "", USE.NAMES = FALSE)
+}
+
+# Python repr() of a string and of a list of strings (used in notes text)
+py_repr <- function(s) {
+  s <- gsub("\\", "\\\\", s, fixed = TRUE)
+  s <- gsub("\n", "\\n", gsub("\r", "\\r", gsub("\t", "\\t", s, fixed = TRUE), fixed = TRUE), fixed = TRUE)
+  if (grepl("'", s, fixed = TRUE) && !grepl("\"", s, fixed = TRUE)) return(paste0("\"", s, "\""))
+  paste0("'", gsub("'", "\\'", s, fixed = TRUE), "'")
+}
+py_repr_list <- function(x) paste0("[", paste(vapply(x, py_repr, ""), collapse = ", "), "]")
+
+# first match of a regex: list(match, groups...) or NULL (perl syntax)
+re_search <- function(rx, text) {
+  m <- regexec(rx, text, perl = TRUE)[[1]]
+  if (m[1] == -1) return(NULL)
+  regmatches(text, list(m))[[1]]
+}
+
+# Words of each page (pdftools::pdf_data) grouped into lines by position. A row whose label is
+# wrapped onto lines above and below its numbers (so the numbers sit on a line of their own) gets
+# its label back: text-only lines just above/below and wholly left of the numbers are joined to it.
+# Returns per page list(words = data frame with a 'line' column, lines = data frame(id, y, text)).
+NUMWORD <- "^\\d[\\d,]*(\\.\\d+)?%?$"
+pdf_layout <- function(path, tol = 0.5, wrap_gap = 0.9) {   # both in units of the font height
+  lapply(pdftools::pdf_data(path), function(w) {
+    w <- as.data.frame(w, stringsAsFactors = FALSE)
+    if (!nrow(w)) return(list(words = cbind(w, line = integer(0)), lines = data.frame(id = integer(0), y = numeric(0), text = character(0))))
+    w <- w[order(w$y, w$x), ]
+    line <- integer(nrow(w)); cur <- 0L; y0 <- -Inf
+    for (i in seq_len(nrow(w))) { if (w$y[i] - y0 > tol * max(w$height[i], 1)) { cur <- cur + 1L; y0 <- w$y[i] }; line[i] <- cur }
+    w$line <- line
+    w <- w[order(w$line, w$x), ]
+    w$num <- grepl(NUMWORD, w$text, perl = TRUE)
+    ids <- unique(w$line)
+    ly <- vapply(ids, function(k) min(w$y[w$line == k]), 0)
+    isnum <- vapply(ids, function(k) all(w$num[w$line == k]), TRUE)
+    anynum <- vapply(ids, function(k) any(w$num[w$line == k]), TRUE)
+    xmin <- vapply(ids, function(k) min(w$x[w$line == k]), 0)
+    xmax <- vapply(ids, function(k) max(w$x[w$line == k] + w$width[w$line == k]), 0)
+    lh <- vapply(ids, function(k) max(w$height[w$line == k]), 0)
+    owner <- ids
+    for (k in seq_along(ids)) {
+      if (!isnum[k]) next
+      for (j in c(k - 1, k + 1)) {
+        if (j < 1 || j > length(ids) || owner[j] != ids[j] || anynum[j] || isnum[j]) next
+        if (xmax[j] < xmin[k] && abs(ly[k] - ly[j]) <= wrap_gap * lh[k]) owner[j] <- ids[k]
+      }
+    }
+    w$from <- w$line
+    w$line <- owner[match(w$line, ids)]
+    # merged lines: label words (from above, then below) before the line's own words
+    moved <- w$from != w$line
+    w <- w[order(w$line, !moved, ifelse(moved, w$from, 0), w$x), ]
+    keep <- ids[owner == ids]
+    lines <- data.frame(id = keep, y = ly[match(keep, ids)],
+                        text = vapply(keep, function(k) paste(w$text[w$line == k], collapse = " "), ""),
+                        stringsAsFactors = FALSE)
+    list(words = w, lines = lines)
+  })
 }

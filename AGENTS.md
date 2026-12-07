@@ -33,7 +33,7 @@ If no polls were added, say so plainly; that's normal between polling days.
 
 ## First time on a new machine
 
-If `./update.sh` fails with a missing Python module, run `python3 -m pip install --user -r requirements.txt`, then run `./update.sh` again. Raw downloads are kept locally in `data/`, which is not committed, so a fresh machine starts without them. That's expected and fine.
+The code is all R. If `./update.sh` fails with `there is no package called ...`, run `Rscript -e 'install.packages(c("jsonlite", "httr2", "xml2", "pdftools", "digest", "data.table", "ggplot2"))'`, then run `./update.sh` again. Raw downloads are kept locally in `data/`, which is not committed, so a fresh machine starts without them. That's expected and fine.
 
 ## If something goes wrong
 
@@ -47,6 +47,6 @@ If `./update.sh` fails with a missing Python module, run `python3 -m pip install
 - Commit straight to `main`. No branches or pull requests.
 - Never commit `data/` (raw files) or any API key.
 - The pollster list and inclusion rules are in `registry/pollsters.json` and `notes/pollster_audit.md`. Don't add or drop pollsters unless asked.
-- The widgets are `widget/poll_tracker_block.html` (headline tracker), `demographics_block.html` (groups), `flows_block.html` (where 2024 voters went), `leans_block.html` (pollster leans) and `undecided_block.html` (undecided voters). After editing any of them, run `python3 scripts/build_widget.py`, which rebuilds the standalone pages and checks the blocks are ASCII-only.
+- The widgets are `widget/poll_tracker_block.html` (headline tracker), `demographics_block.html` (groups), `flows_block.html` (where 2024 voters went), `leans_block.html` (pollster leans) and `undecided_block.html` (undecided voters). After editing any of them, run `Rscript R/build_widget.R`, which rebuilds the standalone pages and checks the blocks are ASCII-only.
 
 More detail is in `README.md`.

@@ -111,6 +111,43 @@ run_pollster <- function(pid, since = "2026-01-01", reparse = FALSE) {
   invisible(counts)
 }
 
+# Backfill YouGov weeks with no results PDF from the tracker spreadsheet, and check the PDF
+# headlines against it (tracker 'Other' = PDF RB + YP + OTH)
+yougov_tracker <- function(reparse) {
+  if (reparse) {
+    m <- load_manifest()
+    rows <- m[grepl("tracker_voting-intention", m$path, fixed = TRUE), ]
+    if (!nrow(rows)) return(invisible())
+    meta <- as.list(rows[order(rows$path, method = "radix"), ][nrow(rows), ])
+  } else meta <- as.list(SCRAPERS$yougov$fetch_tracker())
+  have <- list()
+  for (f in list.files(file.path(EXTRACTED, "yougov"), "\\.json$", full.names = TRUE)) {
+    d <- read_json_file(f)
+    if (d$poll$extraction_status != "headline_only")
+      have[[d$poll$fieldwork_end]] <- setNames(lapply(d$headline, `[[`, "pct_from_tables"), vapply(d$headline, `[[`, "", "party_code"))
+  }
+  out <- SCRAPERS$yougov$parse_tracker(file.path(REPO, meta$path), meta, names(have))
+  for (d in out$polls) write_extracted(d)
+  bad <- list()
+  for (date in names(out$checks)) {
+    t <- out$checks[[date]]; pdf <- have[[date]]
+    oth <- 0; for (k in c("OTH", "RB", "YP")) if (!is.null(pdf[[k]])) oth <- oth + pdf[[k]]
+    pdf <- pdf[setdiff(names(pdf), c("OTH", "RB", "YP"))]; pdf$OTH <- oth
+    # OTH is a sum of three separately rounded PDF figures, so allow 1.5pt there
+    diff <- list()
+    for (k in union(names(t), names(pdf))) {
+      a <- if (is.null(t[[k]])) 0 else t[[k]]; b <- if (is.null(pdf[[k]])) 0 else pdf[[k]]
+      if (abs(a - b) > (if (k == "OTH") 1.5 else 0.5)) diff[[k]] <- c(a, b)
+    }
+    if (length(diff)) bad[[date]] <- diff
+  }
+  cat(sprintf("  tracker: %d headline-only weeks added; %d/%d PDF polls match the tracker\n",
+              length(out$polls), length(out$checks) - length(bad), length(out$checks)))
+  for (date in names(bad))
+    cat(sprintf("    mismatch %s: {%s}\n", date, paste(sprintf("'%s': (%s, %s)", names(bad[[date]]),
+        vapply(bad[[date]], function(z) pyfloat(z[1]), ""), vapply(bad[[date]], function(z) pyfloat(z[2]), "")), collapse = ", ")))
+}
+
 main <- function() {
   args <- commandArgs(TRUE)
   reparse <- "--reparse" %in% args

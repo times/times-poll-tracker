@@ -5,6 +5,7 @@
 #     Rscript R/update.R opinium yougov   # some firms
 #     Rscript R/update.R --dry-run        # list new files, download nothing
 #     Rscript R/update.R --lookback 90    # look further back than the default 45 days
+#     Rscript R/update.R --seed           # rebuild registry/files_seen.csv from the local archive
 #
 # How it stays cheap:
 # - Master files (committed): outputs/polls.csv, headlines.csv, headlines_wide.csv, questions.csv,
@@ -122,8 +123,32 @@ yougov_tracker_weeks <- function(mod, last) {
   out
 }
 
+# --seed: record every archived file (and the poll it became) so the updater never re-fetches it
+seed <- function() {
+  by_url <- list()
+  for (f in Sys.glob(file.path(EXTRACTED, "*", "*.json"))) {
+    p <- jsonlite::fromJSON(f, simplifyVector = FALSE)$poll
+    by_url[[p$tables_url]] <- c(by_url[[p$tables_url]], p$poll_id)
+  }
+  seen <- load_seen(); man <- load_manifest()
+  add <- list()
+  for (i in seq_len(NROW(man))) {
+    m <- man[i, ]
+    if (m$url %in% seen$url) next
+    ids <- sort(by_url[[m$url]], method = "radix")
+    g <- function(k) if (k %in% names(m) && !is.na(m[[k]])) m[[k]] else ""
+    add[[length(add) + 1]] <- data.frame(pollster_id = m$pollster_id, url = m$url, source_page_url = g("source_page_url"),
+      published_at = g("published_at"), sha256 = m$sha256, status = if (length(ids)) "ok" else "skipped_or_duplicate",
+      poll_id = paste(ids, collapse = ";"), first_seen = substr(g("fetched_at"), 1, 10), extra = "")
+  }
+  seen <- do.call(rbind, c(list(seen), add))
+  save_seen(seen)
+  cat(sprintf("files_seen.csv: %d files (%d became polls)\n", nrow(seen), sum(seen$status == "ok")))
+}
+
 update_main <- function() {
   args <- commandArgs(TRUE)
+  if ("--seed" %in% args) return(invisible(seed()))
   dry <- "--dry-run" %in% args
   lookback <- if ("--lookback" %in% args) as.integer(args[match("--lookback", args) + 1]) else 45L
   pids <- setdiff(args, c("--dry-run", "--lookback", if ("--lookback" %in% args) args[match("--lookback", args) + 1]))

@@ -61,7 +61,7 @@
         "Full crossbreak list (only gender and age seen on first pass)",
         "Option order shown to respondents (Restore Britain sits last in tables, which may mean it was added later rather than shown last)"
       ],
-      "scraper": "tracker/scrapers/moreincommon.py"
+      "scraper": "R/scrapers/moreincommon.R"
     },
     {
       "pollster_id": "findoutnow",
@@ -121,7 +121,7 @@
         "Restore Britain support is hidden inside 'Other' (5.7% on 4 Nov), so RB cannot be separated in this series"
       ],
       "series_note": "Also runs an occasional self-funded variant with Restore Britain and Your Party named (posts 'Voting intention - Restore Britain and Your Party'); stored as series findoutnow_rb_prompted, kept out of the weekly series.",
-      "scraper": "tracker/scrapers/findoutnow.py"
+      "scraper": "R/scrapers/findoutnow.R"
     },
     {
       "pollster_id": "opinium",
@@ -190,7 +190,7 @@
       "open_questions": [
         "Turnout filter and any squeeze not described in the tables; check Opinium methodology page"
       ],
-      "scraper": "tracker/scrapers/opinium.py"
+      "scraper": "R/scrapers/opinium.R"
     },
     {
       "pollster_id": "survation",
@@ -247,7 +247,7 @@
         "Confirm Restore Britain is on the first screen",
         "Source for the 5 Mar 2026 poll"
       ],
-      "scraper": "tracker/scrapers/survation.py"
+      "scraper": "R/scrapers/survation.R"
     },
     {
       "pollster_id": "deltapoll",
@@ -292,7 +292,7 @@
         "Question wording and prompt list (not in tables; ask Deltapoll)",
         "BPC membership"
       ],
-      "scraper": "tracker/scrapers/deltapoll.py",
+      "scraper": "R/scrapers/deltapoll.R",
       "vi_question_source": "Not published: tables give only 'General Election Voting Intention [Excluding 'Don't know' and 'Would not vote']'",
       "restore_britain_note": "Not shown separately in any 2026 table (inside Other); whether it is prompted is not published.",
       "dk_treatment": "excluded",
@@ -366,7 +366,7 @@
       "weighting_text": "YouGov weights GB political surveys by (1) age interlocked with gender and education, (2) political attention (3) social grade (4) 2024 recalled vote interlocked with region (5) EU referendum recalled vote and (6) ethnicity. ... Voting intention figures are seperately modelled using MRP.",
       "crossbreaks": "Vote in 2024 GE; EU Ref 2016; Gender; Age (18-24, 25-49, 50-64, 65+); NS-SEC (Higher, Intermediate, Routine); Country; Region in England (North, Midlands, London, Rest of South)",
       "method_note_url": "https://yougov.com/en-gb/articles/54278-how-yougov-conducts-voting-intention-polling",
-      "scraper": "tracker/scrapers/yougov.py"
+      "scraper": "R/scrapers/yougov.R"
     },
     {
       "pollster_id": "trajectory",
@@ -418,7 +418,7 @@
       "proposed_status": "include",
       "status_reason": "Meets R1-R4 (just: monthly). Use the likely-to-vote (6/10+) column as headline.",
       "audit_level": "tables_read",
-      "scraper": "tracker/scrapers/trajectory.py",
+      "scraper": "R/scrapers/trajectory.R",
       "weighting_note": "Feb-May 2026 PDFs state 'Data are collected using quotas. Unweighted.'; weighted to GE2024 turnout and vote from July 2026. Polls flagged weighted=false."
     },
     {
@@ -469,7 +469,7 @@
       "proposed_status": "include",
       "status_reason": "Meets R1-R4 (just: monthly).",
       "audit_level": "tables_read",
-      "scraper": "tracker/scrapers/freshwater.py"
+      "scraper": "R/scrapers/freshwater.R"
     },
     {
       "pollster_id": "ashcroft",
@@ -562,7 +562,7 @@
       "proposed_status": "include",
       "status_reason": "Meets R1-R4 (monthly). Check reuse licence.",
       "audit_level": "tables_read",
-      "scraper": "tracker/scrapers/bmg.py"
+      "scraper": "R/scrapers/bmg.R"
     },
     {
       "pollster_id": "ipsos",
@@ -616,7 +616,7 @@
       "proposed_status": "include",
       "status_reason": "Meets R1-R4 (monthly). The only probability-panel poll, which makes it a useful anchor.",
       "audit_level": "tables_read",
-      "scraper": "tracker/scrapers/ipsos.py",
+      "scraper": "R/scrapers/ipsos.R",
       "extraction_note": "Full crosstabs since 14 Nov 2026: four VI tables (V1AB/V2 all and likely-to-vote, V1AB, V2) by 57 crossbreak columns, read from positioned text fragments of the rotated PDF. Percentages recomputed from whole-number weighted counts (can differ from printed % by 1pt in small cells). Headline = party count over 'Total voting (sub-base)'."
     },
     {
