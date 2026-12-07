@@ -6388,13 +6388,6 @@ freshwater-2026-11-01,Vote_Intentions_squeezed_VALID,4,Liberal Democrats,LD
 freshwater-2026-11-01,Vote_Intentions_squeezed_VALID,5,Green Party,GRN
 freshwater-2026-11-01,Vote_Intentions_squeezed_VALID,6,Scottish National Party,SNP
 freshwater-2026-11-01,Vote_Intentions_squeezed_VALID,7,Other party or independent,OTH
-ipsos-2025-06-04,V1AB/V2,1,Conservative,CON
-ipsos-2025-06-04,V1AB/V2,2,Labour,LAB
-ipsos-2025-06-04,V1AB/V2,3,Reform UK,REF
-ipsos-2025-06-04,V1AB/V2,4,Liberal Democrats (Lib Dem),LD
-ipsos-2025-06-04,V1AB/V2,5,Scottish National Party,SNP
-ipsos-2025-06-04,V1AB/V2,6,Green Party,GRN
-ipsos-2025-06-04,V1AB/V2,7,Undecided,DK
 ipsos-2026-01-27,V1AB/V2_ALL,1,Conservative,CON
 ipsos-2026-01-27,V1AB/V2_ALL,2,Labour,LAB
 ipsos-2026-01-27,V1AB/V2_ALL,3,Reform UK,REF
@@ -9183,46 +9176,6 @@ moreincommon-2026-02-17,votingintention (headline),5,The Green Party,GRN
 moreincommon-2026-02-17,votingintention (headline),6,Scottish National Party (SNP),SNP
 moreincommon-2026-02-17,votingintention (headline),7,Plaid Cymru,PC
 moreincommon-2026-02-17,votingintention (headline),8,Another party/Independent Candidate,OTH
-moreincommon-2026-02-23,likelihoodtovote,1,0 - Certain not to vote,
-moreincommon-2026-02-23,likelihoodtovote,2,1,
-moreincommon-2026-02-23,likelihoodtovote,3,2,
-moreincommon-2026-02-23,likelihoodtovote,4,3,
-moreincommon-2026-02-23,likelihoodtovote,5,4,
-moreincommon-2026-02-23,likelihoodtovote,6,5,
-moreincommon-2026-02-23,likelihoodtovote,7,6,
-moreincommon-2026-02-23,likelihoodtovote,8,7,
-moreincommon-2026-02-23,likelihoodtovote,9,8,
-moreincommon-2026-02-23,likelihoodtovote,10,9,
-moreincommon-2026-02-23,likelihoodtovote,11,10 - Certain to vote,
-moreincommon-2026-02-23,likelihoodtovote,12,Don't know,DK
-moreincommon-2026-02-23,votingintention,1,Conservative,CON
-moreincommon-2026-02-23,votingintention,2,Labour,LAB
-moreincommon-2026-02-23,votingintention,3,Liberal Democrat,LD
-moreincommon-2026-02-23,votingintention,4,Reform UK,REF
-moreincommon-2026-02-23,votingintention,5,The Green Party,GRN
-moreincommon-2026-02-23,votingintention,6,Scottish National Party (SNP),SNP
-moreincommon-2026-02-23,votingintention,7,Plaid Cymru,PC
-moreincommon-2026-02-23,votingintention,8,Another party/Independent candidate,OTH
-moreincommon-2026-02-23,votingintention,9,I would not vote,WNV
-moreincommon-2026-02-23,votingintention,10,Don't know,DK
-moreincommon-2026-02-23,votingforced,1,Conservative,CON
-moreincommon-2026-02-23,votingforced,2,Labour,LAB
-moreincommon-2026-02-23,votingforced,3,Liberal Democrat,LD
-moreincommon-2026-02-23,votingforced,4,Reform UK,REF
-moreincommon-2026-02-23,votingforced,5,The Green Party,GRN
-moreincommon-2026-02-23,votingforced,6,Scottish National Party (SNP),SNP
-moreincommon-2026-02-23,votingforced,7,Plaid Cymru,PC
-moreincommon-2026-02-23,votingforced,8,Another party/Independent candidate,OTH
-moreincommon-2026-02-23,votingforced,9,I would not vote,WNV
-moreincommon-2026-02-23,votingforced,10,Don't know,DK
-moreincommon-2026-02-23,votingintention (headline),1,Conservative,CON
-moreincommon-2026-02-23,votingintention (headline),2,Labour,LAB
-moreincommon-2026-02-23,votingintention (headline),3,Liberal Democrat,LD
-moreincommon-2026-02-23,votingintention (headline),4,Reform UK,REF
-moreincommon-2026-02-23,votingintention (headline),5,The Green Party,GRN
-moreincommon-2026-02-23,votingintention (headline),6,Scottish National Party (SNP),SNP
-moreincommon-2026-02-23,votingintention (headline),7,Plaid Cymru,PC
-moreincommon-2026-02-23,votingintention (headline),8,Another party/Independent Candidate,OTH
 moreincommon-2026-03-02,likelihoodtovote,1,0 - Certain not to vote,
 moreincommon-2026-03-02,likelihoodtovote,2,1,
 moreincommon-2026-03-02,likelihoodtovote,3,2,
@@ -13039,94 +12992,6 @@ yougov-2025-12-08,YG_CONSTITUENCY,8,Some other party,OTH
 yougov-2025-12-08,YG_CONSTITUENCY,9,Would not vote,WNV
 yougov-2025-12-08,YG_CONSTITUENCY,10,Don’t know,DK
 yougov-2025-12-08,YG_CONSTITUENCY,11,Refused,REFUSED
-yougov-2026-03-10,YG_GENERIC,1,Conservative x,CON
-yougov-2026-03-10,YG_GENERIC,2,Labour x,LAB
-yougov-2026-03-10,YG_GENERIC,3,Liberal Democrat x,LD
-yougov-2026-03-10,YG_GENERIC,4,Scottish National Party (SNP) x,SNP
-yougov-2026-03-10,YG_GENERIC,5,Plaid Cymru x,PC
-yougov-2026-03-10,YG_GENERIC,6,Reform UK x,REF
-yougov-2026-03-10,YG_GENERIC,7,Green x,GRN
-yougov-2026-03-10,YG_GENERIC,8,Some other party x,OTH
-yougov-2026-03-10,YG_GENERIC,9,Would not vote x,WNV
-yougov-2026-03-10,YG_GENERIC,10,Don’t know x,DK
-yougov-2026-03-10,YG_GENERIC,11,Refused x,REFUSED
-yougov-2026-03-10,YG_CONSTITUENCY,1,Conservative,CON
-yougov-2026-03-10,YG_CONSTITUENCY,2,Labour,LAB
-yougov-2026-03-10,YG_CONSTITUENCY,3,Liberal Democrat,LD
-yougov-2026-03-10,YG_CONSTITUENCY,4,Scottish National Party (SNP),SNP
-yougov-2026-03-10,YG_CONSTITUENCY,5,Plaid Cymru,PC
-yougov-2026-03-10,YG_CONSTITUENCY,6,Reform UK,REF
-yougov-2026-03-10,YG_CONSTITUENCY,7,Green,GRN
-yougov-2026-03-10,YG_CONSTITUENCY,8,Some other party,OTH
-yougov-2026-03-10,YG_CONSTITUENCY,9,Would not vote,WNV
-yougov-2026-03-10,YG_CONSTITUENCY,10,Don’t know,DK
-yougov-2026-03-10,YG_CONSTITUENCY,11,Refused,REFUSED
-yougov-2026-03-16,YG_GENERIC,1,Conservative,CON
-yougov-2026-03-16,YG_GENERIC,2,Labour,LAB
-yougov-2026-03-16,YG_GENERIC,3,Liberal Democrat,LD
-yougov-2026-03-16,YG_GENERIC,4,Scottish National Party (SNP),SNP
-yougov-2026-03-16,YG_GENERIC,5,Plaid Cymru,PC
-yougov-2026-03-16,YG_GENERIC,6,Reform UK,REF
-yougov-2026-03-16,YG_GENERIC,7,Green,GRN
-yougov-2026-03-16,YG_GENERIC,8,Some other party,OTH
-yougov-2026-03-16,YG_GENERIC,9,Would not vote,WNV
-yougov-2026-03-16,YG_GENERIC,10,Don’t know,DK
-yougov-2026-03-16,YG_GENERIC,11,Refused,REFUSED
-yougov-2026-03-16,YG_CONSTITUENCY,1,Conservative,CON
-yougov-2026-03-16,YG_CONSTITUENCY,2,Labour,LAB
-yougov-2026-03-16,YG_CONSTITUENCY,3,Liberal Democrat,LD
-yougov-2026-03-16,YG_CONSTITUENCY,4,Scottish National Party (SNP),SNP
-yougov-2026-03-16,YG_CONSTITUENCY,5,Plaid Cymru,PC
-yougov-2026-03-16,YG_CONSTITUENCY,6,Reform UK,REF
-yougov-2026-03-16,YG_CONSTITUENCY,7,Green,GRN
-yougov-2026-03-16,YG_CONSTITUENCY,8,Some other party,OTH
-yougov-2026-03-16,YG_CONSTITUENCY,9,Would not vote,WNV
-yougov-2026-03-16,YG_CONSTITUENCY,10,Don’t know,DK
-yougov-2026-03-16,YG_CONSTITUENCY,11,Refused,REFUSED
-yougov-2026-03-23,YG_GENERIC,1,Conservative,CON
-yougov-2026-03-23,YG_GENERIC,2,Labour,LAB
-yougov-2026-03-23,YG_GENERIC,3,Liberal Democrat,LD
-yougov-2026-03-23,YG_GENERIC,4,Scottish National Party (SNP),SNP
-yougov-2026-03-23,YG_GENERIC,5,Plaid Cymru,PC
-yougov-2026-03-23,YG_GENERIC,6,Reform UK,REF
-yougov-2026-03-23,YG_GENERIC,7,Green,GRN
-yougov-2026-03-23,YG_GENERIC,8,Some other party,OTH
-yougov-2026-03-23,YG_GENERIC,9,Would not vote,WNV
-yougov-2026-03-23,YG_GENERIC,10,Don’t know,DK
-yougov-2026-03-23,YG_GENERIC,11,Refused,REFUSED
-yougov-2026-03-23,YG_CONSTITUENCY,1,Conservative,CON
-yougov-2026-03-23,YG_CONSTITUENCY,2,Labour,LAB
-yougov-2026-03-23,YG_CONSTITUENCY,3,Liberal Democrat,LD
-yougov-2026-03-23,YG_CONSTITUENCY,4,Scottish National Party (SNP),SNP
-yougov-2026-03-23,YG_CONSTITUENCY,5,Plaid Cymru,PC
-yougov-2026-03-23,YG_CONSTITUENCY,6,Reform UK,REF
-yougov-2026-03-23,YG_CONSTITUENCY,7,Green,GRN
-yougov-2026-03-23,YG_CONSTITUENCY,8,Some other party,OTH
-yougov-2026-03-23,YG_CONSTITUENCY,9,Would not vote,WNV
-yougov-2026-03-23,YG_CONSTITUENCY,10,Don’t know,DK
-yougov-2026-03-23,YG_CONSTITUENCY,11,Refused,REFUSED
-yougov-2026-03-30,YG_GENERIC,1,Conservative,CON
-yougov-2026-03-30,YG_GENERIC,2,Labour,LAB
-yougov-2026-03-30,YG_GENERIC,3,Liberal Democrat,LD
-yougov-2026-03-30,YG_GENERIC,4,Scottish National Party (SNP),SNP
-yougov-2026-03-30,YG_GENERIC,5,Plaid Cymru,PC
-yougov-2026-03-30,YG_GENERIC,6,Reform UK,REF
-yougov-2026-03-30,YG_GENERIC,7,Green,GRN
-yougov-2026-03-30,YG_GENERIC,8,Some other party,OTH
-yougov-2026-03-30,YG_GENERIC,9,Would not vote,WNV
-yougov-2026-03-30,YG_GENERIC,10,Don’t know,DK
-yougov-2026-03-30,YG_GENERIC,11,Refused,REFUSED
-yougov-2026-03-30,YG_CONSTITUENCY,1,Conservative,CON
-yougov-2026-03-30,YG_CONSTITUENCY,2,Labour,LAB
-yougov-2026-03-30,YG_CONSTITUENCY,3,Liberal Democrat,LD
-yougov-2026-03-30,YG_CONSTITUENCY,4,Scottish National Party (SNP),SNP
-yougov-2026-03-30,YG_CONSTITUENCY,5,Plaid Cymru,PC
-yougov-2026-03-30,YG_CONSTITUENCY,6,Reform UK,REF
-yougov-2026-03-30,YG_CONSTITUENCY,7,Green,GRN
-yougov-2026-03-30,YG_CONSTITUENCY,8,Some other party,OTH
-yougov-2026-03-30,YG_CONSTITUENCY,9,Would not vote,WNV
-yougov-2026-03-30,YG_CONSTITUENCY,10,Don’t know,DK
-yougov-2026-03-30,YG_CONSTITUENCY,11,Refused,REFUSED
 yougov-2026-04-07,YG_GENERIC,1,Conservative,CON
 yougov-2026-04-07,YG_GENERIC,2,Labour,LAB
 yougov-2026-04-07,YG_GENERIC,3,Liberal Democrat,LD
@@ -13159,838 +13024,6 @@ yougov-2026-04-07,YG_OTHER_FOLLOWUP,7,Restore Britain,RB
 yougov-2026-04-07,YG_OTHER_FOLLOWUP,8,Some other party,OTH
 yougov-2026-04-07,YG_OTHER_FOLLOWUP,9,Don't know,DK
 yougov-2026-04-07,YG_OTHER_FOLLOWUP,10,Refused,REFUSED
-yougov-2026-04-13,YG_GENERIC,1,Conservative,CON
-yougov-2026-04-13,YG_GENERIC,2,Labour,LAB
-yougov-2026-04-13,YG_GENERIC,3,Liberal Democrat,LD
-yougov-2026-04-13,YG_GENERIC,4,Scottish National Party (SNP),SNP
-yougov-2026-04-13,YG_GENERIC,5,Plaid Cymru,PC
-yougov-2026-04-13,YG_GENERIC,6,Reform UK,REF
-yougov-2026-04-13,YG_GENERIC,7,Green,GRN
-yougov-2026-04-13,YG_GENERIC,8,Some other party,OTH
-yougov-2026-04-13,YG_GENERIC,9,Would not vote,WNV
-yougov-2026-04-13,YG_GENERIC,10,Don’t know,DK
-yougov-2026-04-13,YG_GENERIC,11,Refused,REFUSED
-yougov-2026-04-13,YG_CONSTITUENCY,1,Conservative,CON
-yougov-2026-04-13,YG_CONSTITUENCY,2,Labour,LAB
-yougov-2026-04-13,YG_CONSTITUENCY,3,Liberal Democrat,LD
-yougov-2026-04-13,YG_CONSTITUENCY,4,Scottish National Party (SNP),SNP
-yougov-2026-04-13,YG_CONSTITUENCY,5,Plaid Cymru,PC
-yougov-2026-04-13,YG_CONSTITUENCY,6,Reform UK,REF
-yougov-2026-04-13,YG_CONSTITUENCY,7,Green,GRN
-yougov-2026-04-13,YG_CONSTITUENCY,8,Some other party,OTH
-yougov-2026-04-13,YG_CONSTITUENCY,9,Would not vote,WNV
-yougov-2026-04-13,YG_CONSTITUENCY,10,Don’t know,DK
-yougov-2026-04-13,YG_CONSTITUENCY,11,Refused,REFUSED
-yougov-2026-04-13,YG_OTHER_FOLLOWUP,1,Workers Party GB,OTH
-yougov-2026-04-13,YG_OTHER_FOLLOWUP,2,Social Democratic Party,OTH
-yougov-2026-04-13,YG_OTHER_FOLLOWUP,3,Trade Unionist and Socialist Coalition,OTH
-yougov-2026-04-13,YG_OTHER_FOLLOWUP,4,Heritage Party,OTH
-yougov-2026-04-13,YG_OTHER_FOLLOWUP,5,UK Independence Party (UKIP),OTH
-yougov-2026-04-13,YG_OTHER_FOLLOWUP,6,Your Party,YP
-yougov-2026-04-13,YG_OTHER_FOLLOWUP,7,Restore Britain,RB
-yougov-2026-04-13,YG_OTHER_FOLLOWUP,8,Some other party,OTH
-yougov-2026-04-13,YG_OTHER_FOLLOWUP,9,Don't know,DK
-yougov-2026-04-13,YG_OTHER_FOLLOWUP,10,Refused,REFUSED
-yougov-2026-04-20,YG_GENERIC,1,Conservative,CON
-yougov-2026-04-20,YG_GENERIC,2,Labour,LAB
-yougov-2026-04-20,YG_GENERIC,3,Liberal Democrat,LD
-yougov-2026-04-20,YG_GENERIC,4,Scottish National Party (SNP),SNP
-yougov-2026-04-20,YG_GENERIC,5,Plaid Cymru,PC
-yougov-2026-04-20,YG_GENERIC,6,Reform UK,REF
-yougov-2026-04-20,YG_GENERIC,7,Green,GRN
-yougov-2026-04-20,YG_GENERIC,8,Some other party,OTH
-yougov-2026-04-20,YG_GENERIC,9,Would not vote,WNV
-yougov-2026-04-20,YG_GENERIC,10,Don’t know,DK
-yougov-2026-04-20,YG_GENERIC,11,Refused,REFUSED
-yougov-2026-04-20,YG_CONSTITUENCY,1,Conservative,CON
-yougov-2026-04-20,YG_CONSTITUENCY,2,Labour,LAB
-yougov-2026-04-20,YG_CONSTITUENCY,3,Liberal Democrat,LD
-yougov-2026-04-20,YG_CONSTITUENCY,4,Scottish National Party (SNP),SNP
-yougov-2026-04-20,YG_CONSTITUENCY,5,Plaid Cymru,PC
-yougov-2026-04-20,YG_CONSTITUENCY,6,Reform UK,REF
-yougov-2026-04-20,YG_CONSTITUENCY,7,Green,GRN
-yougov-2026-04-20,YG_CONSTITUENCY,8,Some other party,OTH
-yougov-2026-04-20,YG_CONSTITUENCY,9,Would not vote,WNV
-yougov-2026-04-20,YG_CONSTITUENCY,10,Don’t know,DK
-yougov-2026-04-20,YG_CONSTITUENCY,11,Refused,REFUSED
-yougov-2026-04-20,YG_OTHER_FOLLOWUP,1,Workers Party GB,OTH
-yougov-2026-04-20,YG_OTHER_FOLLOWUP,2,Social Democratic Party,OTH
-yougov-2026-04-20,YG_OTHER_FOLLOWUP,3,Trade Unionist and Socialist Coalition,OTH
-yougov-2026-04-20,YG_OTHER_FOLLOWUP,4,Heritage Party,OTH
-yougov-2026-04-20,YG_OTHER_FOLLOWUP,5,UK Independence Party (UKIP),OTH
-yougov-2026-04-20,YG_OTHER_FOLLOWUP,6,Your Party,YP
-yougov-2026-04-20,YG_OTHER_FOLLOWUP,7,Restore Britain,RB
-yougov-2026-04-20,YG_OTHER_FOLLOWUP,8,Some other party,OTH
-yougov-2026-04-20,YG_OTHER_FOLLOWUP,9,Don't know,DK
-yougov-2026-04-20,YG_OTHER_FOLLOWUP,10,Refused,REFUSED
-yougov-2026-04-27,YG_GENERIC,1,Conservative,CON
-yougov-2026-04-27,YG_GENERIC,2,Labour,LAB
-yougov-2026-04-27,YG_GENERIC,3,Liberal Democrat,LD
-yougov-2026-04-27,YG_GENERIC,4,Scottish National Party (SNP),SNP
-yougov-2026-04-27,YG_GENERIC,5,Plaid Cymru,PC
-yougov-2026-04-27,YG_GENERIC,6,Reform UK,REF
-yougov-2026-04-27,YG_GENERIC,7,Green,GRN
-yougov-2026-04-27,YG_GENERIC,8,Some other party,OTH
-yougov-2026-04-27,YG_GENERIC,9,Would not vote,WNV
-yougov-2026-04-27,YG_GENERIC,10,Don’t know,DK
-yougov-2026-04-27,YG_GENERIC,11,Refused,REFUSED
-yougov-2026-04-27,YG_CONSTITUENCY,1,Conservative,CON
-yougov-2026-04-27,YG_CONSTITUENCY,2,Labour,LAB
-yougov-2026-04-27,YG_CONSTITUENCY,3,Liberal Democrat,LD
-yougov-2026-04-27,YG_CONSTITUENCY,4,Scottish National Party (SNP),SNP
-yougov-2026-04-27,YG_CONSTITUENCY,5,Plaid Cymru,PC
-yougov-2026-04-27,YG_CONSTITUENCY,6,Reform UK,REF
-yougov-2026-04-27,YG_CONSTITUENCY,7,Green,GRN
-yougov-2026-04-27,YG_CONSTITUENCY,8,Some other party,OTH
-yougov-2026-04-27,YG_CONSTITUENCY,9,Would not vote,WNV
-yougov-2026-04-27,YG_CONSTITUENCY,10,Don’t know,DK
-yougov-2026-04-27,YG_CONSTITUENCY,11,Refused,REFUSED
-yougov-2026-04-27,YG_OTHER_FOLLOWUP,1,Workers Party GB,OTH
-yougov-2026-04-27,YG_OTHER_FOLLOWUP,2,Social Democratic Party,OTH
-yougov-2026-04-27,YG_OTHER_FOLLOWUP,3,Trade Unionist and Socialist Coalition,OTH
-yougov-2026-04-27,YG_OTHER_FOLLOWUP,4,Heritage Party,OTH
-yougov-2026-04-27,YG_OTHER_FOLLOWUP,5,UK Independence Party (UKIP),OTH
-yougov-2026-04-27,YG_OTHER_FOLLOWUP,6,Your Party,YP
-yougov-2026-04-27,YG_OTHER_FOLLOWUP,7,Restore Britain,RB
-yougov-2026-04-27,YG_OTHER_FOLLOWUP,8,Some other party,OTH
-yougov-2026-04-27,YG_OTHER_FOLLOWUP,9,Don't know,DK
-yougov-2026-04-27,YG_OTHER_FOLLOWUP,10,Refused,REFUSED
-yougov-2026-05-05,YG_GENERIC,1,Conservative,CON
-yougov-2026-05-05,YG_GENERIC,2,Labour,LAB
-yougov-2026-05-05,YG_GENERIC,3,Liberal Democrat,LD
-yougov-2026-05-05,YG_GENERIC,4,Scottish National Party (SNP),SNP
-yougov-2026-05-05,YG_GENERIC,5,Plaid Cymru,PC
-yougov-2026-05-05,YG_GENERIC,6,Reform UK,REF
-yougov-2026-05-05,YG_GENERIC,7,Green,GRN
-yougov-2026-05-05,YG_GENERIC,8,Some other party,OTH
-yougov-2026-05-05,YG_GENERIC,9,Would not vote,WNV
-yougov-2026-05-05,YG_GENERIC,10,Don’t know,DK
-yougov-2026-05-05,YG_GENERIC,11,Refused,REFUSED
-yougov-2026-05-05,YG_CONSTITUENCY,1,Conservative,CON
-yougov-2026-05-05,YG_CONSTITUENCY,2,Labour,LAB
-yougov-2026-05-05,YG_CONSTITUENCY,3,Liberal Democrat,LD
-yougov-2026-05-05,YG_CONSTITUENCY,4,Scottish National Party (SNP),SNP
-yougov-2026-05-05,YG_CONSTITUENCY,5,Plaid Cymru,PC
-yougov-2026-05-05,YG_CONSTITUENCY,6,Reform UK,REF
-yougov-2026-05-05,YG_CONSTITUENCY,7,Green,GRN
-yougov-2026-05-05,YG_CONSTITUENCY,8,Some other party,OTH
-yougov-2026-05-05,YG_CONSTITUENCY,9,Would not vote,WNV
-yougov-2026-05-05,YG_CONSTITUENCY,10,Don’t know,DK
-yougov-2026-05-05,YG_CONSTITUENCY,11,Refused,REFUSED
-yougov-2026-05-05,YG_OTHER_FOLLOWUP,1,Workers Party GB,OTH
-yougov-2026-05-05,YG_OTHER_FOLLOWUP,2,Social Democratic Party,OTH
-yougov-2026-05-05,YG_OTHER_FOLLOWUP,3,Trade Unionist and Socialist Coalition,OTH
-yougov-2026-05-05,YG_OTHER_FOLLOWUP,4,Heritage Party,OTH
-yougov-2026-05-05,YG_OTHER_FOLLOWUP,5,UK Independence Party (UKIP),OTH
-yougov-2026-05-05,YG_OTHER_FOLLOWUP,6,Your Party,YP
-yougov-2026-05-05,YG_OTHER_FOLLOWUP,7,Restore Britain,RB
-yougov-2026-05-05,YG_OTHER_FOLLOWUP,8,Some other party,OTH
-yougov-2026-05-05,YG_OTHER_FOLLOWUP,9,Don't know,DK
-yougov-2026-05-05,YG_OTHER_FOLLOWUP,10,Refused,REFUSED
-yougov-2026-05-11,YG_GENERIC,1,Conservative,CON
-yougov-2026-05-11,YG_GENERIC,2,Labour,LAB
-yougov-2026-05-11,YG_GENERIC,3,Liberal Democrat,LD
-yougov-2026-05-11,YG_GENERIC,4,Scottish National Party (SNP),SNP
-yougov-2026-05-11,YG_GENERIC,5,Plaid Cymru,PC
-yougov-2026-05-11,YG_GENERIC,6,Reform UK,REF
-yougov-2026-05-11,YG_GENERIC,7,Green,GRN
-yougov-2026-05-11,YG_GENERIC,8,Some other party,OTH
-yougov-2026-05-11,YG_GENERIC,9,Would not vote,WNV
-yougov-2026-05-11,YG_GENERIC,10,Don’t know,DK
-yougov-2026-05-11,YG_GENERIC,11,Refused,REFUSED
-yougov-2026-05-11,YG_CONSTITUENCY,1,Conservative,CON
-yougov-2026-05-11,YG_CONSTITUENCY,2,Labour,LAB
-yougov-2026-05-11,YG_CONSTITUENCY,3,Liberal Democrat,LD
-yougov-2026-05-11,YG_CONSTITUENCY,4,Scottish National Party (SNP),SNP
-yougov-2026-05-11,YG_CONSTITUENCY,5,Plaid Cymru,PC
-yougov-2026-05-11,YG_CONSTITUENCY,6,Reform UK,REF
-yougov-2026-05-11,YG_CONSTITUENCY,7,Green,GRN
-yougov-2026-05-11,YG_CONSTITUENCY,8,Some other party,OTH
-yougov-2026-05-11,YG_CONSTITUENCY,9,Would not vote,WNV
-yougov-2026-05-11,YG_CONSTITUENCY,10,Don’t know,DK
-yougov-2026-05-11,YG_CONSTITUENCY,11,Refused,REFUSED
-yougov-2026-05-11,YG_OTHER_FOLLOWUP,1,Workers Party GB,OTH
-yougov-2026-05-11,YG_OTHER_FOLLOWUP,2,Social Democratic Party,OTH
-yougov-2026-05-11,YG_OTHER_FOLLOWUP,3,Trade Unionist and Socialist Coalition,OTH
-yougov-2026-05-11,YG_OTHER_FOLLOWUP,4,Heritage Party,OTH
-yougov-2026-05-11,YG_OTHER_FOLLOWUP,5,UK Independence Party (UKIP),OTH
-yougov-2026-05-11,YG_OTHER_FOLLOWUP,6,Your Party,YP
-yougov-2026-05-11,YG_OTHER_FOLLOWUP,7,Restore Britain,RB
-yougov-2026-05-11,YG_OTHER_FOLLOWUP,8,Some other party,OTH
-yougov-2026-05-11,YG_OTHER_FOLLOWUP,9,Don't know,DK
-yougov-2026-05-11,YG_OTHER_FOLLOWUP,10,Refused,REFUSED
-yougov-2026-05-18,YG_GENERIC,1,Conservative,CON
-yougov-2026-05-18,YG_GENERIC,2,Labour,LAB
-yougov-2026-05-18,YG_GENERIC,3,Liberal Democrat,LD
-yougov-2026-05-18,YG_GENERIC,4,Scottish National Party (SNP),SNP
-yougov-2026-05-18,YG_GENERIC,5,Plaid Cymru,PC
-yougov-2026-05-18,YG_GENERIC,6,Reform UK,REF
-yougov-2026-05-18,YG_GENERIC,7,Green,GRN
-yougov-2026-05-18,YG_GENERIC,8,Some other party,OTH
-yougov-2026-05-18,YG_GENERIC,9,Would not vote,WNV
-yougov-2026-05-18,YG_GENERIC,10,Don’t know,DK
-yougov-2026-05-18,YG_GENERIC,11,Refused,REFUSED
-yougov-2026-05-18,YG_CONSTITUENCY,1,Conservative,CON
-yougov-2026-05-18,YG_CONSTITUENCY,2,Labour,LAB
-yougov-2026-05-18,YG_CONSTITUENCY,3,Liberal Democrat,LD
-yougov-2026-05-18,YG_CONSTITUENCY,4,Scottish National Party (SNP),SNP
-yougov-2026-05-18,YG_CONSTITUENCY,5,Plaid Cymru,PC
-yougov-2026-05-18,YG_CONSTITUENCY,6,Reform UK,REF
-yougov-2026-05-18,YG_CONSTITUENCY,7,Green,GRN
-yougov-2026-05-18,YG_CONSTITUENCY,8,Some other party,OTH
-yougov-2026-05-18,YG_CONSTITUENCY,9,Would not vote,WNV
-yougov-2026-05-18,YG_CONSTITUENCY,10,Don’t know,DK
-yougov-2026-05-18,YG_CONSTITUENCY,11,Refused,REFUSED
-yougov-2026-05-18,YG_OTHER_FOLLOWUP,1,Workers Party GB,OTH
-yougov-2026-05-18,YG_OTHER_FOLLOWUP,2,Social Democratic Party,OTH
-yougov-2026-05-18,YG_OTHER_FOLLOWUP,3,Trade Unionist and Socialist Coalition,OTH
-yougov-2026-05-18,YG_OTHER_FOLLOWUP,4,Heritage Party,OTH
-yougov-2026-05-18,YG_OTHER_FOLLOWUP,5,UK Independence Party (UKIP),OTH
-yougov-2026-05-18,YG_OTHER_FOLLOWUP,6,Your Party,YP
-yougov-2026-05-18,YG_OTHER_FOLLOWUP,7,Restore Britain,RB
-yougov-2026-05-18,YG_OTHER_FOLLOWUP,8,Some other party,OTH
-yougov-2026-05-18,YG_OTHER_FOLLOWUP,9,Don't know,DK
-yougov-2026-05-18,YG_OTHER_FOLLOWUP,10,Refused,REFUSED
-yougov-2026-05-26,YG_GENERIC,1,Conservative,CON
-yougov-2026-05-26,YG_GENERIC,2,Labour,LAB
-yougov-2026-05-26,YG_GENERIC,3,Liberal Democrat,LD
-yougov-2026-05-26,YG_GENERIC,4,Scottish National Party (SNP),SNP
-yougov-2026-05-26,YG_GENERIC,5,Plaid Cymru,PC
-yougov-2026-05-26,YG_GENERIC,6,Reform UK,REF
-yougov-2026-05-26,YG_GENERIC,7,Green,GRN
-yougov-2026-05-26,YG_GENERIC,8,Some other party,OTH
-yougov-2026-05-26,YG_GENERIC,9,Would not vote,WNV
-yougov-2026-05-26,YG_GENERIC,10,Don’t know,DK
-yougov-2026-05-26,YG_GENERIC,11,Refused,REFUSED
-yougov-2026-05-26,YG_CONSTITUENCY,1,Conservative,CON
-yougov-2026-05-26,YG_CONSTITUENCY,2,Labour,LAB
-yougov-2026-05-26,YG_CONSTITUENCY,3,Liberal Democrat,LD
-yougov-2026-05-26,YG_CONSTITUENCY,4,Scottish National Party (SNP),SNP
-yougov-2026-05-26,YG_CONSTITUENCY,5,Plaid Cymru,PC
-yougov-2026-05-26,YG_CONSTITUENCY,6,Reform UK,REF
-yougov-2026-05-26,YG_CONSTITUENCY,7,Green,GRN
-yougov-2026-05-26,YG_CONSTITUENCY,8,Some other party,OTH
-yougov-2026-05-26,YG_CONSTITUENCY,9,Would not vote,WNV
-yougov-2026-05-26,YG_CONSTITUENCY,10,Don’t know,DK
-yougov-2026-05-26,YG_CONSTITUENCY,11,Refused,REFUSED
-yougov-2026-05-26,YG_OTHER_FOLLOWUP,1,Workers Party GB,OTH
-yougov-2026-05-26,YG_OTHER_FOLLOWUP,2,Social Democratic Party,OTH
-yougov-2026-05-26,YG_OTHER_FOLLOWUP,3,Trade Unionist and Socialist Coalition,OTH
-yougov-2026-05-26,YG_OTHER_FOLLOWUP,4,Heritage Party,OTH
-yougov-2026-05-26,YG_OTHER_FOLLOWUP,5,UK Independence Party (UKIP),OTH
-yougov-2026-05-26,YG_OTHER_FOLLOWUP,6,Your Party,YP
-yougov-2026-05-26,YG_OTHER_FOLLOWUP,7,Restore Britain,RB
-yougov-2026-05-26,YG_OTHER_FOLLOWUP,8,Some other party,OTH
-yougov-2026-05-26,YG_OTHER_FOLLOWUP,9,Don't know,DK
-yougov-2026-05-26,YG_OTHER_FOLLOWUP,10,Refused,REFUSED
-yougov-2026-06-01,YG_GENERIC,1,Conservative,CON
-yougov-2026-06-01,YG_GENERIC,2,Labour,LAB
-yougov-2026-06-01,YG_GENERIC,3,Liberal Democrat,LD
-yougov-2026-06-01,YG_GENERIC,4,Scottish National Party (SNP),SNP
-yougov-2026-06-01,YG_GENERIC,5,Plaid Cymru,PC
-yougov-2026-06-01,YG_GENERIC,6,Reform UK,REF
-yougov-2026-06-01,YG_GENERIC,7,Green,GRN
-yougov-2026-06-01,YG_GENERIC,8,Some other party,OTH
-yougov-2026-06-01,YG_GENERIC,9,Would not vote,WNV
-yougov-2026-06-01,YG_GENERIC,10,Don’t know,DK
-yougov-2026-06-01,YG_GENERIC,11,Refused,REFUSED
-yougov-2026-06-01,YG_CONSTITUENCY,1,Conservative,CON
-yougov-2026-06-01,YG_CONSTITUENCY,2,Labour,LAB
-yougov-2026-06-01,YG_CONSTITUENCY,3,Liberal Democrat,LD
-yougov-2026-06-01,YG_CONSTITUENCY,4,Scottish National Party (SNP),SNP
-yougov-2026-06-01,YG_CONSTITUENCY,5,Plaid Cymru,PC
-yougov-2026-06-01,YG_CONSTITUENCY,6,Reform UK,REF
-yougov-2026-06-01,YG_CONSTITUENCY,7,Green,GRN
-yougov-2026-06-01,YG_CONSTITUENCY,8,Some other party,OTH
-yougov-2026-06-01,YG_CONSTITUENCY,9,Would not vote,WNV
-yougov-2026-06-01,YG_CONSTITUENCY,10,Don’t know,DK
-yougov-2026-06-01,YG_CONSTITUENCY,11,Refused,REFUSED
-yougov-2026-06-01,YG_OTHER_FOLLOWUP,1,Workers Party GB,OTH
-yougov-2026-06-01,YG_OTHER_FOLLOWUP,2,Social Democratic Party,OTH
-yougov-2026-06-01,YG_OTHER_FOLLOWUP,3,Trade Unionist and Socialist Coalition,OTH
-yougov-2026-06-01,YG_OTHER_FOLLOWUP,4,Heritage Party,OTH
-yougov-2026-06-01,YG_OTHER_FOLLOWUP,5,UK Independence Party (UKIP),OTH
-yougov-2026-06-01,YG_OTHER_FOLLOWUP,6,Your Party,YP
-yougov-2026-06-01,YG_OTHER_FOLLOWUP,7,Restore Britain,RB
-yougov-2026-06-01,YG_OTHER_FOLLOWUP,8,Some other party,OTH
-yougov-2026-06-01,YG_OTHER_FOLLOWUP,9,Don't know,DK
-yougov-2026-06-01,YG_OTHER_FOLLOWUP,10,Refused,REFUSED
-yougov-2026-06-08,YG_GENERIC,1,Conservative,CON
-yougov-2026-06-08,YG_GENERIC,2,Labour,LAB
-yougov-2026-06-08,YG_GENERIC,3,Liberal Democrat,LD
-yougov-2026-06-08,YG_GENERIC,4,Scottish National Party (SNP),SNP
-yougov-2026-06-08,YG_GENERIC,5,Plaid Cymru,PC
-yougov-2026-06-08,YG_GENERIC,6,Reform UK,REF
-yougov-2026-06-08,YG_GENERIC,7,Green,GRN
-yougov-2026-06-08,YG_GENERIC,8,Some other party,OTH
-yougov-2026-06-08,YG_GENERIC,9,Would not vote,WNV
-yougov-2026-06-08,YG_GENERIC,10,Don’t know,DK
-yougov-2026-06-08,YG_GENERIC,11,Refused,REFUSED
-yougov-2026-06-08,YG_CONSTITUENCY,1,Conservative,CON
-yougov-2026-06-08,YG_CONSTITUENCY,2,Labour,LAB
-yougov-2026-06-08,YG_CONSTITUENCY,3,Liberal Democrat,LD
-yougov-2026-06-08,YG_CONSTITUENCY,4,Scottish National Party (SNP),SNP
-yougov-2026-06-08,YG_CONSTITUENCY,5,Plaid Cymru,PC
-yougov-2026-06-08,YG_CONSTITUENCY,6,Reform UK,REF
-yougov-2026-06-08,YG_CONSTITUENCY,7,Green,GRN
-yougov-2026-06-08,YG_CONSTITUENCY,8,Some other party,OTH
-yougov-2026-06-08,YG_CONSTITUENCY,9,Would not vote,WNV
-yougov-2026-06-08,YG_CONSTITUENCY,10,Don’t know,DK
-yougov-2026-06-08,YG_CONSTITUENCY,11,Refused,REFUSED
-yougov-2026-06-08,YG_OTHER_FOLLOWUP,1,Workers Party GB,OTH
-yougov-2026-06-08,YG_OTHER_FOLLOWUP,2,Social Democratic Party,OTH
-yougov-2026-06-08,YG_OTHER_FOLLOWUP,3,Trade Unionist and Socialist Coalition,OTH
-yougov-2026-06-08,YG_OTHER_FOLLOWUP,4,Heritage Party,OTH
-yougov-2026-06-08,YG_OTHER_FOLLOWUP,5,UK Independence Party (UKIP),OTH
-yougov-2026-06-08,YG_OTHER_FOLLOWUP,6,Your Party,YP
-yougov-2026-06-08,YG_OTHER_FOLLOWUP,7,Restore Britain,RB
-yougov-2026-06-08,YG_OTHER_FOLLOWUP,8,Some other party,OTH
-yougov-2026-06-08,YG_OTHER_FOLLOWUP,9,Don't know,DK
-yougov-2026-06-08,YG_OTHER_FOLLOWUP,10,Refused,REFUSED
-yougov-2026-06-15,YG_GENERIC,1,Conservative,CON
-yougov-2026-06-15,YG_GENERIC,2,Labour,LAB
-yougov-2026-06-15,YG_GENERIC,3,Liberal Democrat,LD
-yougov-2026-06-15,YG_GENERIC,4,Scottish National Party (SNP),SNP
-yougov-2026-06-15,YG_GENERIC,5,Plaid Cymru,PC
-yougov-2026-06-15,YG_GENERIC,6,Reform UK,REF
-yougov-2026-06-15,YG_GENERIC,7,Green,GRN
-yougov-2026-06-15,YG_GENERIC,8,Some other party,OTH
-yougov-2026-06-15,YG_GENERIC,9,Would not vote,WNV
-yougov-2026-06-15,YG_GENERIC,10,Don’t know,DK
-yougov-2026-06-15,YG_GENERIC,11,Refused,REFUSED
-yougov-2026-06-15,YG_CONSTITUENCY,1,Conservative,CON
-yougov-2026-06-15,YG_CONSTITUENCY,2,Labour,LAB
-yougov-2026-06-15,YG_CONSTITUENCY,3,Liberal Democrat,LD
-yougov-2026-06-15,YG_CONSTITUENCY,4,Scottish National Party (SNP),SNP
-yougov-2026-06-15,YG_CONSTITUENCY,5,Plaid Cymru,PC
-yougov-2026-06-15,YG_CONSTITUENCY,6,Reform UK,REF
-yougov-2026-06-15,YG_CONSTITUENCY,7,Green,GRN
-yougov-2026-06-15,YG_CONSTITUENCY,8,Some other party,OTH
-yougov-2026-06-15,YG_CONSTITUENCY,9,Would not vote,WNV
-yougov-2026-06-15,YG_CONSTITUENCY,10,Don’t know,DK
-yougov-2026-06-15,YG_CONSTITUENCY,11,Refused,REFUSED
-yougov-2026-06-15,YG_OTHER_FOLLOWUP,1,Workers Party GB,OTH
-yougov-2026-06-15,YG_OTHER_FOLLOWUP,2,Social Democratic Party,OTH
-yougov-2026-06-15,YG_OTHER_FOLLOWUP,3,Trade Unionist and Socialist Coalition,OTH
-yougov-2026-06-15,YG_OTHER_FOLLOWUP,4,Heritage Party,OTH
-yougov-2026-06-15,YG_OTHER_FOLLOWUP,5,UK Independence Party (UKIP),OTH
-yougov-2026-06-15,YG_OTHER_FOLLOWUP,6,Your Party,YP
-yougov-2026-06-15,YG_OTHER_FOLLOWUP,7,Restore Britain,RB
-yougov-2026-06-15,YG_OTHER_FOLLOWUP,8,Some other party,OTH
-yougov-2026-06-15,YG_OTHER_FOLLOWUP,9,Don't know,DK
-yougov-2026-06-15,YG_OTHER_FOLLOWUP,10,Refused,REFUSED
-yougov-2026-06-22,YG_GENERIC,1,Conservative,CON
-yougov-2026-06-22,YG_GENERIC,2,Labour,LAB
-yougov-2026-06-22,YG_GENERIC,3,Liberal Democrat,LD
-yougov-2026-06-22,YG_GENERIC,4,Scottish National Party (SNP),SNP
-yougov-2026-06-22,YG_GENERIC,5,Plaid Cymru,PC
-yougov-2026-06-22,YG_GENERIC,6,Reform UK,REF
-yougov-2026-06-22,YG_GENERIC,7,Green,GRN
-yougov-2026-06-22,YG_GENERIC,8,Some other party,OTH
-yougov-2026-06-22,YG_GENERIC,9,Would not vote,WNV
-yougov-2026-06-22,YG_GENERIC,10,Don’t know,DK
-yougov-2026-06-22,YG_GENERIC,11,Refused,REFUSED
-yougov-2026-06-22,YG_CONSTITUENCY,1,Conservative,CON
-yougov-2026-06-22,YG_CONSTITUENCY,2,Labour,LAB
-yougov-2026-06-22,YG_CONSTITUENCY,3,Liberal Democrat,LD
-yougov-2026-06-22,YG_CONSTITUENCY,4,Scottish National Party (SNP),SNP
-yougov-2026-06-22,YG_CONSTITUENCY,5,Plaid Cymru,PC
-yougov-2026-06-22,YG_CONSTITUENCY,6,Reform UK,REF
-yougov-2026-06-22,YG_CONSTITUENCY,7,Green,GRN
-yougov-2026-06-22,YG_CONSTITUENCY,8,Some other party,OTH
-yougov-2026-06-22,YG_CONSTITUENCY,9,Would not vote,WNV
-yougov-2026-06-22,YG_CONSTITUENCY,10,Don’t know,DK
-yougov-2026-06-22,YG_CONSTITUENCY,11,Refused,REFUSED
-yougov-2026-06-22,YG_OTHER_FOLLOWUP,1,Workers Party GB,OTH
-yougov-2026-06-22,YG_OTHER_FOLLOWUP,2,Social Democratic Party,OTH
-yougov-2026-06-22,YG_OTHER_FOLLOWUP,3,Trade Unionist and Socialist Coalition,OTH
-yougov-2026-06-22,YG_OTHER_FOLLOWUP,4,Heritage Party,OTH
-yougov-2026-06-22,YG_OTHER_FOLLOWUP,5,UK Independence Party (UKIP),OTH
-yougov-2026-06-22,YG_OTHER_FOLLOWUP,6,Your Party,YP
-yougov-2026-06-22,YG_OTHER_FOLLOWUP,7,Restore Britain,RB
-yougov-2026-06-22,YG_OTHER_FOLLOWUP,8,Some other party,OTH
-yougov-2026-06-22,YG_OTHER_FOLLOWUP,9,Don't know,DK
-yougov-2026-06-22,YG_OTHER_FOLLOWUP,10,Refused,REFUSED
-yougov-2026-06-29,YG_GENERIC,1,Conservative,CON
-yougov-2026-06-29,YG_GENERIC,2,Labour,LAB
-yougov-2026-06-29,YG_GENERIC,3,Liberal Democrat,LD
-yougov-2026-06-29,YG_GENERIC,4,Scottish National Party (SNP),SNP
-yougov-2026-06-29,YG_GENERIC,5,Plaid Cymru,PC
-yougov-2026-06-29,YG_GENERIC,6,Reform UK,REF
-yougov-2026-06-29,YG_GENERIC,7,Green,GRN
-yougov-2026-06-29,YG_GENERIC,8,Some other party,OTH
-yougov-2026-06-29,YG_GENERIC,9,Would not vote,WNV
-yougov-2026-06-29,YG_GENERIC,10,Don't know,DK
-yougov-2026-06-29,YG_GENERIC,11,Refused,REFUSED
-yougov-2026-06-29,YG_CONSTITUENCY,1,Conservative,CON
-yougov-2026-06-29,YG_CONSTITUENCY,2,Labour,LAB
-yougov-2026-06-29,YG_CONSTITUENCY,3,Liberal Democrat,LD
-yougov-2026-06-29,YG_CONSTITUENCY,4,Scottish National Party (SNP),SNP
-yougov-2026-06-29,YG_CONSTITUENCY,5,Plaid Cymru,PC
-yougov-2026-06-29,YG_CONSTITUENCY,6,Reform UK,REF
-yougov-2026-06-29,YG_CONSTITUENCY,7,Green,GRN
-yougov-2026-06-29,YG_CONSTITUENCY,8,Some other party,OTH
-yougov-2026-06-29,YG_CONSTITUENCY,9,Would not vote,WNV
-yougov-2026-06-29,YG_CONSTITUENCY,10,Don't know,DK
-yougov-2026-06-29,YG_CONSTITUENCY,11,Refused,REFUSED
-yougov-2026-06-29,YG_OTHER_FOLLOWUP,1,Workers Party GB,OTH
-yougov-2026-06-29,YG_OTHER_FOLLOWUP,2,Social Democratic Party,OTH
-yougov-2026-06-29,YG_OTHER_FOLLOWUP,3,Trade Unionist and Socialist Coalition,OTH
-yougov-2026-06-29,YG_OTHER_FOLLOWUP,4,Heritage Party,OTH
-yougov-2026-06-29,YG_OTHER_FOLLOWUP,5,UK Independence Party (UKIP),OTH
-yougov-2026-06-29,YG_OTHER_FOLLOWUP,6,Your Party,YP
-yougov-2026-06-29,YG_OTHER_FOLLOWUP,7,Restore Britain,RB
-yougov-2026-06-29,YG_OTHER_FOLLOWUP,8,Some other party,OTH
-yougov-2026-06-29,YG_OTHER_FOLLOWUP,9,Don't know,DK
-yougov-2026-06-29,YG_OTHER_FOLLOWUP,10,Refused,REFUSED
-yougov-2026-07-06,YG_GENERIC,1,Conservative,CON
-yougov-2026-07-06,YG_GENERIC,2,Labour,LAB
-yougov-2026-07-06,YG_GENERIC,3,Liberal Democrat,LD
-yougov-2026-07-06,YG_GENERIC,4,Scottish National Party (SNP),SNP
-yougov-2026-07-06,YG_GENERIC,5,Plaid Cymru,PC
-yougov-2026-07-06,YG_GENERIC,6,Reform UK,REF
-yougov-2026-07-06,YG_GENERIC,7,Green,GRN
-yougov-2026-07-06,YG_GENERIC,8,Some other party,OTH
-yougov-2026-07-06,YG_GENERIC,9,Would not vote,WNV
-yougov-2026-07-06,YG_GENERIC,10,Don't know,DK
-yougov-2026-07-06,YG_GENERIC,11,Refused,REFUSED
-yougov-2026-07-06,YG_CONSTITUENCY,1,Conservative,CON
-yougov-2026-07-06,YG_CONSTITUENCY,2,Labour,LAB
-yougov-2026-07-06,YG_CONSTITUENCY,3,Liberal Democrat,LD
-yougov-2026-07-06,YG_CONSTITUENCY,4,Scottish National Party (SNP),SNP
-yougov-2026-07-06,YG_CONSTITUENCY,5,Plaid Cymru,PC
-yougov-2026-07-06,YG_CONSTITUENCY,6,Reform UK,REF
-yougov-2026-07-06,YG_CONSTITUENCY,7,Green,GRN
-yougov-2026-07-06,YG_CONSTITUENCY,8,Some other party,OTH
-yougov-2026-07-06,YG_CONSTITUENCY,9,Would not vote,WNV
-yougov-2026-07-06,YG_CONSTITUENCY,10,Don't know,DK
-yougov-2026-07-06,YG_CONSTITUENCY,11,Refused,REFUSED
-yougov-2026-07-06,YG_OTHER_FOLLOWUP,1,Workers Party GB,OTH
-yougov-2026-07-06,YG_OTHER_FOLLOWUP,2,Social Democratic Party,OTH
-yougov-2026-07-06,YG_OTHER_FOLLOWUP,3,Trade Unionist and Socialist Coalition,OTH
-yougov-2026-07-06,YG_OTHER_FOLLOWUP,4,Heritage Party,OTH
-yougov-2026-07-06,YG_OTHER_FOLLOWUP,5,UK Independence Party (UKIP),OTH
-yougov-2026-07-06,YG_OTHER_FOLLOWUP,6,Your Party,YP
-yougov-2026-07-06,YG_OTHER_FOLLOWUP,7,Restore Britain,RB
-yougov-2026-07-06,YG_OTHER_FOLLOWUP,8,Some other party,OTH
-yougov-2026-07-06,YG_OTHER_FOLLOWUP,9,Don't know,DK
-yougov-2026-07-06,YG_OTHER_FOLLOWUP,10,Refused,REFUSED
-yougov-2026-07-13,YG_GENERIC,1,Conservative,CON
-yougov-2026-07-13,YG_GENERIC,2,Labour,LAB
-yougov-2026-07-13,YG_GENERIC,3,Liberal Democrat,LD
-yougov-2026-07-13,YG_GENERIC,4,Scottish National Party (SNP),SNP
-yougov-2026-07-13,YG_GENERIC,5,Plaid Cymru,PC
-yougov-2026-07-13,YG_GENERIC,6,Reform UK,REF
-yougov-2026-07-13,YG_GENERIC,7,Green,GRN
-yougov-2026-07-13,YG_GENERIC,8,Some other party,OTH
-yougov-2026-07-13,YG_GENERIC,9,Would not vote,WNV
-yougov-2026-07-13,YG_GENERIC,10,Don't know,DK
-yougov-2026-07-13,YG_GENERIC,11,Refused,REFUSED
-yougov-2026-07-13,YG_CONSTITUENCY,1,Conservative,CON
-yougov-2026-07-13,YG_CONSTITUENCY,2,Labour,LAB
-yougov-2026-07-13,YG_CONSTITUENCY,3,Liberal Democrat,LD
-yougov-2026-07-13,YG_CONSTITUENCY,4,Scottish National Party (SNP),SNP
-yougov-2026-07-13,YG_CONSTITUENCY,5,Plaid Cymru,PC
-yougov-2026-07-13,YG_CONSTITUENCY,6,Reform UK,REF
-yougov-2026-07-13,YG_CONSTITUENCY,7,Green,GRN
-yougov-2026-07-13,YG_CONSTITUENCY,8,Some other party,OTH
-yougov-2026-07-13,YG_CONSTITUENCY,9,Would not vote,WNV
-yougov-2026-07-13,YG_CONSTITUENCY,10,Don't know,DK
-yougov-2026-07-13,YG_CONSTITUENCY,11,Refused,REFUSED
-yougov-2026-07-13,YG_OTHER_FOLLOWUP,1,Workers Party GB,OTH
-yougov-2026-07-13,YG_OTHER_FOLLOWUP,2,Social Democratic Party,OTH
-yougov-2026-07-13,YG_OTHER_FOLLOWUP,3,Trade Unionist and Socialist Coalition,OTH
-yougov-2026-07-13,YG_OTHER_FOLLOWUP,4,Heritage Party,OTH
-yougov-2026-07-13,YG_OTHER_FOLLOWUP,5,UK Independence Party (UKIP),OTH
-yougov-2026-07-13,YG_OTHER_FOLLOWUP,6,Your Party,YP
-yougov-2026-07-13,YG_OTHER_FOLLOWUP,7,Restore Britain,RB
-yougov-2026-07-13,YG_OTHER_FOLLOWUP,8,Some other party,OTH
-yougov-2026-07-13,YG_OTHER_FOLLOWUP,9,Don't know,DK
-yougov-2026-07-13,YG_OTHER_FOLLOWUP,10,Refused,REFUSED
-yougov-2026-07-20,YG_GENERIC,1,Conservative,CON
-yougov-2026-07-20,YG_GENERIC,2,Labour,LAB
-yougov-2026-07-20,YG_GENERIC,3,Liberal Democrat,LD
-yougov-2026-07-20,YG_GENERIC,4,Scottish National Party (SNP),SNP
-yougov-2026-07-20,YG_GENERIC,5,Plaid Cymru,PC
-yougov-2026-07-20,YG_GENERIC,6,Reform UK,REF
-yougov-2026-07-20,YG_GENERIC,7,Green,GRN
-yougov-2026-07-20,YG_GENERIC,8,Some other party,OTH
-yougov-2026-07-20,YG_GENERIC,9,Would not vote,WNV
-yougov-2026-07-20,YG_GENERIC,10,Don't know,DK
-yougov-2026-07-20,YG_GENERIC,11,Refused,REFUSED
-yougov-2026-07-20,YG_CONSTITUENCY,1,Conservative,CON
-yougov-2026-07-20,YG_CONSTITUENCY,2,Labour,LAB
-yougov-2026-07-20,YG_CONSTITUENCY,3,Liberal Democrat,LD
-yougov-2026-07-20,YG_CONSTITUENCY,4,Scottish National Party (SNP),SNP
-yougov-2026-07-20,YG_CONSTITUENCY,5,Plaid Cymru,PC
-yougov-2026-07-20,YG_CONSTITUENCY,6,Reform UK,REF
-yougov-2026-07-20,YG_CONSTITUENCY,7,Green,GRN
-yougov-2026-07-20,YG_CONSTITUENCY,8,Some other party,OTH
-yougov-2026-07-20,YG_CONSTITUENCY,9,Would not vote,WNV
-yougov-2026-07-20,YG_CONSTITUENCY,10,Don't know,DK
-yougov-2026-07-20,YG_CONSTITUENCY,11,Refused,REFUSED
-yougov-2026-07-20,YG_OTHER_FOLLOWUP,1,Workers Party GB,OTH
-yougov-2026-07-20,YG_OTHER_FOLLOWUP,2,Social Democratic Party,OTH
-yougov-2026-07-20,YG_OTHER_FOLLOWUP,3,Trade Unionist and Socialist Coalition,OTH
-yougov-2026-07-20,YG_OTHER_FOLLOWUP,4,Heritage Party,OTH
-yougov-2026-07-20,YG_OTHER_FOLLOWUP,5,UK Independence Party (UKIP),OTH
-yougov-2026-07-20,YG_OTHER_FOLLOWUP,6,Your Party,YP
-yougov-2026-07-20,YG_OTHER_FOLLOWUP,7,Restore Britain,RB
-yougov-2026-07-20,YG_OTHER_FOLLOWUP,8,Some other party,OTH
-yougov-2026-07-20,YG_OTHER_FOLLOWUP,9,Don't know,DK
-yougov-2026-07-20,YG_OTHER_FOLLOWUP,10,Refused,REFUSED
-yougov-2026-07-23,YG_GENERIC,1,Conservative,CON
-yougov-2026-07-23,YG_GENERIC,2,Labour,LAB
-yougov-2026-07-23,YG_GENERIC,3,Liberal Democrat,LD
-yougov-2026-07-23,YG_GENERIC,4,Scottish National Party (SNP),SNP
-yougov-2026-07-23,YG_GENERIC,5,Plaid Cymru,PC
-yougov-2026-07-23,YG_GENERIC,6,Reform UK,REF
-yougov-2026-07-23,YG_GENERIC,7,Green,GRN
-yougov-2026-07-23,YG_GENERIC,8,Some other party,OTH
-yougov-2026-07-23,YG_GENERIC,9,Would not vote,WNV
-yougov-2026-07-23,YG_GENERIC,10,Don't know,DK
-yougov-2026-07-23,YG_GENERIC,11,Refused,REFUSED
-yougov-2026-07-23,YG_CONSTITUENCY,1,Conservative,CON
-yougov-2026-07-23,YG_CONSTITUENCY,2,Labour,LAB
-yougov-2026-07-23,YG_CONSTITUENCY,3,Liberal Democrat,LD
-yougov-2026-07-23,YG_CONSTITUENCY,4,Scottish National Party (SNP),SNP
-yougov-2026-07-23,YG_CONSTITUENCY,5,Plaid Cymru,PC
-yougov-2026-07-23,YG_CONSTITUENCY,6,Reform UK,REF
-yougov-2026-07-23,YG_CONSTITUENCY,7,Green,GRN
-yougov-2026-07-23,YG_CONSTITUENCY,8,Some other party,OTH
-yougov-2026-07-23,YG_CONSTITUENCY,9,Would not vote,WNV
-yougov-2026-07-23,YG_CONSTITUENCY,10,Don't know,DK
-yougov-2026-07-23,YG_CONSTITUENCY,11,Refused,REFUSED
-yougov-2026-07-23,YG_OTHER_FOLLOWUP,1,Workers Party GB,OTH
-yougov-2026-07-23,YG_OTHER_FOLLOWUP,2,Social Democratic Party,OTH
-yougov-2026-07-23,YG_OTHER_FOLLOWUP,3,Trade Unionist and Socialist Coalition,OTH
-yougov-2026-07-23,YG_OTHER_FOLLOWUP,4,Heritage Party,OTH
-yougov-2026-07-23,YG_OTHER_FOLLOWUP,5,UK Independence Party (UKIP),OTH
-yougov-2026-07-23,YG_OTHER_FOLLOWUP,6,Your Party,YP
-yougov-2026-07-23,YG_OTHER_FOLLOWUP,7,Restore Britain,RB
-yougov-2026-07-23,YG_OTHER_FOLLOWUP,8,Some other party,OTH
-yougov-2026-07-23,YG_OTHER_FOLLOWUP,9,Don't know,DK
-yougov-2026-07-23,YG_OTHER_FOLLOWUP,10,Refused,REFUSED
-yougov-2026-07-27,YG_GENERIC,1,Conservative,CON
-yougov-2026-07-27,YG_GENERIC,2,Labour,LAB
-yougov-2026-07-27,YG_GENERIC,3,Liberal Democrat,LD
-yougov-2026-07-27,YG_GENERIC,4,Scottish National Party (SNP),SNP
-yougov-2026-07-27,YG_GENERIC,5,Plaid Cymru,PC
-yougov-2026-07-27,YG_GENERIC,6,Reform UK,REF
-yougov-2026-07-27,YG_GENERIC,7,Green,GRN
-yougov-2026-07-27,YG_GENERIC,8,Some other party,OTH
-yougov-2026-07-27,YG_GENERIC,9,Would not vote,WNV
-yougov-2026-07-27,YG_GENERIC,10,Don't know,DK
-yougov-2026-07-27,YG_GENERIC,11,Refused,REFUSED
-yougov-2026-07-27,YG_CONSTITUENCY,1,Conservative,CON
-yougov-2026-07-27,YG_CONSTITUENCY,2,Labour,LAB
-yougov-2026-07-27,YG_CONSTITUENCY,3,Liberal Democrat,LD
-yougov-2026-07-27,YG_CONSTITUENCY,4,Scottish National Party (SNP),SNP
-yougov-2026-07-27,YG_CONSTITUENCY,5,Plaid Cymru,PC
-yougov-2026-07-27,YG_CONSTITUENCY,6,Reform UK,REF
-yougov-2026-07-27,YG_CONSTITUENCY,7,Green,GRN
-yougov-2026-07-27,YG_CONSTITUENCY,8,Some other party,OTH
-yougov-2026-07-27,YG_CONSTITUENCY,9,Would not vote,WNV
-yougov-2026-07-27,YG_CONSTITUENCY,10,Don't know,DK
-yougov-2026-07-27,YG_CONSTITUENCY,11,Refused,REFUSED
-yougov-2026-07-27,YG_OTHER_FOLLOWUP,1,Workers Party GB,OTH
-yougov-2026-07-27,YG_OTHER_FOLLOWUP,2,Social Democratic Party,OTH
-yougov-2026-07-27,YG_OTHER_FOLLOWUP,3,Trade Unionist and Socialist Coalition,OTH
-yougov-2026-07-27,YG_OTHER_FOLLOWUP,4,Heritage Party,OTH
-yougov-2026-07-27,YG_OTHER_FOLLOWUP,5,UK Independence Party (UKIP),OTH
-yougov-2026-07-27,YG_OTHER_FOLLOWUP,6,Your Party,YP
-yougov-2026-07-27,YG_OTHER_FOLLOWUP,7,Restore Britain,RB
-yougov-2026-07-27,YG_OTHER_FOLLOWUP,8,Some other party,OTH
-yougov-2026-07-27,YG_OTHER_FOLLOWUP,9,Don't know,DK
-yougov-2026-07-27,YG_OTHER_FOLLOWUP,10,Refused,REFUSED
-yougov-2026-08-03,YG_GENERIC,1,Conservative,CON
-yougov-2026-08-03,YG_GENERIC,2,Labour,LAB
-yougov-2026-08-03,YG_GENERIC,3,Liberal Democrat,LD
-yougov-2026-08-03,YG_GENERIC,4,Scottish National Party (SNP),SNP
-yougov-2026-08-03,YG_GENERIC,5,Plaid Cymru,PC
-yougov-2026-08-03,YG_GENERIC,6,Reform UK,REF
-yougov-2026-08-03,YG_GENERIC,7,Green,GRN
-yougov-2026-08-03,YG_GENERIC,8,Some other party,OTH
-yougov-2026-08-03,YG_GENERIC,9,Would not vote,WNV
-yougov-2026-08-03,YG_GENERIC,10,Don't know,DK
-yougov-2026-08-03,YG_GENERIC,11,Refused,REFUSED
-yougov-2026-08-03,YG_CONSTITUENCY,1,Conservative,CON
-yougov-2026-08-03,YG_CONSTITUENCY,2,Labour,LAB
-yougov-2026-08-03,YG_CONSTITUENCY,3,Liberal Democrat,LD
-yougov-2026-08-03,YG_CONSTITUENCY,4,Scottish National Party (SNP),SNP
-yougov-2026-08-03,YG_CONSTITUENCY,5,Plaid Cymru,PC
-yougov-2026-08-03,YG_CONSTITUENCY,6,Reform UK,REF
-yougov-2026-08-03,YG_CONSTITUENCY,7,Green,GRN
-yougov-2026-08-03,YG_CONSTITUENCY,8,Some other party,OTH
-yougov-2026-08-03,YG_CONSTITUENCY,9,Would not vote,WNV
-yougov-2026-08-03,YG_CONSTITUENCY,10,Don't know,DK
-yougov-2026-08-03,YG_CONSTITUENCY,11,Refused,REFUSED
-yougov-2026-08-03,YG_OTHER_FOLLOWUP,1,Workers Party GB,OTH
-yougov-2026-08-03,YG_OTHER_FOLLOWUP,2,Social Democratic Party,OTH
-yougov-2026-08-03,YG_OTHER_FOLLOWUP,3,Trade Unionist and Socialist Coalition,OTH
-yougov-2026-08-03,YG_OTHER_FOLLOWUP,4,Heritage Party,OTH
-yougov-2026-08-03,YG_OTHER_FOLLOWUP,5,UK Independence Party (UKIP),OTH
-yougov-2026-08-03,YG_OTHER_FOLLOWUP,6,Your Party,YP
-yougov-2026-08-03,YG_OTHER_FOLLOWUP,7,Restore Britain,RB
-yougov-2026-08-03,YG_OTHER_FOLLOWUP,8,Some other party,OTH
-yougov-2026-08-03,YG_OTHER_FOLLOWUP,9,Don't know,DK
-yougov-2026-08-03,YG_OTHER_FOLLOWUP,10,Refused,REFUSED
-yougov-2026-08-10,YG_GENERIC,1,Conservative,CON
-yougov-2026-08-10,YG_GENERIC,2,Labour,LAB
-yougov-2026-08-10,YG_GENERIC,3,Liberal Democrat,LD
-yougov-2026-08-10,YG_GENERIC,4,Scottish National Party (SNP),SNP
-yougov-2026-08-10,YG_GENERIC,5,Plaid Cymru,PC
-yougov-2026-08-10,YG_GENERIC,6,Reform UK,REF
-yougov-2026-08-10,YG_GENERIC,7,Green,GRN
-yougov-2026-08-10,YG_GENERIC,8,Some other party,OTH
-yougov-2026-08-10,YG_GENERIC,9,Would not vote,WNV
-yougov-2026-08-10,YG_GENERIC,10,Don't know,DK
-yougov-2026-08-10,YG_GENERIC,11,Refused,REFUSED
-yougov-2026-08-10,YG_CONSTITUENCY,1,Conservative,CON
-yougov-2026-08-10,YG_CONSTITUENCY,2,Labour,LAB
-yougov-2026-08-10,YG_CONSTITUENCY,3,Liberal Democrat,LD
-yougov-2026-08-10,YG_CONSTITUENCY,4,Scottish National Party (SNP),SNP
-yougov-2026-08-10,YG_CONSTITUENCY,5,Plaid Cymru,PC
-yougov-2026-08-10,YG_CONSTITUENCY,6,Reform UK,REF
-yougov-2026-08-10,YG_CONSTITUENCY,7,Green,GRN
-yougov-2026-08-10,YG_CONSTITUENCY,8,Some other party,OTH
-yougov-2026-08-10,YG_CONSTITUENCY,9,Would not vote,WNV
-yougov-2026-08-10,YG_CONSTITUENCY,10,Don't know,DK
-yougov-2026-08-10,YG_CONSTITUENCY,11,Refused,REFUSED
-yougov-2026-08-10,YG_OTHER_FOLLOWUP,1,Workers Party GB,OTH
-yougov-2026-08-10,YG_OTHER_FOLLOWUP,2,Social Democratic Party,OTH
-yougov-2026-08-10,YG_OTHER_FOLLOWUP,3,Trade Unionist and Socialist Coalition,OTH
-yougov-2026-08-10,YG_OTHER_FOLLOWUP,4,Heritage Party,OTH
-yougov-2026-08-10,YG_OTHER_FOLLOWUP,5,UK Independence Party (UKIP),OTH
-yougov-2026-08-10,YG_OTHER_FOLLOWUP,6,Your Party,YP
-yougov-2026-08-10,YG_OTHER_FOLLOWUP,7,Restore Britain,RB
-yougov-2026-08-10,YG_OTHER_FOLLOWUP,8,Some other party,OTH
-yougov-2026-08-10,YG_OTHER_FOLLOWUP,9,Don't know,DK
-yougov-2026-08-10,YG_OTHER_FOLLOWUP,10,Refused,REFUSED
-yougov-2026-08-17,YG_GENERIC,1,Conservative,CON
-yougov-2026-08-17,YG_GENERIC,2,Labour,LAB
-yougov-2026-08-17,YG_GENERIC,3,Liberal Democrat,LD
-yougov-2026-08-17,YG_GENERIC,4,Scottish National Party (SNP),SNP
-yougov-2026-08-17,YG_GENERIC,5,Plaid Cymru,PC
-yougov-2026-08-17,YG_GENERIC,6,Reform UK,REF
-yougov-2026-08-17,YG_GENERIC,7,Green,GRN
-yougov-2026-08-17,YG_GENERIC,8,Some other party,OTH
-yougov-2026-08-17,YG_GENERIC,9,Would not vote,WNV
-yougov-2026-08-17,YG_GENERIC,10,Don't know,DK
-yougov-2026-08-17,YG_GENERIC,11,Refused,REFUSED
-yougov-2026-08-17,YG_CONSTITUENCY,1,Conservative,CON
-yougov-2026-08-17,YG_CONSTITUENCY,2,Labour,LAB
-yougov-2026-08-17,YG_CONSTITUENCY,3,Liberal Democrat,LD
-yougov-2026-08-17,YG_CONSTITUENCY,4,Scottish National Party (SNP),SNP
-yougov-2026-08-17,YG_CONSTITUENCY,5,Plaid Cymru,PC
-yougov-2026-08-17,YG_CONSTITUENCY,6,Reform UK,REF
-yougov-2026-08-17,YG_CONSTITUENCY,7,Green,GRN
-yougov-2026-08-17,YG_CONSTITUENCY,8,Some other party,OTH
-yougov-2026-08-17,YG_CONSTITUENCY,9,Would not vote,WNV
-yougov-2026-08-17,YG_CONSTITUENCY,10,Don't know,DK
-yougov-2026-08-17,YG_CONSTITUENCY,11,Refused,REFUSED
-yougov-2026-08-17,YG_OTHER_FOLLOWUP,1,Workers Party GB,OTH
-yougov-2026-08-17,YG_OTHER_FOLLOWUP,2,Social Democratic Party,OTH
-yougov-2026-08-17,YG_OTHER_FOLLOWUP,3,Trade Unionist and Socialist Coalition,OTH
-yougov-2026-08-17,YG_OTHER_FOLLOWUP,4,Heritage Party,OTH
-yougov-2026-08-17,YG_OTHER_FOLLOWUP,5,UK Independence Party (UKIP),OTH
-yougov-2026-08-17,YG_OTHER_FOLLOWUP,6,Your Party,YP
-yougov-2026-08-17,YG_OTHER_FOLLOWUP,7,Restore Britain,RB
-yougov-2026-08-17,YG_OTHER_FOLLOWUP,8,Some other party,OTH
-yougov-2026-08-17,YG_OTHER_FOLLOWUP,9,Don't know,DK
-yougov-2026-08-17,YG_OTHER_FOLLOWUP,10,Refused,REFUSED
-yougov-2026-08-24,YG_GENERIC,1,Conservative,CON
-yougov-2026-08-24,YG_GENERIC,2,Labour,LAB
-yougov-2026-08-24,YG_GENERIC,3,Liberal Democrat,LD
-yougov-2026-08-24,YG_GENERIC,4,Scottish National Party (SNP),SNP
-yougov-2026-08-24,YG_GENERIC,5,Plaid Cymru,PC
-yougov-2026-08-24,YG_GENERIC,6,Reform UK,REF
-yougov-2026-08-24,YG_GENERIC,7,Green,GRN
-yougov-2026-08-24,YG_GENERIC,8,Some other party,OTH
-yougov-2026-08-24,YG_GENERIC,9,Would not vote,WNV
-yougov-2026-08-24,YG_GENERIC,10,Don't know,DK
-yougov-2026-08-24,YG_GENERIC,11,Refused,REFUSED
-yougov-2026-08-24,YG_CONSTITUENCY,1,Conservative,CON
-yougov-2026-08-24,YG_CONSTITUENCY,2,Labour,LAB
-yougov-2026-08-24,YG_CONSTITUENCY,3,Liberal Democrat,LD
-yougov-2026-08-24,YG_CONSTITUENCY,4,Scottish National Party (SNP),SNP
-yougov-2026-08-24,YG_CONSTITUENCY,5,Plaid Cymru,PC
-yougov-2026-08-24,YG_CONSTITUENCY,6,Reform UK,REF
-yougov-2026-08-24,YG_CONSTITUENCY,7,Green,GRN
-yougov-2026-08-24,YG_CONSTITUENCY,8,Some other party,OTH
-yougov-2026-08-24,YG_CONSTITUENCY,9,Would not vote,WNV
-yougov-2026-08-24,YG_CONSTITUENCY,10,Don't know,DK
-yougov-2026-08-24,YG_CONSTITUENCY,11,Refused,REFUSED
-yougov-2026-08-24,YG_OTHER_FOLLOWUP,1,Workers Party GB,OTH
-yougov-2026-08-24,YG_OTHER_FOLLOWUP,2,Social Democratic Party,OTH
-yougov-2026-08-24,YG_OTHER_FOLLOWUP,3,Trade Unionist and Socialist Coalition,OTH
-yougov-2026-08-24,YG_OTHER_FOLLOWUP,4,Heritage Party,OTH
-yougov-2026-08-24,YG_OTHER_FOLLOWUP,5,UK Independence Party (UKIP),OTH
-yougov-2026-08-24,YG_OTHER_FOLLOWUP,6,Your Party,YP
-yougov-2026-08-24,YG_OTHER_FOLLOWUP,7,Restore Britain,RB
-yougov-2026-08-24,YG_OTHER_FOLLOWUP,8,Some other party,OTH
-yougov-2026-08-24,YG_OTHER_FOLLOWUP,9,Don't know,DK
-yougov-2026-08-24,YG_OTHER_FOLLOWUP,10,Refused,REFUSED
-yougov-2026-09-01,YG_GENERIC,1,Conservative,CON
-yougov-2026-09-01,YG_GENERIC,2,Labour,LAB
-yougov-2026-09-01,YG_GENERIC,3,Liberal Democrat,LD
-yougov-2026-09-01,YG_GENERIC,4,Scottish National Party (SNP),SNP
-yougov-2026-09-01,YG_GENERIC,5,Plaid Cymru,PC
-yougov-2026-09-01,YG_GENERIC,6,Reform UK,REF
-yougov-2026-09-01,YG_GENERIC,7,Green,GRN
-yougov-2026-09-01,YG_GENERIC,8,Some other party,OTH
-yougov-2026-09-01,YG_GENERIC,9,Would not vote,WNV
-yougov-2026-09-01,YG_GENERIC,10,Don't know,DK
-yougov-2026-09-01,YG_GENERIC,11,Refused,REFUSED
-yougov-2026-09-01,YG_CONSTITUENCY,1,Conservative,CON
-yougov-2026-09-01,YG_CONSTITUENCY,2,Labour,LAB
-yougov-2026-09-01,YG_CONSTITUENCY,3,Liberal Democrat,LD
-yougov-2026-09-01,YG_CONSTITUENCY,4,Scottish National Party (SNP),SNP
-yougov-2026-09-01,YG_CONSTITUENCY,5,Plaid Cymru,PC
-yougov-2026-09-01,YG_CONSTITUENCY,6,Reform UK,REF
-yougov-2026-09-01,YG_CONSTITUENCY,7,Green,GRN
-yougov-2026-09-01,YG_CONSTITUENCY,8,Some other party,OTH
-yougov-2026-09-01,YG_CONSTITUENCY,9,Would not vote,WNV
-yougov-2026-09-01,YG_CONSTITUENCY,10,Don't know,DK
-yougov-2026-09-01,YG_CONSTITUENCY,11,Refused,REFUSED
-yougov-2026-09-01,YG_OTHER_FOLLOWUP,1,Workers Party GB,OTH
-yougov-2026-09-01,YG_OTHER_FOLLOWUP,2,Social Democratic Party,OTH
-yougov-2026-09-01,YG_OTHER_FOLLOWUP,3,Trade Unionist and Socialist Coalition,OTH
-yougov-2026-09-01,YG_OTHER_FOLLOWUP,4,Heritage Party,OTH
-yougov-2026-09-01,YG_OTHER_FOLLOWUP,5,UK Independence Party (UKIP),OTH
-yougov-2026-09-01,YG_OTHER_FOLLOWUP,6,Your Party,YP
-yougov-2026-09-01,YG_OTHER_FOLLOWUP,7,Restore Britain,RB
-yougov-2026-09-01,YG_OTHER_FOLLOWUP,8,Some other party,OTH
-yougov-2026-09-01,YG_OTHER_FOLLOWUP,9,Don't know,DK
-yougov-2026-09-01,YG_OTHER_FOLLOWUP,10,Refused,REFUSED
-yougov-2026-09-07,YG_GENERIC,1,Conservative,CON
-yougov-2026-09-07,YG_GENERIC,2,Labour,LAB
-yougov-2026-09-07,YG_GENERIC,3,Liberal Democrat,LD
-yougov-2026-09-07,YG_GENERIC,4,Scottish National Party (SNP),SNP
-yougov-2026-09-07,YG_GENERIC,5,Plaid Cymru,PC
-yougov-2026-09-07,YG_GENERIC,6,Reform UK,REF
-yougov-2026-09-07,YG_GENERIC,7,Green,GRN
-yougov-2026-09-07,YG_GENERIC,8,Some other party,OTH
-yougov-2026-09-07,YG_GENERIC,9,Would not vote,WNV
-yougov-2026-09-07,YG_GENERIC,10,Don't know,DK
-yougov-2026-09-07,YG_GENERIC,11,Refused,REFUSED
-yougov-2026-09-07,YG_CONSTITUENCY,1,Conservative,CON
-yougov-2026-09-07,YG_CONSTITUENCY,2,Labour,LAB
-yougov-2026-09-07,YG_CONSTITUENCY,3,Liberal Democrat,LD
-yougov-2026-09-07,YG_CONSTITUENCY,4,Scottish National Party (SNP),SNP
-yougov-2026-09-07,YG_CONSTITUENCY,5,Plaid Cymru,PC
-yougov-2026-09-07,YG_CONSTITUENCY,6,Reform UK,REF
-yougov-2026-09-07,YG_CONSTITUENCY,7,Green,GRN
-yougov-2026-09-07,YG_CONSTITUENCY,8,Some other party,OTH
-yougov-2026-09-07,YG_CONSTITUENCY,9,Would not vote,WNV
-yougov-2026-09-07,YG_CONSTITUENCY,10,Don't know,DK
-yougov-2026-09-07,YG_CONSTITUENCY,11,Refused,REFUSED
-yougov-2026-09-07,YG_OTHER_FOLLOWUP,1,Workers Party GB,OTH
-yougov-2026-09-07,YG_OTHER_FOLLOWUP,2,Social Democratic Party,OTH
-yougov-2026-09-07,YG_OTHER_FOLLOWUP,3,Trade Unionist and Socialist Coalition,OTH
-yougov-2026-09-07,YG_OTHER_FOLLOWUP,4,Heritage Party,OTH
-yougov-2026-09-07,YG_OTHER_FOLLOWUP,5,UK Independence Party (UKIP),OTH
-yougov-2026-09-07,YG_OTHER_FOLLOWUP,6,Your Party,YP
-yougov-2026-09-07,YG_OTHER_FOLLOWUP,7,Restore Britain,RB
-yougov-2026-09-07,YG_OTHER_FOLLOWUP,8,Some other party,OTH
-yougov-2026-09-07,YG_OTHER_FOLLOWUP,9,Don't know,DK
-yougov-2026-09-07,YG_OTHER_FOLLOWUP,10,Refused,REFUSED
-yougov-2026-09-14,YG_GENERIC,1,Conservative,CON
-yougov-2026-09-14,YG_GENERIC,2,Labour,LAB
-yougov-2026-09-14,YG_GENERIC,3,Liberal Democrat,LD
-yougov-2026-09-14,YG_GENERIC,4,Scottish National Party (SNP),SNP
-yougov-2026-09-14,YG_GENERIC,5,Plaid Cymru,PC
-yougov-2026-09-14,YG_GENERIC,6,Reform UK,REF
-yougov-2026-09-14,YG_GENERIC,7,Green,GRN
-yougov-2026-09-14,YG_GENERIC,8,Some other party,OTH
-yougov-2026-09-14,YG_GENERIC,9,Would not vote,WNV
-yougov-2026-09-14,YG_GENERIC,10,Don't know,DK
-yougov-2026-09-14,YG_GENERIC,11,Refused,REFUSED
-yougov-2026-09-14,YG_CONSTITUENCY,1,Conservative,CON
-yougov-2026-09-14,YG_CONSTITUENCY,2,Labour,LAB
-yougov-2026-09-14,YG_CONSTITUENCY,3,Liberal Democrat,LD
-yougov-2026-09-14,YG_CONSTITUENCY,4,Scottish National Party (SNP),SNP
-yougov-2026-09-14,YG_CONSTITUENCY,5,Plaid Cymru,PC
-yougov-2026-09-14,YG_CONSTITUENCY,6,Reform UK,REF
-yougov-2026-09-14,YG_CONSTITUENCY,7,Green,GRN
-yougov-2026-09-14,YG_CONSTITUENCY,8,Some other party,OTH
-yougov-2026-09-14,YG_CONSTITUENCY,9,Would not vote,WNV
-yougov-2026-09-14,YG_CONSTITUENCY,10,Don't know,DK
-yougov-2026-09-14,YG_CONSTITUENCY,11,Refused,REFUSED
-yougov-2026-09-14,YG_OTHER_FOLLOWUP,1,Workers Party GB,OTH
-yougov-2026-09-14,YG_OTHER_FOLLOWUP,2,Social Democratic Party,OTH
-yougov-2026-09-14,YG_OTHER_FOLLOWUP,3,Trade Unionist and Socialist Coalition,OTH
-yougov-2026-09-14,YG_OTHER_FOLLOWUP,4,Heritage Party,OTH
-yougov-2026-09-14,YG_OTHER_FOLLOWUP,5,UK Independence Party (UKIP),OTH
-yougov-2026-09-14,YG_OTHER_FOLLOWUP,6,Your Party,YP
-yougov-2026-09-14,YG_OTHER_FOLLOWUP,7,Restore Britain,RB
-yougov-2026-09-14,YG_OTHER_FOLLOWUP,8,Some other party,OTH
-yougov-2026-09-14,YG_OTHER_FOLLOWUP,9,Don't know,DK
-yougov-2026-09-14,YG_OTHER_FOLLOWUP,10,Refused,REFUSED
-yougov-2026-09-21,YG_GENERIC,1,Conservative,CON
-yougov-2026-09-21,YG_GENERIC,2,Labour,LAB
-yougov-2026-09-21,YG_GENERIC,3,Liberal Democrat,LD
-yougov-2026-09-21,YG_GENERIC,4,Scottish National Party (SNP),SNP
-yougov-2026-09-21,YG_GENERIC,5,Plaid Cymru,PC
-yougov-2026-09-21,YG_GENERIC,6,Reform UK,REF
-yougov-2026-09-21,YG_GENERIC,7,Green,GRN
-yougov-2026-09-21,YG_GENERIC,8,Some other party,OTH
-yougov-2026-09-21,YG_GENERIC,9,Would not vote,WNV
-yougov-2026-09-21,YG_GENERIC,10,Don't know,DK
-yougov-2026-09-21,YG_GENERIC,11,Refused,REFUSED
-yougov-2026-09-21,YG_CONSTITUENCY,1,Conservative,CON
-yougov-2026-09-21,YG_CONSTITUENCY,2,Labour,LAB
-yougov-2026-09-21,YG_CONSTITUENCY,3,Liberal Democrat,LD
-yougov-2026-09-21,YG_CONSTITUENCY,4,Scottish National Party (SNP),SNP
-yougov-2026-09-21,YG_CONSTITUENCY,5,Plaid Cymru,PC
-yougov-2026-09-21,YG_CONSTITUENCY,6,Reform UK,REF
-yougov-2026-09-21,YG_CONSTITUENCY,7,Green,GRN
-yougov-2026-09-21,YG_CONSTITUENCY,8,Some other party,OTH
-yougov-2026-09-21,YG_CONSTITUENCY,9,Would not vote,WNV
-yougov-2026-09-21,YG_CONSTITUENCY,10,Don't know,DK
-yougov-2026-09-21,YG_CONSTITUENCY,11,Refused,REFUSED
-yougov-2026-09-21,YG_OTHER_FOLLOWUP,1,Workers Party GB,OTH
-yougov-2026-09-21,YG_OTHER_FOLLOWUP,2,Social Democratic Party,OTH
-yougov-2026-09-21,YG_OTHER_FOLLOWUP,3,Trade Unionist and Socialist Coalition,OTH
-yougov-2026-09-21,YG_OTHER_FOLLOWUP,4,Heritage Party,OTH
-yougov-2026-09-21,YG_OTHER_FOLLOWUP,5,UK Independence Party (UKIP),OTH
-yougov-2026-09-21,YG_OTHER_FOLLOWUP,6,Your Party,YP
-yougov-2026-09-21,YG_OTHER_FOLLOWUP,7,Restore Britain,RB
-yougov-2026-09-21,YG_OTHER_FOLLOWUP,8,Some other party,OTH
-yougov-2026-09-21,YG_OTHER_FOLLOWUP,9,Don't know,DK
-yougov-2026-09-21,YG_OTHER_FOLLOWUP,10,Refused,REFUSED
-yougov-2026-09-28,YG_GENERIC,1,Conservative,CON
-yougov-2026-09-28,YG_GENERIC,2,Labour,LAB
-yougov-2026-09-28,YG_GENERIC,3,Liberal Democrat,LD
-yougov-2026-09-28,YG_GENERIC,4,Scottish National Party (SNP),SNP
-yougov-2026-09-28,YG_GENERIC,5,Plaid Cymru,PC
-yougov-2026-09-28,YG_GENERIC,6,Reform UK,REF
-yougov-2026-09-28,YG_GENERIC,7,Green,GRN
-yougov-2026-09-28,YG_GENERIC,8,Some other party,OTH
-yougov-2026-09-28,YG_GENERIC,9,Would not vote,WNV
-yougov-2026-09-28,YG_GENERIC,10,Don't know,DK
-yougov-2026-09-28,YG_GENERIC,11,Refused,REFUSED
-yougov-2026-09-28,YG_CONSTITUENCY,1,Conservative,CON
-yougov-2026-09-28,YG_CONSTITUENCY,2,Labour,LAB
-yougov-2026-09-28,YG_CONSTITUENCY,3,Liberal Democrat,LD
-yougov-2026-09-28,YG_CONSTITUENCY,4,Scottish National Party (SNP),SNP
-yougov-2026-09-28,YG_CONSTITUENCY,5,Plaid Cymru,PC
-yougov-2026-09-28,YG_CONSTITUENCY,6,Reform UK,REF
-yougov-2026-09-28,YG_CONSTITUENCY,7,Green,GRN
-yougov-2026-09-28,YG_CONSTITUENCY,8,Some other party,OTH
-yougov-2026-09-28,YG_CONSTITUENCY,9,Would not vote,WNV
-yougov-2026-09-28,YG_CONSTITUENCY,10,Don't know,DK
-yougov-2026-09-28,YG_CONSTITUENCY,11,Refused,REFUSED
-yougov-2026-09-28,YG_OTHER_FOLLOWUP,1,Workers Party GB,OTH
-yougov-2026-09-28,YG_OTHER_FOLLOWUP,2,Social Democratic Party,OTH
-yougov-2026-09-28,YG_OTHER_FOLLOWUP,3,Trade Unionist and Socialist Coalition,OTH
-yougov-2026-09-28,YG_OTHER_FOLLOWUP,4,Heritage Party,OTH
-yougov-2026-09-28,YG_OTHER_FOLLOWUP,5,UK Independence Party (UKIP),OTH
-yougov-2026-09-28,YG_OTHER_FOLLOWUP,6,Your Party,YP
-yougov-2026-09-28,YG_OTHER_FOLLOWUP,7,Restore Britain,RB
-yougov-2026-09-28,YG_OTHER_FOLLOWUP,8,Some other party,OTH
-yougov-2026-09-28,YG_OTHER_FOLLOWUP,9,Don't know,DK
-yougov-2026-09-28,YG_OTHER_FOLLOWUP,10,Refused,REFUSED
 yougov-2026-10-05,YG_GENERIC,1,Conservative,CON
 yougov-2026-10-05,YG_GENERIC,2,Labour,LAB
 yougov-2026-10-05,YG_GENERIC,3,Liberal Democrat,LD
@@ -14002,102 +13035,6 @@ yougov-2026-10-05,YG_GENERIC,8,Some other party,OTH
 yougov-2026-10-05,YG_GENERIC,9,Would not vote,WNV
 yougov-2026-10-05,YG_GENERIC,10,Don't know,DK
 yougov-2026-10-05,YG_GENERIC,11,Refused,REFUSED
-yougov-2026-10-12,YG_GENERIC,1,Conservative,CON
-yougov-2026-10-12,YG_GENERIC,2,Labour,LAB
-yougov-2026-10-12,YG_GENERIC,3,Liberal Democrat,LD
-yougov-2026-10-12,YG_GENERIC,4,Scottish National Party (SNP),SNP
-yougov-2026-10-12,YG_GENERIC,5,Plaid Cymru,PC
-yougov-2026-10-12,YG_GENERIC,6,Reform UK,REF
-yougov-2026-10-12,YG_GENERIC,7,Green,GRN
-yougov-2026-10-12,YG_GENERIC,8,Some other party,OTH
-yougov-2026-10-12,YG_GENERIC,9,Would not vote,WNV
-yougov-2026-10-12,YG_GENERIC,10,Don't know,DK
-yougov-2026-10-12,YG_GENERIC,11,Refused,REFUSED
-yougov-2026-10-12,YG_CONSTITUENCY,1,Conservative,CON
-yougov-2026-10-12,YG_CONSTITUENCY,2,Labour,LAB
-yougov-2026-10-12,YG_CONSTITUENCY,3,Liberal Democrat,LD
-yougov-2026-10-12,YG_CONSTITUENCY,4,Scottish National Party (SNP),SNP
-yougov-2026-10-12,YG_CONSTITUENCY,5,Plaid Cymru,PC
-yougov-2026-10-12,YG_CONSTITUENCY,6,Reform UK,REF
-yougov-2026-10-12,YG_CONSTITUENCY,7,Green,GRN
-yougov-2026-10-12,YG_CONSTITUENCY,8,Some other party,OTH
-yougov-2026-10-12,YG_CONSTITUENCY,9,Would not vote,WNV
-yougov-2026-10-12,YG_CONSTITUENCY,10,Don't know,DK
-yougov-2026-10-12,YG_CONSTITUENCY,11,Refused,REFUSED
-yougov-2026-10-12,YG_OTHER_FOLLOWUP,1,Workers Party GB,OTH
-yougov-2026-10-12,YG_OTHER_FOLLOWUP,2,Social Democratic Party,OTH
-yougov-2026-10-12,YG_OTHER_FOLLOWUP,3,Trade Unionist and Socialist Coalition,OTH
-yougov-2026-10-12,YG_OTHER_FOLLOWUP,4,Heritage Party,OTH
-yougov-2026-10-12,YG_OTHER_FOLLOWUP,5,UK Independence Party (UKIP),OTH
-yougov-2026-10-12,YG_OTHER_FOLLOWUP,6,Your Party,YP
-yougov-2026-10-12,YG_OTHER_FOLLOWUP,7,Restore Britain,RB
-yougov-2026-10-12,YG_OTHER_FOLLOWUP,8,Some other party,OTH
-yougov-2026-10-12,YG_OTHER_FOLLOWUP,9,Don't know,DK
-yougov-2026-10-12,YG_OTHER_FOLLOWUP,10,Refused,REFUSED
-yougov-2026-10-19,YG_GENERIC,1,Conservative,CON
-yougov-2026-10-19,YG_GENERIC,2,Labour,LAB
-yougov-2026-10-19,YG_GENERIC,3,Liberal Democrat,LD
-yougov-2026-10-19,YG_GENERIC,4,Scottish National Party (SNP),SNP
-yougov-2026-10-19,YG_GENERIC,5,Plaid Cymru,PC
-yougov-2026-10-19,YG_GENERIC,6,Reform UK,REF
-yougov-2026-10-19,YG_GENERIC,7,Green,GRN
-yougov-2026-10-19,YG_GENERIC,8,Some other party,OTH
-yougov-2026-10-19,YG_GENERIC,9,Would not vote,WNV
-yougov-2026-10-19,YG_GENERIC,10,Don't know,DK
-yougov-2026-10-19,YG_GENERIC,11,Refused,REFUSED
-yougov-2026-10-19,YG_CONSTITUENCY,1,Conservative,CON
-yougov-2026-10-19,YG_CONSTITUENCY,2,Labour,LAB
-yougov-2026-10-19,YG_CONSTITUENCY,3,Liberal Democrat,LD
-yougov-2026-10-19,YG_CONSTITUENCY,4,Scottish National Party (SNP),SNP
-yougov-2026-10-19,YG_CONSTITUENCY,5,Plaid Cymru,PC
-yougov-2026-10-19,YG_CONSTITUENCY,6,Reform UK,REF
-yougov-2026-10-19,YG_CONSTITUENCY,7,Green,GRN
-yougov-2026-10-19,YG_CONSTITUENCY,8,Some other party,OTH
-yougov-2026-10-19,YG_CONSTITUENCY,9,Would not vote,WNV
-yougov-2026-10-19,YG_CONSTITUENCY,10,Don't know,DK
-yougov-2026-10-19,YG_CONSTITUENCY,11,Refused,REFUSED
-yougov-2026-10-19,YG_OTHER_FOLLOWUP,1,Workers Party GB,OTH
-yougov-2026-10-19,YG_OTHER_FOLLOWUP,2,Social Democratic Party,OTH
-yougov-2026-10-19,YG_OTHER_FOLLOWUP,3,Trade Unionist and Socialist Coalition,OTH
-yougov-2026-10-19,YG_OTHER_FOLLOWUP,4,Heritage Party,OTH
-yougov-2026-10-19,YG_OTHER_FOLLOWUP,5,UK Independence Party (UKIP),OTH
-yougov-2026-10-19,YG_OTHER_FOLLOWUP,6,Your Party,YP
-yougov-2026-10-19,YG_OTHER_FOLLOWUP,7,Restore Britain,RB
-yougov-2026-10-19,YG_OTHER_FOLLOWUP,8,Some other party,OTH
-yougov-2026-10-19,YG_OTHER_FOLLOWUP,9,Don't know,DK
-yougov-2026-10-19,YG_OTHER_FOLLOWUP,10,Refused,REFUSED
-yougov-2026-10-26,YG_GENERIC,1,Conservative,CON
-yougov-2026-10-26,YG_GENERIC,2,Labour,LAB
-yougov-2026-10-26,YG_GENERIC,3,Liberal Democrat,LD
-yougov-2026-10-26,YG_GENERIC,4,Scottish National Party (SNP),SNP
-yougov-2026-10-26,YG_GENERIC,5,Plaid Cymru,PC
-yougov-2026-10-26,YG_GENERIC,6,Reform UK,REF
-yougov-2026-10-26,YG_GENERIC,7,Green,GRN
-yougov-2026-10-26,YG_GENERIC,8,Some other party,OTH
-yougov-2026-10-26,YG_GENERIC,9,Would not vote,WNV
-yougov-2026-10-26,YG_GENERIC,10,Don't know,DK
-yougov-2026-10-26,YG_GENERIC,11,Refused,REFUSED
-yougov-2026-10-26,YG_CONSTITUENCY,1,Conservative,CON
-yougov-2026-10-26,YG_CONSTITUENCY,2,Labour,LAB
-yougov-2026-10-26,YG_CONSTITUENCY,3,Liberal Democrat,LD
-yougov-2026-10-26,YG_CONSTITUENCY,4,Scottish National Party (SNP),SNP
-yougov-2026-10-26,YG_CONSTITUENCY,5,Plaid Cymru,PC
-yougov-2026-10-26,YG_CONSTITUENCY,6,Reform UK,REF
-yougov-2026-10-26,YG_CONSTITUENCY,7,Green,GRN
-yougov-2026-10-26,YG_CONSTITUENCY,8,Some other party,OTH
-yougov-2026-10-26,YG_CONSTITUENCY,9,Would not vote,WNV
-yougov-2026-10-26,YG_CONSTITUENCY,10,Don't know,DK
-yougov-2026-10-26,YG_CONSTITUENCY,11,Refused,REFUSED
-yougov-2026-10-26,YG_OTHER_FOLLOWUP,1,Workers Party GB,OTH
-yougov-2026-10-26,YG_OTHER_FOLLOWUP,2,Social Democratic Party,OTH
-yougov-2026-10-26,YG_OTHER_FOLLOWUP,3,Trade Unionist and Socialist Coalition,OTH
-yougov-2026-10-26,YG_OTHER_FOLLOWUP,4,Heritage Party,OTH
-yougov-2026-10-26,YG_OTHER_FOLLOWUP,5,UK Independence Party (UKIP),OTH
-yougov-2026-10-26,YG_OTHER_FOLLOWUP,6,Your Party,YP
-yougov-2026-10-26,YG_OTHER_FOLLOWUP,7,Restore Britain,RB
-yougov-2026-10-26,YG_OTHER_FOLLOWUP,8,Some other party,OTH
-yougov-2026-10-26,YG_OTHER_FOLLOWUP,9,Don't know,DK
-yougov-2026-10-26,YG_OTHER_FOLLOWUP,10,Refused,REFUSED
 yougov-2026-11-02,YG_GENERIC,1,Conservative,CON
 yougov-2026-11-02,YG_GENERIC,2,Labour,LAB
 yougov-2026-11-02,YG_GENERIC,3,Liberal Democrat,LD
@@ -14130,38 +13067,6 @@ yougov-2026-11-02,YG_OTHER_FOLLOWUP,7,Restore Britain,RB
 yougov-2026-11-02,YG_OTHER_FOLLOWUP,8,Some other party,OTH
 yougov-2026-11-02,YG_OTHER_FOLLOWUP,9,Don't know,DK
 yougov-2026-11-02,YG_OTHER_FOLLOWUP,10,Refused,REFUSED
-yougov-2026-11-09,YG_GENERIC,1,Conservative,CON
-yougov-2026-11-09,YG_GENERIC,2,Labour,LAB
-yougov-2026-11-09,YG_GENERIC,3,Liberal Democrat,LD
-yougov-2026-11-09,YG_GENERIC,4,Scottish National Party (SNP),SNP
-yougov-2026-11-09,YG_GENERIC,5,Plaid Cymru,PC
-yougov-2026-11-09,YG_GENERIC,6,Reform UK,REF
-yougov-2026-11-09,YG_GENERIC,7,Green,GRN
-yougov-2026-11-09,YG_GENERIC,8,Some other party,OTH
-yougov-2026-11-09,YG_GENERIC,9,Would not vote,WNV
-yougov-2026-11-09,YG_GENERIC,10,Don't know,DK
-yougov-2026-11-09,YG_GENERIC,11,Refused,REFUSED
-yougov-2026-11-09,YG_CONSTITUENCY,1,Conservative,CON
-yougov-2026-11-09,YG_CONSTITUENCY,2,Labour,LAB
-yougov-2026-11-09,YG_CONSTITUENCY,3,Liberal Democrat,LD
-yougov-2026-11-09,YG_CONSTITUENCY,4,Scottish National Party (SNP),SNP
-yougov-2026-11-09,YG_CONSTITUENCY,5,Plaid Cymru,PC
-yougov-2026-11-09,YG_CONSTITUENCY,6,Reform UK,REF
-yougov-2026-11-09,YG_CONSTITUENCY,7,Green,GRN
-yougov-2026-11-09,YG_CONSTITUENCY,8,Some other party,OTH
-yougov-2026-11-09,YG_CONSTITUENCY,9,Would not vote,WNV
-yougov-2026-11-09,YG_CONSTITUENCY,10,Don't know,DK
-yougov-2026-11-09,YG_CONSTITUENCY,11,Refused,REFUSED
-yougov-2026-11-09,YG_OTHER_FOLLOWUP,1,Workers Party GB,OTH
-yougov-2026-11-09,YG_OTHER_FOLLOWUP,2,Social Democratic Party,OTH
-yougov-2026-11-09,YG_OTHER_FOLLOWUP,3,Trade Unionist and Socialist Coalition,OTH
-yougov-2026-11-09,YG_OTHER_FOLLOWUP,4,Heritage Party,OTH
-yougov-2026-11-09,YG_OTHER_FOLLOWUP,5,UK Independence Party (UKIP),OTH
-yougov-2026-11-09,YG_OTHER_FOLLOWUP,6,Your Party,YP
-yougov-2026-11-09,YG_OTHER_FOLLOWUP,7,Restore Britain,RB
-yougov-2026-11-09,YG_OTHER_FOLLOWUP,8,Some other party,OTH
-yougov-2026-11-09,YG_OTHER_FOLLOWUP,9,Don't know,DK
-yougov-2026-11-09,YG_OTHER_FOLLOWUP,10,Refused,REFUSED
 deltapoll-2026-11-16,GEVI,1,Conservative,CON
 deltapoll-2026-11-16,GEVI,2,Labour,LAB
 deltapoll-2026-11-16,GEVI,3,Liberal Democrat,LD
@@ -14757,3 +13662,1235 @@ moreincommon-2026-12-01,votingintention (headline),6,The Green Party,GRN
 moreincommon-2026-12-01,votingintention (headline),7,Scottish National Party (SNP),SNP
 moreincommon-2026-12-01,votingintention (headline),8,Plaid Cymru,PC
 moreincommon-2026-12-01,votingintention (headline),9,Another party/Independent Candidate,OTH
+ipsos-2025-06-04,V1AB/V2_ALL,1,Conservative,CON
+ipsos-2025-06-04,V1AB/V2_ALL,2,Labour,LAB
+ipsos-2025-06-04,V1AB/V2_ALL,3,Reform UK,REF
+ipsos-2025-06-04,V1AB/V2_ALL,4,Liberal Democrats (Lib,LD
+ipsos-2025-06-04,V1AB/V2_ALL,5,Scottish National Party,SNP
+ipsos-2025-06-04,V1AB/V2_ALL,6,Plaid Cymru,PC
+ipsos-2025-06-04,V1AB/V2_ALL,7,Green Party,GRN
+ipsos-2025-06-04,V1AB/V2_ALL,8,Alba Party,OTH
+ipsos-2025-06-04,V1AB/V2_ALL,9,Other,OTH
+ipsos-2025-06-04,V1AB/V2_ALL,10,Would not vote,WNV
+ipsos-2025-06-04,V1AB/V2_ALL,11,Undecided,DK
+ipsos-2025-06-04,V1AB/V2_ALL,12,Prefer not to say,REFUSED
+ipsos-2025-06-04,V1AB/V2_LIKELY,1,Conservative,CON
+ipsos-2025-06-04,V1AB/V2_LIKELY,2,Labour,LAB
+ipsos-2025-06-04,V1AB/V2_LIKELY,3,Reform UK,REF
+ipsos-2025-06-04,V1AB/V2_LIKELY,4,Liberal Democrats (Lib,LD
+ipsos-2025-06-04,V1AB/V2_LIKELY,5,Scottish National Party,SNP
+ipsos-2025-06-04,V1AB/V2_LIKELY,6,Plaid Cymru,PC
+ipsos-2025-06-04,V1AB/V2_LIKELY,7,Green Party,GRN
+ipsos-2025-06-04,V1AB/V2_LIKELY,8,Alba Party,OTH
+ipsos-2025-06-04,V1AB/V2_LIKELY,9,Other,OTH
+ipsos-2025-06-04,V1AB/V2_LIKELY,10,Would not vote,WNV
+ipsos-2025-06-04,V1AB/V2_LIKELY,11,Undecided,DK
+ipsos-2025-06-04,V1AB/V2_LIKELY,12,Prefer not to say,REFUSED
+ipsos-2025-06-04,V1AB,1,Conservative,CON
+ipsos-2025-06-04,V1AB,2,Labour,LAB
+ipsos-2025-06-04,V1AB,3,Liberal Democrats (Lib,LD
+ipsos-2025-06-04,V1AB,4,Scottish National Party,SNP
+ipsos-2025-06-04,V1AB,5,Plaid Cymru,PC
+ipsos-2025-06-04,V1AB,6,Green Party,GRN
+ipsos-2025-06-04,V1AB,7,Reform UK,REF
+ipsos-2025-06-04,V1AB,8,Alba Party,OTH
+ipsos-2025-06-04,V1AB,9,Other,OTH
+ipsos-2025-06-04,V1AB,10,Undecided,DK
+ipsos-2025-06-04,V1AB,11,Would not vote,WNV
+ipsos-2025-06-04,V1AB,12,Prefer not to say,REFUSED
+ipsos-2025-06-04,V2,1,Conservative,CON
+ipsos-2025-06-04,V2,2,Labour,LAB
+ipsos-2025-06-04,V2,3,Liberal Democrats (Lib,LD
+ipsos-2025-06-04,V2,4,Scottish National Party,SNP
+ipsos-2025-06-04,V2,5,Plaid Cymru,PC
+ipsos-2025-06-04,V2,6,Green Party,GRN
+ipsos-2025-06-04,V2,7,Reform UK,REF
+ipsos-2025-06-04,V2,8,Alba Party,OTH
+ipsos-2025-06-04,V2,9,Other,OTH
+ipsos-2025-06-04,V2,10,Undecided,DK
+ipsos-2025-06-04,V2,11,Would not vote,WNV
+ipsos-2025-06-04,V2,12,Prefer not to say,REFUSED
+ipsos-2025-09-17,V1AB/V2_ALL,1,Conservative,CON
+ipsos-2025-09-17,V1AB/V2_ALL,2,Labour,LAB
+ipsos-2025-09-17,V1AB/V2_ALL,3,Reform UK,REF
+ipsos-2025-09-17,V1AB/V2_ALL,4,Liberal Democrats (Lib Dem),LD
+ipsos-2025-09-17,V1AB/V2_ALL,5,Scottish National Party (SNP),SNP
+ipsos-2025-09-17,V1AB/V2_ALL,6,Plaid Cymru,PC
+ipsos-2025-09-17,V1AB/V2_ALL,7,Green Party,GRN
+ipsos-2025-09-17,V1AB/V2_ALL,8,Alba Party,OTH
+ipsos-2025-09-17,V1AB/V2_ALL,9,Other,OTH
+ipsos-2025-09-17,V1AB/V2_ALL,10,Would not vote,WNV
+ipsos-2025-09-17,V1AB/V2_ALL,11,Undecided,DK
+ipsos-2025-09-17,V1AB/V2_ALL,12,Prefer not to say,REFUSED
+ipsos-2025-09-17,V1AB/V2_LIKELY,1,Conservative,CON
+ipsos-2025-09-17,V1AB/V2_LIKELY,2,Labour,LAB
+ipsos-2025-09-17,V1AB/V2_LIKELY,3,Reform UK,REF
+ipsos-2025-09-17,V1AB/V2_LIKELY,4,Liberal Democrats (Lib Dem),LD
+ipsos-2025-09-17,V1AB/V2_LIKELY,5,Scottish National Party (SNP),SNP
+ipsos-2025-09-17,V1AB/V2_LIKELY,6,Plaid Cymru,PC
+ipsos-2025-09-17,V1AB/V2_LIKELY,7,Green Party,GRN
+ipsos-2025-09-17,V1AB/V2_LIKELY,8,Alba Party,OTH
+ipsos-2025-09-17,V1AB/V2_LIKELY,9,Other,OTH
+ipsos-2025-09-17,V1AB/V2_LIKELY,10,Would not vote,WNV
+ipsos-2025-09-17,V1AB/V2_LIKELY,11,Undecided,DK
+ipsos-2025-09-17,V1AB/V2_LIKELY,12,Prefer not to say,REFUSED
+ipsos-2025-09-17,V1AB,1,Conservative,CON
+ipsos-2025-09-17,V1AB,2,Labour,LAB
+ipsos-2025-09-17,V1AB,3,Liberal Democrats (Lib Dem),LD
+ipsos-2025-09-17,V1AB,4,Scottish National Party (SNP),SNP
+ipsos-2025-09-17,V1AB,5,Plaid Cymru,PC
+ipsos-2025-09-17,V1AB,6,Green Party,GRN
+ipsos-2025-09-17,V1AB,7,Reform UK,REF
+ipsos-2025-09-17,V1AB,8,Alba Party,OTH
+ipsos-2025-09-17,V1AB,9,Other,OTH
+ipsos-2025-09-17,V1AB,10,Undecided,DK
+ipsos-2025-09-17,V1AB,11,Would not vote,WNV
+ipsos-2025-09-17,V1AB,12,Prefer not to say,REFUSED
+ipsos-2025-09-17,V2,1,Conservative,CON
+ipsos-2025-09-17,V2,2,Labour,LAB
+ipsos-2025-09-17,V2,3,Liberal Democrats (Lib Dem),LD
+ipsos-2025-09-17,V2,4,Scottish National Party (SNP),SNP
+ipsos-2025-09-17,V2,5,Plaid Cymru,PC
+ipsos-2025-09-17,V2,6,Green Party,GRN
+ipsos-2025-09-17,V2,7,Reform UK,REF
+ipsos-2025-09-17,V2,8,Alba Party,OTH
+ipsos-2025-09-17,V2,9,Other,OTH
+ipsos-2025-09-17,V2,10,Undecided,DK
+ipsos-2025-09-17,V2,11,Would not vote,WNV
+ipsos-2025-09-17,V2,12,Prefer not to say,REFUSED
+ipsos-2025-11-05,V1AB/V2_ALL,1,Conservative,CON
+ipsos-2025-11-05,V1AB/V2_ALL,2,Labour,LAB
+ipsos-2025-11-05,V1AB/V2_ALL,3,Reform UK,REF
+ipsos-2025-11-05,V1AB/V2_ALL,4,Liberal Democrats (Lib Dem),LD
+ipsos-2025-11-05,V1AB/V2_ALL,5,Scottish National Party (SNP),SNP
+ipsos-2025-11-05,V1AB/V2_ALL,6,Plaid Cymru,PC
+ipsos-2025-11-05,V1AB/V2_ALL,7,Green Party,GRN
+ipsos-2025-11-05,V1AB/V2_ALL,8,Alba Party,OTH
+ipsos-2025-11-05,V1AB/V2_ALL,9,Other,OTH
+ipsos-2025-11-05,V1AB/V2_ALL,10,Would not vote,WNV
+ipsos-2025-11-05,V1AB/V2_ALL,11,Undecided,DK
+ipsos-2025-11-05,V1AB/V2_ALL,12,Prefer not to say,REFUSED
+ipsos-2025-11-05,V1AB/V2_LIKELY,1,Conservative,CON
+ipsos-2025-11-05,V1AB/V2_LIKELY,2,Labour,LAB
+ipsos-2025-11-05,V1AB/V2_LIKELY,3,Reform UK,REF
+ipsos-2025-11-05,V1AB/V2_LIKELY,4,Liberal Democrats (Lib Dem),LD
+ipsos-2025-11-05,V1AB/V2_LIKELY,5,Scottish National Party (SNP),SNP
+ipsos-2025-11-05,V1AB/V2_LIKELY,6,Plaid Cymru,PC
+ipsos-2025-11-05,V1AB/V2_LIKELY,7,Green Party,GRN
+ipsos-2025-11-05,V1AB/V2_LIKELY,8,Alba Party,OTH
+ipsos-2025-11-05,V1AB/V2_LIKELY,9,Other,OTH
+ipsos-2025-11-05,V1AB/V2_LIKELY,10,Would not vote,WNV
+ipsos-2025-11-05,V1AB/V2_LIKELY,11,Undecided,DK
+ipsos-2025-11-05,V1AB/V2_LIKELY,12,Prefer not to say,REFUSED
+ipsos-2025-11-05,V1AB,1,Conservative,CON
+ipsos-2025-11-05,V1AB,2,Labour,LAB
+ipsos-2025-11-05,V1AB,3,Liberal Democrats (Lib Dem),LD
+ipsos-2025-11-05,V1AB,4,Scottish National Party (SNP),SNP
+ipsos-2025-11-05,V1AB,5,Plaid Cymru,PC
+ipsos-2025-11-05,V1AB,6,Green Party,GRN
+ipsos-2025-11-05,V1AB,7,Reform UK,REF
+ipsos-2025-11-05,V1AB,8,Alba Party,OTH
+ipsos-2025-11-05,V1AB,9,Other,OTH
+ipsos-2025-11-05,V1AB,10,Undecided,DK
+ipsos-2025-11-05,V1AB,11,Would not vote,WNV
+ipsos-2025-11-05,V1AB,12,Prefer not to say,REFUSED
+ipsos-2025-11-05,V2,1,Conservative,CON
+ipsos-2025-11-05,V2,2,Labour,LAB
+ipsos-2025-11-05,V2,3,Liberal Democrats (Lib Dem),LD
+ipsos-2025-11-05,V2,4,Scottish National Party (SNP),SNP
+ipsos-2025-11-05,V2,5,Plaid Cymru,PC
+ipsos-2025-11-05,V2,6,Green Party,GRN
+ipsos-2025-11-05,V2,7,Reform UK,REF
+ipsos-2025-11-05,V2,8,Alba Party,OTH
+ipsos-2025-11-05,V2,9,Other,OTH
+ipsos-2025-11-05,V2,10,Undecided,DK
+ipsos-2025-11-05,V2,11,Would not vote,WNV
+ipsos-2025-11-05,V2,12,Prefer not to say,REFUSED
+moreincommon-2026-02-23,likelihoodtovote,1,0 - Certain not to vote,
+moreincommon-2026-02-23,likelihoodtovote,2,1,
+moreincommon-2026-02-23,likelihoodtovote,3,2,
+moreincommon-2026-02-23,likelihoodtovote,4,3,
+moreincommon-2026-02-23,likelihoodtovote,5,4,
+moreincommon-2026-02-23,likelihoodtovote,6,5,
+moreincommon-2026-02-23,likelihoodtovote,7,6,
+moreincommon-2026-02-23,likelihoodtovote,8,7,
+moreincommon-2026-02-23,likelihoodtovote,9,8,
+moreincommon-2026-02-23,likelihoodtovote,10,9,
+moreincommon-2026-02-23,likelihoodtovote,11,10 - Certain to vote,
+moreincommon-2026-02-23,likelihoodtovote,12,Don't know,DK
+moreincommon-2026-02-23,votingintention,1,Conservative,CON
+moreincommon-2026-02-23,votingintention,2,Labour,LAB
+moreincommon-2026-02-23,votingintention,3,Liberal Democrat,LD
+moreincommon-2026-02-23,votingintention,4,Reform UK,REF
+moreincommon-2026-02-23,votingintention,5,The Green Party,GRN
+moreincommon-2026-02-23,votingintention,6,Scottish National Party (SNP),SNP
+moreincommon-2026-02-23,votingintention,7,Plaid Cymru,PC
+moreincommon-2026-02-23,votingintention,8,Another party/Independent candidate,OTH
+moreincommon-2026-02-23,votingintention,9,I would not vote,WNV
+moreincommon-2026-02-23,votingintention,10,Don't know,DK
+moreincommon-2026-02-23,votingforced,1,Conservative,CON
+moreincommon-2026-02-23,votingforced,2,Labour,LAB
+moreincommon-2026-02-23,votingforced,3,Liberal Democrat,LD
+moreincommon-2026-02-23,votingforced,4,Reform UK,REF
+moreincommon-2026-02-23,votingforced,5,The Green Party,GRN
+moreincommon-2026-02-23,votingforced,6,Scottish National Party (SNP),SNP
+moreincommon-2026-02-23,votingforced,7,Plaid Cymru,PC
+moreincommon-2026-02-23,votingforced,8,Another party/Independent candidate,OTH
+moreincommon-2026-02-23,votingforced,9,I would not vote,WNV
+moreincommon-2026-02-23,votingforced,10,Don't know,DK
+moreincommon-2026-02-23,votingintention (headline),1,Conservative,CON
+moreincommon-2026-02-23,votingintention (headline),2,Labour,LAB
+moreincommon-2026-02-23,votingintention (headline),3,Liberal Democrat,LD
+moreincommon-2026-02-23,votingintention (headline),4,Reform UK,REF
+moreincommon-2026-02-23,votingintention (headline),5,The Green Party,GRN
+moreincommon-2026-02-23,votingintention (headline),6,Scottish National Party (SNP),SNP
+moreincommon-2026-02-23,votingintention (headline),7,Plaid Cymru,PC
+moreincommon-2026-02-23,votingintention (headline),8,Another party/Independent Candidate,OTH
+yougov-2026-07-20,YG_GENERIC,1,Conservative,CON
+yougov-2026-07-20,YG_GENERIC,2,Labour,LAB
+yougov-2026-07-20,YG_GENERIC,3,Liberal Democrat,LD
+yougov-2026-07-20,YG_GENERIC,4,Scottish National Party (SNP),SNP
+yougov-2026-07-20,YG_GENERIC,5,Plaid Cymru,PC
+yougov-2026-07-20,YG_GENERIC,6,Reform UK,REF
+yougov-2026-07-20,YG_GENERIC,7,Green,GRN
+yougov-2026-07-20,YG_GENERIC,8,Some other party,OTH
+yougov-2026-07-20,YG_GENERIC,9,Would not vote,WNV
+yougov-2026-07-20,YG_GENERIC,10,Don't know,DK
+yougov-2026-07-20,YG_GENERIC,11,Refused,REFUSED
+yougov-2026-07-20,YG_CONSTITUENCY,1,Conservative,CON
+yougov-2026-07-20,YG_CONSTITUENCY,2,Labour,LAB
+yougov-2026-07-20,YG_CONSTITUENCY,3,Liberal Democrat,LD
+yougov-2026-07-20,YG_CONSTITUENCY,4,Scottish National Party (SNP),SNP
+yougov-2026-07-20,YG_CONSTITUENCY,5,Plaid Cymru,PC
+yougov-2026-07-20,YG_CONSTITUENCY,6,Reform UK,REF
+yougov-2026-07-20,YG_CONSTITUENCY,7,Green,GRN
+yougov-2026-07-20,YG_CONSTITUENCY,8,Some other party,OTH
+yougov-2026-07-20,YG_CONSTITUENCY,9,Would not vote,WNV
+yougov-2026-07-20,YG_CONSTITUENCY,10,Don't know,DK
+yougov-2026-07-20,YG_CONSTITUENCY,11,Refused,REFUSED
+yougov-2026-07-20,YG_OTHER_FOLLOWUP,1,Workers Party GB,OTH
+yougov-2026-07-20,YG_OTHER_FOLLOWUP,2,Social Democratic Party,OTH
+yougov-2026-07-20,YG_OTHER_FOLLOWUP,3,Trade Unionist and Socialist Coalition,OTH
+yougov-2026-07-20,YG_OTHER_FOLLOWUP,4,Heritage Party,OTH
+yougov-2026-07-20,YG_OTHER_FOLLOWUP,5,UK Independence Party (UKIP),OTH
+yougov-2026-07-20,YG_OTHER_FOLLOWUP,6,Your Party,YP
+yougov-2026-07-20,YG_OTHER_FOLLOWUP,7,Restore Britain,RB
+yougov-2026-07-20,YG_OTHER_FOLLOWUP,8,Some other party,OTH
+yougov-2026-07-20,YG_OTHER_FOLLOWUP,9,Don't know,DK
+yougov-2026-07-20,YG_OTHER_FOLLOWUP,10,Refused,REFUSED
+yougov-2026-03-10,YG_GENERIC,1,Conservative x,CON
+yougov-2026-03-10,YG_GENERIC,2,Labour x,LAB
+yougov-2026-03-10,YG_GENERIC,3,Liberal Democrat x,LD
+yougov-2026-03-10,YG_GENERIC,4,Scottish National Party (SNP) x,SNP
+yougov-2026-03-10,YG_GENERIC,5,Plaid Cymru x,PC
+yougov-2026-03-10,YG_GENERIC,6,Reform UK x,REF
+yougov-2026-03-10,YG_GENERIC,7,Green x,GRN
+yougov-2026-03-10,YG_GENERIC,8,Some other party x,OTH
+yougov-2026-03-10,YG_GENERIC,9,Would not vote x,WNV
+yougov-2026-03-10,YG_GENERIC,10,Don’t know x,DK
+yougov-2026-03-10,YG_GENERIC,11,Refused x,REFUSED
+yougov-2026-03-10,YG_CONSTITUENCY,1,Conservative,CON
+yougov-2026-03-10,YG_CONSTITUENCY,2,Labour,LAB
+yougov-2026-03-10,YG_CONSTITUENCY,3,Liberal Democrat,LD
+yougov-2026-03-10,YG_CONSTITUENCY,4,Scottish National Party (SNP),SNP
+yougov-2026-03-10,YG_CONSTITUENCY,5,Plaid Cymru,PC
+yougov-2026-03-10,YG_CONSTITUENCY,6,Reform UK,REF
+yougov-2026-03-10,YG_CONSTITUENCY,7,Green,GRN
+yougov-2026-03-10,YG_CONSTITUENCY,8,Some other party,OTH
+yougov-2026-03-10,YG_CONSTITUENCY,9,Would not vote,WNV
+yougov-2026-03-10,YG_CONSTITUENCY,10,Don’t know,DK
+yougov-2026-03-10,YG_CONSTITUENCY,11,Refused,REFUSED
+yougov-2026-03-16,YG_GENERIC,1,Conservative,CON
+yougov-2026-03-16,YG_GENERIC,2,Labour,LAB
+yougov-2026-03-16,YG_GENERIC,3,Liberal Democrat,LD
+yougov-2026-03-16,YG_GENERIC,4,Scottish National Party (SNP),SNP
+yougov-2026-03-16,YG_GENERIC,5,Plaid Cymru,PC
+yougov-2026-03-16,YG_GENERIC,6,Reform UK,REF
+yougov-2026-03-16,YG_GENERIC,7,Green,GRN
+yougov-2026-03-16,YG_GENERIC,8,Some other party,OTH
+yougov-2026-03-16,YG_GENERIC,9,Would not vote,WNV
+yougov-2026-03-16,YG_GENERIC,10,Don’t know,DK
+yougov-2026-03-16,YG_GENERIC,11,Refused,REFUSED
+yougov-2026-03-16,YG_CONSTITUENCY,1,Conservative,CON
+yougov-2026-03-16,YG_CONSTITUENCY,2,Labour,LAB
+yougov-2026-03-16,YG_CONSTITUENCY,3,Liberal Democrat,LD
+yougov-2026-03-16,YG_CONSTITUENCY,4,Scottish National Party (SNP),SNP
+yougov-2026-03-16,YG_CONSTITUENCY,5,Plaid Cymru,PC
+yougov-2026-03-16,YG_CONSTITUENCY,6,Reform UK,REF
+yougov-2026-03-16,YG_CONSTITUENCY,7,Green,GRN
+yougov-2026-03-16,YG_CONSTITUENCY,8,Some other party,OTH
+yougov-2026-03-16,YG_CONSTITUENCY,9,Would not vote,WNV
+yougov-2026-03-16,YG_CONSTITUENCY,10,Don’t know,DK
+yougov-2026-03-16,YG_CONSTITUENCY,11,Refused,REFUSED
+yougov-2026-03-23,YG_GENERIC,1,Conservative,CON
+yougov-2026-03-23,YG_GENERIC,2,Labour,LAB
+yougov-2026-03-23,YG_GENERIC,3,Liberal Democrat,LD
+yougov-2026-03-23,YG_GENERIC,4,Scottish National Party (SNP),SNP
+yougov-2026-03-23,YG_GENERIC,5,Plaid Cymru,PC
+yougov-2026-03-23,YG_GENERIC,6,Reform UK,REF
+yougov-2026-03-23,YG_GENERIC,7,Green,GRN
+yougov-2026-03-23,YG_GENERIC,8,Some other party,OTH
+yougov-2026-03-23,YG_GENERIC,9,Would not vote,WNV
+yougov-2026-03-23,YG_GENERIC,10,Don’t know,DK
+yougov-2026-03-23,YG_GENERIC,11,Refused,REFUSED
+yougov-2026-03-23,YG_CONSTITUENCY,1,Conservative,CON
+yougov-2026-03-23,YG_CONSTITUENCY,2,Labour,LAB
+yougov-2026-03-23,YG_CONSTITUENCY,3,Liberal Democrat,LD
+yougov-2026-03-23,YG_CONSTITUENCY,4,Scottish National Party (SNP),SNP
+yougov-2026-03-23,YG_CONSTITUENCY,5,Plaid Cymru,PC
+yougov-2026-03-23,YG_CONSTITUENCY,6,Reform UK,REF
+yougov-2026-03-23,YG_CONSTITUENCY,7,Green,GRN
+yougov-2026-03-23,YG_CONSTITUENCY,8,Some other party,OTH
+yougov-2026-03-23,YG_CONSTITUENCY,9,Would not vote,WNV
+yougov-2026-03-23,YG_CONSTITUENCY,10,Don’t know,DK
+yougov-2026-03-23,YG_CONSTITUENCY,11,Refused,REFUSED
+yougov-2026-03-30,YG_GENERIC,1,Conservative,CON
+yougov-2026-03-30,YG_GENERIC,2,Labour,LAB
+yougov-2026-03-30,YG_GENERIC,3,Liberal Democrat,LD
+yougov-2026-03-30,YG_GENERIC,4,Scottish National Party (SNP),SNP
+yougov-2026-03-30,YG_GENERIC,5,Plaid Cymru,PC
+yougov-2026-03-30,YG_GENERIC,6,Reform UK,REF
+yougov-2026-03-30,YG_GENERIC,7,Green,GRN
+yougov-2026-03-30,YG_GENERIC,8,Some other party,OTH
+yougov-2026-03-30,YG_GENERIC,9,Would not vote,WNV
+yougov-2026-03-30,YG_GENERIC,10,Don’t know,DK
+yougov-2026-03-30,YG_GENERIC,11,Refused,REFUSED
+yougov-2026-03-30,YG_CONSTITUENCY,1,Conservative,CON
+yougov-2026-03-30,YG_CONSTITUENCY,2,Labour,LAB
+yougov-2026-03-30,YG_CONSTITUENCY,3,Liberal Democrat,LD
+yougov-2026-03-30,YG_CONSTITUENCY,4,Scottish National Party (SNP),SNP
+yougov-2026-03-30,YG_CONSTITUENCY,5,Plaid Cymru,PC
+yougov-2026-03-30,YG_CONSTITUENCY,6,Reform UK,REF
+yougov-2026-03-30,YG_CONSTITUENCY,7,Green,GRN
+yougov-2026-03-30,YG_CONSTITUENCY,8,Some other party,OTH
+yougov-2026-03-30,YG_CONSTITUENCY,9,Would not vote,WNV
+yougov-2026-03-30,YG_CONSTITUENCY,10,Don’t know,DK
+yougov-2026-03-30,YG_CONSTITUENCY,11,Refused,REFUSED
+yougov-2026-04-13,YG_GENERIC,1,Conservative,CON
+yougov-2026-04-13,YG_GENERIC,2,Labour,LAB
+yougov-2026-04-13,YG_GENERIC,3,Liberal Democrat,LD
+yougov-2026-04-13,YG_GENERIC,4,Scottish National Party (SNP),SNP
+yougov-2026-04-13,YG_GENERIC,5,Plaid Cymru,PC
+yougov-2026-04-13,YG_GENERIC,6,Reform UK,REF
+yougov-2026-04-13,YG_GENERIC,7,Green,GRN
+yougov-2026-04-13,YG_GENERIC,8,Some other party,OTH
+yougov-2026-04-13,YG_GENERIC,9,Would not vote,WNV
+yougov-2026-04-13,YG_GENERIC,10,Don’t know,DK
+yougov-2026-04-13,YG_GENERIC,11,Refused,REFUSED
+yougov-2026-04-13,YG_CONSTITUENCY,1,Conservative,CON
+yougov-2026-04-13,YG_CONSTITUENCY,2,Labour,LAB
+yougov-2026-04-13,YG_CONSTITUENCY,3,Liberal Democrat,LD
+yougov-2026-04-13,YG_CONSTITUENCY,4,Scottish National Party (SNP),SNP
+yougov-2026-04-13,YG_CONSTITUENCY,5,Plaid Cymru,PC
+yougov-2026-04-13,YG_CONSTITUENCY,6,Reform UK,REF
+yougov-2026-04-13,YG_CONSTITUENCY,7,Green,GRN
+yougov-2026-04-13,YG_CONSTITUENCY,8,Some other party,OTH
+yougov-2026-04-13,YG_CONSTITUENCY,9,Would not vote,WNV
+yougov-2026-04-13,YG_CONSTITUENCY,10,Don’t know,DK
+yougov-2026-04-13,YG_CONSTITUENCY,11,Refused,REFUSED
+yougov-2026-04-13,YG_OTHER_FOLLOWUP,1,Workers Party GB,OTH
+yougov-2026-04-13,YG_OTHER_FOLLOWUP,2,Social Democratic Party,OTH
+yougov-2026-04-13,YG_OTHER_FOLLOWUP,3,Trade Unionist and Socialist Coalition,OTH
+yougov-2026-04-13,YG_OTHER_FOLLOWUP,4,Heritage Party,OTH
+yougov-2026-04-13,YG_OTHER_FOLLOWUP,5,UK Independence Party (UKIP),OTH
+yougov-2026-04-13,YG_OTHER_FOLLOWUP,6,Your Party,YP
+yougov-2026-04-13,YG_OTHER_FOLLOWUP,7,Restore Britain,RB
+yougov-2026-04-13,YG_OTHER_FOLLOWUP,8,Some other party,OTH
+yougov-2026-04-13,YG_OTHER_FOLLOWUP,9,Don't know,DK
+yougov-2026-04-13,YG_OTHER_FOLLOWUP,10,Refused,REFUSED
+yougov-2026-04-20,YG_GENERIC,1,Conservative,CON
+yougov-2026-04-20,YG_GENERIC,2,Labour,LAB
+yougov-2026-04-20,YG_GENERIC,3,Liberal Democrat,LD
+yougov-2026-04-20,YG_GENERIC,4,Scottish National Party (SNP),SNP
+yougov-2026-04-20,YG_GENERIC,5,Plaid Cymru,PC
+yougov-2026-04-20,YG_GENERIC,6,Reform UK,REF
+yougov-2026-04-20,YG_GENERIC,7,Green,GRN
+yougov-2026-04-20,YG_GENERIC,8,Some other party,OTH
+yougov-2026-04-20,YG_GENERIC,9,Would not vote,WNV
+yougov-2026-04-20,YG_GENERIC,10,Don’t know,DK
+yougov-2026-04-20,YG_GENERIC,11,Refused,REFUSED
+yougov-2026-04-20,YG_CONSTITUENCY,1,Conservative,CON
+yougov-2026-04-20,YG_CONSTITUENCY,2,Labour,LAB
+yougov-2026-04-20,YG_CONSTITUENCY,3,Liberal Democrat,LD
+yougov-2026-04-20,YG_CONSTITUENCY,4,Scottish National Party (SNP),SNP
+yougov-2026-04-20,YG_CONSTITUENCY,5,Plaid Cymru,PC
+yougov-2026-04-20,YG_CONSTITUENCY,6,Reform UK,REF
+yougov-2026-04-20,YG_CONSTITUENCY,7,Green,GRN
+yougov-2026-04-20,YG_CONSTITUENCY,8,Some other party,OTH
+yougov-2026-04-20,YG_CONSTITUENCY,9,Would not vote,WNV
+yougov-2026-04-20,YG_CONSTITUENCY,10,Don’t know,DK
+yougov-2026-04-20,YG_CONSTITUENCY,11,Refused,REFUSED
+yougov-2026-04-20,YG_OTHER_FOLLOWUP,1,Workers Party GB,OTH
+yougov-2026-04-20,YG_OTHER_FOLLOWUP,2,Social Democratic Party,OTH
+yougov-2026-04-20,YG_OTHER_FOLLOWUP,3,Trade Unionist and Socialist Coalition,OTH
+yougov-2026-04-20,YG_OTHER_FOLLOWUP,4,Heritage Party,OTH
+yougov-2026-04-20,YG_OTHER_FOLLOWUP,5,UK Independence Party (UKIP),OTH
+yougov-2026-04-20,YG_OTHER_FOLLOWUP,6,Your Party,YP
+yougov-2026-04-20,YG_OTHER_FOLLOWUP,7,Restore Britain,RB
+yougov-2026-04-20,YG_OTHER_FOLLOWUP,8,Some other party,OTH
+yougov-2026-04-20,YG_OTHER_FOLLOWUP,9,Don't know,DK
+yougov-2026-04-20,YG_OTHER_FOLLOWUP,10,Refused,REFUSED
+yougov-2026-04-27,YG_GENERIC,1,Conservative,CON
+yougov-2026-04-27,YG_GENERIC,2,Labour,LAB
+yougov-2026-04-27,YG_GENERIC,3,Liberal Democrat,LD
+yougov-2026-04-27,YG_GENERIC,4,Scottish National Party (SNP),SNP
+yougov-2026-04-27,YG_GENERIC,5,Plaid Cymru,PC
+yougov-2026-04-27,YG_GENERIC,6,Reform UK,REF
+yougov-2026-04-27,YG_GENERIC,7,Green,GRN
+yougov-2026-04-27,YG_GENERIC,8,Some other party,OTH
+yougov-2026-04-27,YG_GENERIC,9,Would not vote,WNV
+yougov-2026-04-27,YG_GENERIC,10,Don’t know,DK
+yougov-2026-04-27,YG_GENERIC,11,Refused,REFUSED
+yougov-2026-04-27,YG_CONSTITUENCY,1,Conservative,CON
+yougov-2026-04-27,YG_CONSTITUENCY,2,Labour,LAB
+yougov-2026-04-27,YG_CONSTITUENCY,3,Liberal Democrat,LD
+yougov-2026-04-27,YG_CONSTITUENCY,4,Scottish National Party (SNP),SNP
+yougov-2026-04-27,YG_CONSTITUENCY,5,Plaid Cymru,PC
+yougov-2026-04-27,YG_CONSTITUENCY,6,Reform UK,REF
+yougov-2026-04-27,YG_CONSTITUENCY,7,Green,GRN
+yougov-2026-04-27,YG_CONSTITUENCY,8,Some other party,OTH
+yougov-2026-04-27,YG_CONSTITUENCY,9,Would not vote,WNV
+yougov-2026-04-27,YG_CONSTITUENCY,10,Don’t know,DK
+yougov-2026-04-27,YG_CONSTITUENCY,11,Refused,REFUSED
+yougov-2026-04-27,YG_OTHER_FOLLOWUP,1,Workers Party GB,OTH
+yougov-2026-04-27,YG_OTHER_FOLLOWUP,2,Social Democratic Party,OTH
+yougov-2026-04-27,YG_OTHER_FOLLOWUP,3,Trade Unionist and Socialist Coalition,OTH
+yougov-2026-04-27,YG_OTHER_FOLLOWUP,4,Heritage Party,OTH
+yougov-2026-04-27,YG_OTHER_FOLLOWUP,5,UK Independence Party (UKIP),OTH
+yougov-2026-04-27,YG_OTHER_FOLLOWUP,6,Your Party,YP
+yougov-2026-04-27,YG_OTHER_FOLLOWUP,7,Restore Britain,RB
+yougov-2026-04-27,YG_OTHER_FOLLOWUP,8,Some other party,OTH
+yougov-2026-04-27,YG_OTHER_FOLLOWUP,9,Don't know,DK
+yougov-2026-04-27,YG_OTHER_FOLLOWUP,10,Refused,REFUSED
+yougov-2026-05-05,YG_GENERIC,1,Conservative,CON
+yougov-2026-05-05,YG_GENERIC,2,Labour,LAB
+yougov-2026-05-05,YG_GENERIC,3,Liberal Democrat,LD
+yougov-2026-05-05,YG_GENERIC,4,Scottish National Party (SNP),SNP
+yougov-2026-05-05,YG_GENERIC,5,Plaid Cymru,PC
+yougov-2026-05-05,YG_GENERIC,6,Reform UK,REF
+yougov-2026-05-05,YG_GENERIC,7,Green,GRN
+yougov-2026-05-05,YG_GENERIC,8,Some other party,OTH
+yougov-2026-05-05,YG_GENERIC,9,Would not vote,WNV
+yougov-2026-05-05,YG_GENERIC,10,Don’t know,DK
+yougov-2026-05-05,YG_GENERIC,11,Refused,REFUSED
+yougov-2026-05-05,YG_CONSTITUENCY,1,Conservative,CON
+yougov-2026-05-05,YG_CONSTITUENCY,2,Labour,LAB
+yougov-2026-05-05,YG_CONSTITUENCY,3,Liberal Democrat,LD
+yougov-2026-05-05,YG_CONSTITUENCY,4,Scottish National Party (SNP),SNP
+yougov-2026-05-05,YG_CONSTITUENCY,5,Plaid Cymru,PC
+yougov-2026-05-05,YG_CONSTITUENCY,6,Reform UK,REF
+yougov-2026-05-05,YG_CONSTITUENCY,7,Green,GRN
+yougov-2026-05-05,YG_CONSTITUENCY,8,Some other party,OTH
+yougov-2026-05-05,YG_CONSTITUENCY,9,Would not vote,WNV
+yougov-2026-05-05,YG_CONSTITUENCY,10,Don’t know,DK
+yougov-2026-05-05,YG_CONSTITUENCY,11,Refused,REFUSED
+yougov-2026-05-05,YG_OTHER_FOLLOWUP,1,Workers Party GB,OTH
+yougov-2026-05-05,YG_OTHER_FOLLOWUP,2,Social Democratic Party,OTH
+yougov-2026-05-05,YG_OTHER_FOLLOWUP,3,Trade Unionist and Socialist Coalition,OTH
+yougov-2026-05-05,YG_OTHER_FOLLOWUP,4,Heritage Party,OTH
+yougov-2026-05-05,YG_OTHER_FOLLOWUP,5,UK Independence Party (UKIP),OTH
+yougov-2026-05-05,YG_OTHER_FOLLOWUP,6,Your Party,YP
+yougov-2026-05-05,YG_OTHER_FOLLOWUP,7,Restore Britain,RB
+yougov-2026-05-05,YG_OTHER_FOLLOWUP,8,Some other party,OTH
+yougov-2026-05-05,YG_OTHER_FOLLOWUP,9,Don't know,DK
+yougov-2026-05-05,YG_OTHER_FOLLOWUP,10,Refused,REFUSED
+yougov-2026-05-11,YG_GENERIC,1,Conservative,CON
+yougov-2026-05-11,YG_GENERIC,2,Labour,LAB
+yougov-2026-05-11,YG_GENERIC,3,Liberal Democrat,LD
+yougov-2026-05-11,YG_GENERIC,4,Scottish National Party (SNP),SNP
+yougov-2026-05-11,YG_GENERIC,5,Plaid Cymru,PC
+yougov-2026-05-11,YG_GENERIC,6,Reform UK,REF
+yougov-2026-05-11,YG_GENERIC,7,Green,GRN
+yougov-2026-05-11,YG_GENERIC,8,Some other party,OTH
+yougov-2026-05-11,YG_GENERIC,9,Would not vote,WNV
+yougov-2026-05-11,YG_GENERIC,10,Don’t know,DK
+yougov-2026-05-11,YG_GENERIC,11,Refused,REFUSED
+yougov-2026-05-11,YG_CONSTITUENCY,1,Conservative,CON
+yougov-2026-05-11,YG_CONSTITUENCY,2,Labour,LAB
+yougov-2026-05-11,YG_CONSTITUENCY,3,Liberal Democrat,LD
+yougov-2026-05-11,YG_CONSTITUENCY,4,Scottish National Party (SNP),SNP
+yougov-2026-05-11,YG_CONSTITUENCY,5,Plaid Cymru,PC
+yougov-2026-05-11,YG_CONSTITUENCY,6,Reform UK,REF
+yougov-2026-05-11,YG_CONSTITUENCY,7,Green,GRN
+yougov-2026-05-11,YG_CONSTITUENCY,8,Some other party,OTH
+yougov-2026-05-11,YG_CONSTITUENCY,9,Would not vote,WNV
+yougov-2026-05-11,YG_CONSTITUENCY,10,Don’t know,DK
+yougov-2026-05-11,YG_CONSTITUENCY,11,Refused,REFUSED
+yougov-2026-05-11,YG_OTHER_FOLLOWUP,1,Workers Party GB,OTH
+yougov-2026-05-11,YG_OTHER_FOLLOWUP,2,Social Democratic Party,OTH
+yougov-2026-05-11,YG_OTHER_FOLLOWUP,3,Trade Unionist and Socialist Coalition,OTH
+yougov-2026-05-11,YG_OTHER_FOLLOWUP,4,Heritage Party,OTH
+yougov-2026-05-11,YG_OTHER_FOLLOWUP,5,UK Independence Party (UKIP),OTH
+yougov-2026-05-11,YG_OTHER_FOLLOWUP,6,Your Party,YP
+yougov-2026-05-11,YG_OTHER_FOLLOWUP,7,Restore Britain,RB
+yougov-2026-05-11,YG_OTHER_FOLLOWUP,8,Some other party,OTH
+yougov-2026-05-11,YG_OTHER_FOLLOWUP,9,Don't know,DK
+yougov-2026-05-11,YG_OTHER_FOLLOWUP,10,Refused,REFUSED
+yougov-2026-05-18,YG_GENERIC,1,Conservative,CON
+yougov-2026-05-18,YG_GENERIC,2,Labour,LAB
+yougov-2026-05-18,YG_GENERIC,3,Liberal Democrat,LD
+yougov-2026-05-18,YG_GENERIC,4,Scottish National Party (SNP),SNP
+yougov-2026-05-18,YG_GENERIC,5,Plaid Cymru,PC
+yougov-2026-05-18,YG_GENERIC,6,Reform UK,REF
+yougov-2026-05-18,YG_GENERIC,7,Green,GRN
+yougov-2026-05-18,YG_GENERIC,8,Some other party,OTH
+yougov-2026-05-18,YG_GENERIC,9,Would not vote,WNV
+yougov-2026-05-18,YG_GENERIC,10,Don’t know,DK
+yougov-2026-05-18,YG_GENERIC,11,Refused,REFUSED
+yougov-2026-05-18,YG_CONSTITUENCY,1,Conservative,CON
+yougov-2026-05-18,YG_CONSTITUENCY,2,Labour,LAB
+yougov-2026-05-18,YG_CONSTITUENCY,3,Liberal Democrat,LD
+yougov-2026-05-18,YG_CONSTITUENCY,4,Scottish National Party (SNP),SNP
+yougov-2026-05-18,YG_CONSTITUENCY,5,Plaid Cymru,PC
+yougov-2026-05-18,YG_CONSTITUENCY,6,Reform UK,REF
+yougov-2026-05-18,YG_CONSTITUENCY,7,Green,GRN
+yougov-2026-05-18,YG_CONSTITUENCY,8,Some other party,OTH
+yougov-2026-05-18,YG_CONSTITUENCY,9,Would not vote,WNV
+yougov-2026-05-18,YG_CONSTITUENCY,10,Don’t know,DK
+yougov-2026-05-18,YG_CONSTITUENCY,11,Refused,REFUSED
+yougov-2026-05-18,YG_OTHER_FOLLOWUP,1,Workers Party GB,OTH
+yougov-2026-05-18,YG_OTHER_FOLLOWUP,2,Social Democratic Party,OTH
+yougov-2026-05-18,YG_OTHER_FOLLOWUP,3,Trade Unionist and Socialist Coalition,OTH
+yougov-2026-05-18,YG_OTHER_FOLLOWUP,4,Heritage Party,OTH
+yougov-2026-05-18,YG_OTHER_FOLLOWUP,5,UK Independence Party (UKIP),OTH
+yougov-2026-05-18,YG_OTHER_FOLLOWUP,6,Your Party,YP
+yougov-2026-05-18,YG_OTHER_FOLLOWUP,7,Restore Britain,RB
+yougov-2026-05-18,YG_OTHER_FOLLOWUP,8,Some other party,OTH
+yougov-2026-05-18,YG_OTHER_FOLLOWUP,9,Don't know,DK
+yougov-2026-05-18,YG_OTHER_FOLLOWUP,10,Refused,REFUSED
+yougov-2026-05-26,YG_GENERIC,1,Conservative,CON
+yougov-2026-05-26,YG_GENERIC,2,Labour,LAB
+yougov-2026-05-26,YG_GENERIC,3,Liberal Democrat,LD
+yougov-2026-05-26,YG_GENERIC,4,Scottish National Party (SNP),SNP
+yougov-2026-05-26,YG_GENERIC,5,Plaid Cymru,PC
+yougov-2026-05-26,YG_GENERIC,6,Reform UK,REF
+yougov-2026-05-26,YG_GENERIC,7,Green,GRN
+yougov-2026-05-26,YG_GENERIC,8,Some other party,OTH
+yougov-2026-05-26,YG_GENERIC,9,Would not vote,WNV
+yougov-2026-05-26,YG_GENERIC,10,Don’t know,DK
+yougov-2026-05-26,YG_GENERIC,11,Refused,REFUSED
+yougov-2026-05-26,YG_CONSTITUENCY,1,Conservative,CON
+yougov-2026-05-26,YG_CONSTITUENCY,2,Labour,LAB
+yougov-2026-05-26,YG_CONSTITUENCY,3,Liberal Democrat,LD
+yougov-2026-05-26,YG_CONSTITUENCY,4,Scottish National Party (SNP),SNP
+yougov-2026-05-26,YG_CONSTITUENCY,5,Plaid Cymru,PC
+yougov-2026-05-26,YG_CONSTITUENCY,6,Reform UK,REF
+yougov-2026-05-26,YG_CONSTITUENCY,7,Green,GRN
+yougov-2026-05-26,YG_CONSTITUENCY,8,Some other party,OTH
+yougov-2026-05-26,YG_CONSTITUENCY,9,Would not vote,WNV
+yougov-2026-05-26,YG_CONSTITUENCY,10,Don’t know,DK
+yougov-2026-05-26,YG_CONSTITUENCY,11,Refused,REFUSED
+yougov-2026-05-26,YG_OTHER_FOLLOWUP,1,Workers Party GB,OTH
+yougov-2026-05-26,YG_OTHER_FOLLOWUP,2,Social Democratic Party,OTH
+yougov-2026-05-26,YG_OTHER_FOLLOWUP,3,Trade Unionist and Socialist Coalition,OTH
+yougov-2026-05-26,YG_OTHER_FOLLOWUP,4,Heritage Party,OTH
+yougov-2026-05-26,YG_OTHER_FOLLOWUP,5,UK Independence Party (UKIP),OTH
+yougov-2026-05-26,YG_OTHER_FOLLOWUP,6,Your Party,YP
+yougov-2026-05-26,YG_OTHER_FOLLOWUP,7,Restore Britain,RB
+yougov-2026-05-26,YG_OTHER_FOLLOWUP,8,Some other party,OTH
+yougov-2026-05-26,YG_OTHER_FOLLOWUP,9,Don't know,DK
+yougov-2026-05-26,YG_OTHER_FOLLOWUP,10,Refused,REFUSED
+yougov-2026-06-01,YG_GENERIC,1,Conservative,CON
+yougov-2026-06-01,YG_GENERIC,2,Labour,LAB
+yougov-2026-06-01,YG_GENERIC,3,Liberal Democrat,LD
+yougov-2026-06-01,YG_GENERIC,4,Scottish National Party (SNP),SNP
+yougov-2026-06-01,YG_GENERIC,5,Plaid Cymru,PC
+yougov-2026-06-01,YG_GENERIC,6,Reform UK,REF
+yougov-2026-06-01,YG_GENERIC,7,Green,GRN
+yougov-2026-06-01,YG_GENERIC,8,Some other party,OTH
+yougov-2026-06-01,YG_GENERIC,9,Would not vote,WNV
+yougov-2026-06-01,YG_GENERIC,10,Don’t know,DK
+yougov-2026-06-01,YG_GENERIC,11,Refused,REFUSED
+yougov-2026-06-01,YG_CONSTITUENCY,1,Conservative,CON
+yougov-2026-06-01,YG_CONSTITUENCY,2,Labour,LAB
+yougov-2026-06-01,YG_CONSTITUENCY,3,Liberal Democrat,LD
+yougov-2026-06-01,YG_CONSTITUENCY,4,Scottish National Party (SNP),SNP
+yougov-2026-06-01,YG_CONSTITUENCY,5,Plaid Cymru,PC
+yougov-2026-06-01,YG_CONSTITUENCY,6,Reform UK,REF
+yougov-2026-06-01,YG_CONSTITUENCY,7,Green,GRN
+yougov-2026-06-01,YG_CONSTITUENCY,8,Some other party,OTH
+yougov-2026-06-01,YG_CONSTITUENCY,9,Would not vote,WNV
+yougov-2026-06-01,YG_CONSTITUENCY,10,Don’t know,DK
+yougov-2026-06-01,YG_CONSTITUENCY,11,Refused,REFUSED
+yougov-2026-06-01,YG_OTHER_FOLLOWUP,1,Workers Party GB,OTH
+yougov-2026-06-01,YG_OTHER_FOLLOWUP,2,Social Democratic Party,OTH
+yougov-2026-06-01,YG_OTHER_FOLLOWUP,3,Trade Unionist and Socialist Coalition,OTH
+yougov-2026-06-01,YG_OTHER_FOLLOWUP,4,Heritage Party,OTH
+yougov-2026-06-01,YG_OTHER_FOLLOWUP,5,UK Independence Party (UKIP),OTH
+yougov-2026-06-01,YG_OTHER_FOLLOWUP,6,Your Party,YP
+yougov-2026-06-01,YG_OTHER_FOLLOWUP,7,Restore Britain,RB
+yougov-2026-06-01,YG_OTHER_FOLLOWUP,8,Some other party,OTH
+yougov-2026-06-01,YG_OTHER_FOLLOWUP,9,Don't know,DK
+yougov-2026-06-01,YG_OTHER_FOLLOWUP,10,Refused,REFUSED
+yougov-2026-06-08,YG_GENERIC,1,Conservative,CON
+yougov-2026-06-08,YG_GENERIC,2,Labour,LAB
+yougov-2026-06-08,YG_GENERIC,3,Liberal Democrat,LD
+yougov-2026-06-08,YG_GENERIC,4,Scottish National Party (SNP),SNP
+yougov-2026-06-08,YG_GENERIC,5,Plaid Cymru,PC
+yougov-2026-06-08,YG_GENERIC,6,Reform UK,REF
+yougov-2026-06-08,YG_GENERIC,7,Green,GRN
+yougov-2026-06-08,YG_GENERIC,8,Some other party,OTH
+yougov-2026-06-08,YG_GENERIC,9,Would not vote,WNV
+yougov-2026-06-08,YG_GENERIC,10,Don’t know,DK
+yougov-2026-06-08,YG_GENERIC,11,Refused,REFUSED
+yougov-2026-06-08,YG_CONSTITUENCY,1,Conservative,CON
+yougov-2026-06-08,YG_CONSTITUENCY,2,Labour,LAB
+yougov-2026-06-08,YG_CONSTITUENCY,3,Liberal Democrat,LD
+yougov-2026-06-08,YG_CONSTITUENCY,4,Scottish National Party (SNP),SNP
+yougov-2026-06-08,YG_CONSTITUENCY,5,Plaid Cymru,PC
+yougov-2026-06-08,YG_CONSTITUENCY,6,Reform UK,REF
+yougov-2026-06-08,YG_CONSTITUENCY,7,Green,GRN
+yougov-2026-06-08,YG_CONSTITUENCY,8,Some other party,OTH
+yougov-2026-06-08,YG_CONSTITUENCY,9,Would not vote,WNV
+yougov-2026-06-08,YG_CONSTITUENCY,10,Don’t know,DK
+yougov-2026-06-08,YG_CONSTITUENCY,11,Refused,REFUSED
+yougov-2026-06-08,YG_OTHER_FOLLOWUP,1,Workers Party GB,OTH
+yougov-2026-06-08,YG_OTHER_FOLLOWUP,2,Social Democratic Party,OTH
+yougov-2026-06-08,YG_OTHER_FOLLOWUP,3,Trade Unionist and Socialist Coalition,OTH
+yougov-2026-06-08,YG_OTHER_FOLLOWUP,4,Heritage Party,OTH
+yougov-2026-06-08,YG_OTHER_FOLLOWUP,5,UK Independence Party (UKIP),OTH
+yougov-2026-06-08,YG_OTHER_FOLLOWUP,6,Your Party,YP
+yougov-2026-06-08,YG_OTHER_FOLLOWUP,7,Restore Britain,RB
+yougov-2026-06-08,YG_OTHER_FOLLOWUP,8,Some other party,OTH
+yougov-2026-06-08,YG_OTHER_FOLLOWUP,9,Don't know,DK
+yougov-2026-06-08,YG_OTHER_FOLLOWUP,10,Refused,REFUSED
+yougov-2026-06-15,YG_GENERIC,1,Conservative,CON
+yougov-2026-06-15,YG_GENERIC,2,Labour,LAB
+yougov-2026-06-15,YG_GENERIC,3,Liberal Democrat,LD
+yougov-2026-06-15,YG_GENERIC,4,Scottish National Party (SNP),SNP
+yougov-2026-06-15,YG_GENERIC,5,Plaid Cymru,PC
+yougov-2026-06-15,YG_GENERIC,6,Reform UK,REF
+yougov-2026-06-15,YG_GENERIC,7,Green,GRN
+yougov-2026-06-15,YG_GENERIC,8,Some other party,OTH
+yougov-2026-06-15,YG_GENERIC,9,Would not vote,WNV
+yougov-2026-06-15,YG_GENERIC,10,Don’t know,DK
+yougov-2026-06-15,YG_GENERIC,11,Refused,REFUSED
+yougov-2026-06-15,YG_CONSTITUENCY,1,Conservative,CON
+yougov-2026-06-15,YG_CONSTITUENCY,2,Labour,LAB
+yougov-2026-06-15,YG_CONSTITUENCY,3,Liberal Democrat,LD
+yougov-2026-06-15,YG_CONSTITUENCY,4,Scottish National Party (SNP),SNP
+yougov-2026-06-15,YG_CONSTITUENCY,5,Plaid Cymru,PC
+yougov-2026-06-15,YG_CONSTITUENCY,6,Reform UK,REF
+yougov-2026-06-15,YG_CONSTITUENCY,7,Green,GRN
+yougov-2026-06-15,YG_CONSTITUENCY,8,Some other party,OTH
+yougov-2026-06-15,YG_CONSTITUENCY,9,Would not vote,WNV
+yougov-2026-06-15,YG_CONSTITUENCY,10,Don’t know,DK
+yougov-2026-06-15,YG_CONSTITUENCY,11,Refused,REFUSED
+yougov-2026-06-15,YG_OTHER_FOLLOWUP,1,Workers Party GB,OTH
+yougov-2026-06-15,YG_OTHER_FOLLOWUP,2,Social Democratic Party,OTH
+yougov-2026-06-15,YG_OTHER_FOLLOWUP,3,Trade Unionist and Socialist Coalition,OTH
+yougov-2026-06-15,YG_OTHER_FOLLOWUP,4,Heritage Party,OTH
+yougov-2026-06-15,YG_OTHER_FOLLOWUP,5,UK Independence Party (UKIP),OTH
+yougov-2026-06-15,YG_OTHER_FOLLOWUP,6,Your Party,YP
+yougov-2026-06-15,YG_OTHER_FOLLOWUP,7,Restore Britain,RB
+yougov-2026-06-15,YG_OTHER_FOLLOWUP,8,Some other party,OTH
+yougov-2026-06-15,YG_OTHER_FOLLOWUP,9,Don't know,DK
+yougov-2026-06-15,YG_OTHER_FOLLOWUP,10,Refused,REFUSED
+yougov-2026-06-22,YG_GENERIC,1,Conservative,CON
+yougov-2026-06-22,YG_GENERIC,2,Labour,LAB
+yougov-2026-06-22,YG_GENERIC,3,Liberal Democrat,LD
+yougov-2026-06-22,YG_GENERIC,4,Scottish National Party (SNP),SNP
+yougov-2026-06-22,YG_GENERIC,5,Plaid Cymru,PC
+yougov-2026-06-22,YG_GENERIC,6,Reform UK,REF
+yougov-2026-06-22,YG_GENERIC,7,Green,GRN
+yougov-2026-06-22,YG_GENERIC,8,Some other party,OTH
+yougov-2026-06-22,YG_GENERIC,9,Would not vote,WNV
+yougov-2026-06-22,YG_GENERIC,10,Don’t know,DK
+yougov-2026-06-22,YG_GENERIC,11,Refused,REFUSED
+yougov-2026-06-22,YG_CONSTITUENCY,1,Conservative,CON
+yougov-2026-06-22,YG_CONSTITUENCY,2,Labour,LAB
+yougov-2026-06-22,YG_CONSTITUENCY,3,Liberal Democrat,LD
+yougov-2026-06-22,YG_CONSTITUENCY,4,Scottish National Party (SNP),SNP
+yougov-2026-06-22,YG_CONSTITUENCY,5,Plaid Cymru,PC
+yougov-2026-06-22,YG_CONSTITUENCY,6,Reform UK,REF
+yougov-2026-06-22,YG_CONSTITUENCY,7,Green,GRN
+yougov-2026-06-22,YG_CONSTITUENCY,8,Some other party,OTH
+yougov-2026-06-22,YG_CONSTITUENCY,9,Would not vote,WNV
+yougov-2026-06-22,YG_CONSTITUENCY,10,Don’t know,DK
+yougov-2026-06-22,YG_CONSTITUENCY,11,Refused,REFUSED
+yougov-2026-06-22,YG_OTHER_FOLLOWUP,1,Workers Party GB,OTH
+yougov-2026-06-22,YG_OTHER_FOLLOWUP,2,Social Democratic Party,OTH
+yougov-2026-06-22,YG_OTHER_FOLLOWUP,3,Trade Unionist and Socialist Coalition,OTH
+yougov-2026-06-22,YG_OTHER_FOLLOWUP,4,Heritage Party,OTH
+yougov-2026-06-22,YG_OTHER_FOLLOWUP,5,UK Independence Party (UKIP),OTH
+yougov-2026-06-22,YG_OTHER_FOLLOWUP,6,Your Party,YP
+yougov-2026-06-22,YG_OTHER_FOLLOWUP,7,Restore Britain,RB
+yougov-2026-06-22,YG_OTHER_FOLLOWUP,8,Some other party,OTH
+yougov-2026-06-22,YG_OTHER_FOLLOWUP,9,Don't know,DK
+yougov-2026-06-22,YG_OTHER_FOLLOWUP,10,Refused,REFUSED
+yougov-2026-06-29,YG_GENERIC,1,Conservative,CON
+yougov-2026-06-29,YG_GENERIC,2,Labour,LAB
+yougov-2026-06-29,YG_GENERIC,3,Liberal Democrat,LD
+yougov-2026-06-29,YG_GENERIC,4,Scottish National Party (SNP),SNP
+yougov-2026-06-29,YG_GENERIC,5,Plaid Cymru,PC
+yougov-2026-06-29,YG_GENERIC,6,Reform UK,REF
+yougov-2026-06-29,YG_GENERIC,7,Green,GRN
+yougov-2026-06-29,YG_GENERIC,8,Some other party,OTH
+yougov-2026-06-29,YG_GENERIC,9,Would not vote,WNV
+yougov-2026-06-29,YG_GENERIC,10,Don't know,DK
+yougov-2026-06-29,YG_GENERIC,11,Refused,REFUSED
+yougov-2026-06-29,YG_CONSTITUENCY,1,Conservative,CON
+yougov-2026-06-29,YG_CONSTITUENCY,2,Labour,LAB
+yougov-2026-06-29,YG_CONSTITUENCY,3,Liberal Democrat,LD
+yougov-2026-06-29,YG_CONSTITUENCY,4,Scottish National Party (SNP),SNP
+yougov-2026-06-29,YG_CONSTITUENCY,5,Plaid Cymru,PC
+yougov-2026-06-29,YG_CONSTITUENCY,6,Reform UK,REF
+yougov-2026-06-29,YG_CONSTITUENCY,7,Green,GRN
+yougov-2026-06-29,YG_CONSTITUENCY,8,Some other party,OTH
+yougov-2026-06-29,YG_CONSTITUENCY,9,Would not vote,WNV
+yougov-2026-06-29,YG_CONSTITUENCY,10,Don't know,DK
+yougov-2026-06-29,YG_CONSTITUENCY,11,Refused,REFUSED
+yougov-2026-06-29,YG_OTHER_FOLLOWUP,1,Workers Party GB,OTH
+yougov-2026-06-29,YG_OTHER_FOLLOWUP,2,Social Democratic Party,OTH
+yougov-2026-06-29,YG_OTHER_FOLLOWUP,3,Trade Unionist and Socialist Coalition,OTH
+yougov-2026-06-29,YG_OTHER_FOLLOWUP,4,Heritage Party,OTH
+yougov-2026-06-29,YG_OTHER_FOLLOWUP,5,UK Independence Party (UKIP),OTH
+yougov-2026-06-29,YG_OTHER_FOLLOWUP,6,Your Party,YP
+yougov-2026-06-29,YG_OTHER_FOLLOWUP,7,Restore Britain,RB
+yougov-2026-06-29,YG_OTHER_FOLLOWUP,8,Some other party,OTH
+yougov-2026-06-29,YG_OTHER_FOLLOWUP,9,Don't know,DK
+yougov-2026-06-29,YG_OTHER_FOLLOWUP,10,Refused,REFUSED
+yougov-2026-07-06,YG_GENERIC,1,Conservative,CON
+yougov-2026-07-06,YG_GENERIC,2,Labour,LAB
+yougov-2026-07-06,YG_GENERIC,3,Liberal Democrat,LD
+yougov-2026-07-06,YG_GENERIC,4,Scottish National Party (SNP),SNP
+yougov-2026-07-06,YG_GENERIC,5,Plaid Cymru,PC
+yougov-2026-07-06,YG_GENERIC,6,Reform UK,REF
+yougov-2026-07-06,YG_GENERIC,7,Green,GRN
+yougov-2026-07-06,YG_GENERIC,8,Some other party,OTH
+yougov-2026-07-06,YG_GENERIC,9,Would not vote,WNV
+yougov-2026-07-06,YG_GENERIC,10,Don't know,DK
+yougov-2026-07-06,YG_GENERIC,11,Refused,REFUSED
+yougov-2026-07-06,YG_CONSTITUENCY,1,Conservative,CON
+yougov-2026-07-06,YG_CONSTITUENCY,2,Labour,LAB
+yougov-2026-07-06,YG_CONSTITUENCY,3,Liberal Democrat,LD
+yougov-2026-07-06,YG_CONSTITUENCY,4,Scottish National Party (SNP),SNP
+yougov-2026-07-06,YG_CONSTITUENCY,5,Plaid Cymru,PC
+yougov-2026-07-06,YG_CONSTITUENCY,6,Reform UK,REF
+yougov-2026-07-06,YG_CONSTITUENCY,7,Green,GRN
+yougov-2026-07-06,YG_CONSTITUENCY,8,Some other party,OTH
+yougov-2026-07-06,YG_CONSTITUENCY,9,Would not vote,WNV
+yougov-2026-07-06,YG_CONSTITUENCY,10,Don't know,DK
+yougov-2026-07-06,YG_CONSTITUENCY,11,Refused,REFUSED
+yougov-2026-07-06,YG_OTHER_FOLLOWUP,1,Workers Party GB,OTH
+yougov-2026-07-06,YG_OTHER_FOLLOWUP,2,Social Democratic Party,OTH
+yougov-2026-07-06,YG_OTHER_FOLLOWUP,3,Trade Unionist and Socialist Coalition,OTH
+yougov-2026-07-06,YG_OTHER_FOLLOWUP,4,Heritage Party,OTH
+yougov-2026-07-06,YG_OTHER_FOLLOWUP,5,UK Independence Party (UKIP),OTH
+yougov-2026-07-06,YG_OTHER_FOLLOWUP,6,Your Party,YP
+yougov-2026-07-06,YG_OTHER_FOLLOWUP,7,Restore Britain,RB
+yougov-2026-07-06,YG_OTHER_FOLLOWUP,8,Some other party,OTH
+yougov-2026-07-06,YG_OTHER_FOLLOWUP,9,Don't know,DK
+yougov-2026-07-06,YG_OTHER_FOLLOWUP,10,Refused,REFUSED
+yougov-2026-07-13,YG_GENERIC,1,Conservative,CON
+yougov-2026-07-13,YG_GENERIC,2,Labour,LAB
+yougov-2026-07-13,YG_GENERIC,3,Liberal Democrat,LD
+yougov-2026-07-13,YG_GENERIC,4,Scottish National Party (SNP),SNP
+yougov-2026-07-13,YG_GENERIC,5,Plaid Cymru,PC
+yougov-2026-07-13,YG_GENERIC,6,Reform UK,REF
+yougov-2026-07-13,YG_GENERIC,7,Green,GRN
+yougov-2026-07-13,YG_GENERIC,8,Some other party,OTH
+yougov-2026-07-13,YG_GENERIC,9,Would not vote,WNV
+yougov-2026-07-13,YG_GENERIC,10,Don't know,DK
+yougov-2026-07-13,YG_GENERIC,11,Refused,REFUSED
+yougov-2026-07-13,YG_CONSTITUENCY,1,Conservative,CON
+yougov-2026-07-13,YG_CONSTITUENCY,2,Labour,LAB
+yougov-2026-07-13,YG_CONSTITUENCY,3,Liberal Democrat,LD
+yougov-2026-07-13,YG_CONSTITUENCY,4,Scottish National Party (SNP),SNP
+yougov-2026-07-13,YG_CONSTITUENCY,5,Plaid Cymru,PC
+yougov-2026-07-13,YG_CONSTITUENCY,6,Reform UK,REF
+yougov-2026-07-13,YG_CONSTITUENCY,7,Green,GRN
+yougov-2026-07-13,YG_CONSTITUENCY,8,Some other party,OTH
+yougov-2026-07-13,YG_CONSTITUENCY,9,Would not vote,WNV
+yougov-2026-07-13,YG_CONSTITUENCY,10,Don't know,DK
+yougov-2026-07-13,YG_CONSTITUENCY,11,Refused,REFUSED
+yougov-2026-07-13,YG_OTHER_FOLLOWUP,1,Workers Party GB,OTH
+yougov-2026-07-13,YG_OTHER_FOLLOWUP,2,Social Democratic Party,OTH
+yougov-2026-07-13,YG_OTHER_FOLLOWUP,3,Trade Unionist and Socialist Coalition,OTH
+yougov-2026-07-13,YG_OTHER_FOLLOWUP,4,Heritage Party,OTH
+yougov-2026-07-13,YG_OTHER_FOLLOWUP,5,UK Independence Party (UKIP),OTH
+yougov-2026-07-13,YG_OTHER_FOLLOWUP,6,Your Party,YP
+yougov-2026-07-13,YG_OTHER_FOLLOWUP,7,Restore Britain,RB
+yougov-2026-07-13,YG_OTHER_FOLLOWUP,8,Some other party,OTH
+yougov-2026-07-13,YG_OTHER_FOLLOWUP,9,Don't know,DK
+yougov-2026-07-13,YG_OTHER_FOLLOWUP,10,Refused,REFUSED
+yougov-2026-07-23,YG_GENERIC,1,Conservative,CON
+yougov-2026-07-23,YG_GENERIC,2,Labour,LAB
+yougov-2026-07-23,YG_GENERIC,3,Liberal Democrat,LD
+yougov-2026-07-23,YG_GENERIC,4,Scottish National Party (SNP),SNP
+yougov-2026-07-23,YG_GENERIC,5,Plaid Cymru,PC
+yougov-2026-07-23,YG_GENERIC,6,Reform UK,REF
+yougov-2026-07-23,YG_GENERIC,7,Green,GRN
+yougov-2026-07-23,YG_GENERIC,8,Some other party,OTH
+yougov-2026-07-23,YG_GENERIC,9,Would not vote,WNV
+yougov-2026-07-23,YG_GENERIC,10,Don't know,DK
+yougov-2026-07-23,YG_GENERIC,11,Refused,REFUSED
+yougov-2026-07-23,YG_CONSTITUENCY,1,Conservative,CON
+yougov-2026-07-23,YG_CONSTITUENCY,2,Labour,LAB
+yougov-2026-07-23,YG_CONSTITUENCY,3,Liberal Democrat,LD
+yougov-2026-07-23,YG_CONSTITUENCY,4,Scottish National Party (SNP),SNP
+yougov-2026-07-23,YG_CONSTITUENCY,5,Plaid Cymru,PC
+yougov-2026-07-23,YG_CONSTITUENCY,6,Reform UK,REF
+yougov-2026-07-23,YG_CONSTITUENCY,7,Green,GRN
+yougov-2026-07-23,YG_CONSTITUENCY,8,Some other party,OTH
+yougov-2026-07-23,YG_CONSTITUENCY,9,Would not vote,WNV
+yougov-2026-07-23,YG_CONSTITUENCY,10,Don't know,DK
+yougov-2026-07-23,YG_CONSTITUENCY,11,Refused,REFUSED
+yougov-2026-07-23,YG_OTHER_FOLLOWUP,1,Workers Party GB,OTH
+yougov-2026-07-23,YG_OTHER_FOLLOWUP,2,Social Democratic Party,OTH
+yougov-2026-07-23,YG_OTHER_FOLLOWUP,3,Trade Unionist and Socialist Coalition,OTH
+yougov-2026-07-23,YG_OTHER_FOLLOWUP,4,Heritage Party,OTH
+yougov-2026-07-23,YG_OTHER_FOLLOWUP,5,UK Independence Party (UKIP),OTH
+yougov-2026-07-23,YG_OTHER_FOLLOWUP,6,Your Party,YP
+yougov-2026-07-23,YG_OTHER_FOLLOWUP,7,Restore Britain,RB
+yougov-2026-07-23,YG_OTHER_FOLLOWUP,8,Some other party,OTH
+yougov-2026-07-23,YG_OTHER_FOLLOWUP,9,Don't know,DK
+yougov-2026-07-23,YG_OTHER_FOLLOWUP,10,Refused,REFUSED
+yougov-2026-07-27,YG_GENERIC,1,Conservative,CON
+yougov-2026-07-27,YG_GENERIC,2,Labour,LAB
+yougov-2026-07-27,YG_GENERIC,3,Liberal Democrat,LD
+yougov-2026-07-27,YG_GENERIC,4,Scottish National Party (SNP),SNP
+yougov-2026-07-27,YG_GENERIC,5,Plaid Cymru,PC
+yougov-2026-07-27,YG_GENERIC,6,Reform UK,REF
+yougov-2026-07-27,YG_GENERIC,7,Green,GRN
+yougov-2026-07-27,YG_GENERIC,8,Some other party,OTH
+yougov-2026-07-27,YG_GENERIC,9,Would not vote,WNV
+yougov-2026-07-27,YG_GENERIC,10,Don't know,DK
+yougov-2026-07-27,YG_GENERIC,11,Refused,REFUSED
+yougov-2026-07-27,YG_CONSTITUENCY,1,Conservative,CON
+yougov-2026-07-27,YG_CONSTITUENCY,2,Labour,LAB
+yougov-2026-07-27,YG_CONSTITUENCY,3,Liberal Democrat,LD
+yougov-2026-07-27,YG_CONSTITUENCY,4,Scottish National Party (SNP),SNP
+yougov-2026-07-27,YG_CONSTITUENCY,5,Plaid Cymru,PC
+yougov-2026-07-27,YG_CONSTITUENCY,6,Reform UK,REF
+yougov-2026-07-27,YG_CONSTITUENCY,7,Green,GRN
+yougov-2026-07-27,YG_CONSTITUENCY,8,Some other party,OTH
+yougov-2026-07-27,YG_CONSTITUENCY,9,Would not vote,WNV
+yougov-2026-07-27,YG_CONSTITUENCY,10,Don't know,DK
+yougov-2026-07-27,YG_CONSTITUENCY,11,Refused,REFUSED
+yougov-2026-07-27,YG_OTHER_FOLLOWUP,1,Workers Party GB,OTH
+yougov-2026-07-27,YG_OTHER_FOLLOWUP,2,Social Democratic Party,OTH
+yougov-2026-07-27,YG_OTHER_FOLLOWUP,3,Trade Unionist and Socialist Coalition,OTH
+yougov-2026-07-27,YG_OTHER_FOLLOWUP,4,Heritage Party,OTH
+yougov-2026-07-27,YG_OTHER_FOLLOWUP,5,UK Independence Party (UKIP),OTH
+yougov-2026-07-27,YG_OTHER_FOLLOWUP,6,Your Party,YP
+yougov-2026-07-27,YG_OTHER_FOLLOWUP,7,Restore Britain,RB
+yougov-2026-07-27,YG_OTHER_FOLLOWUP,8,Some other party,OTH
+yougov-2026-07-27,YG_OTHER_FOLLOWUP,9,Don't know,DK
+yougov-2026-07-27,YG_OTHER_FOLLOWUP,10,Refused,REFUSED
+yougov-2026-08-03,YG_GENERIC,1,Conservative,CON
+yougov-2026-08-03,YG_GENERIC,2,Labour,LAB
+yougov-2026-08-03,YG_GENERIC,3,Liberal Democrat,LD
+yougov-2026-08-03,YG_GENERIC,4,Scottish National Party (SNP),SNP
+yougov-2026-08-03,YG_GENERIC,5,Plaid Cymru,PC
+yougov-2026-08-03,YG_GENERIC,6,Reform UK,REF
+yougov-2026-08-03,YG_GENERIC,7,Green,GRN
+yougov-2026-08-03,YG_GENERIC,8,Some other party,OTH
+yougov-2026-08-03,YG_GENERIC,9,Would not vote,WNV
+yougov-2026-08-03,YG_GENERIC,10,Don't know,DK
+yougov-2026-08-03,YG_GENERIC,11,Refused,REFUSED
+yougov-2026-08-03,YG_CONSTITUENCY,1,Conservative,CON
+yougov-2026-08-03,YG_CONSTITUENCY,2,Labour,LAB
+yougov-2026-08-03,YG_CONSTITUENCY,3,Liberal Democrat,LD
+yougov-2026-08-03,YG_CONSTITUENCY,4,Scottish National Party (SNP),SNP
+yougov-2026-08-03,YG_CONSTITUENCY,5,Plaid Cymru,PC
+yougov-2026-08-03,YG_CONSTITUENCY,6,Reform UK,REF
+yougov-2026-08-03,YG_CONSTITUENCY,7,Green,GRN
+yougov-2026-08-03,YG_CONSTITUENCY,8,Some other party,OTH
+yougov-2026-08-03,YG_CONSTITUENCY,9,Would not vote,WNV
+yougov-2026-08-03,YG_CONSTITUENCY,10,Don't know,DK
+yougov-2026-08-03,YG_CONSTITUENCY,11,Refused,REFUSED
+yougov-2026-08-03,YG_OTHER_FOLLOWUP,1,Workers Party GB,OTH
+yougov-2026-08-03,YG_OTHER_FOLLOWUP,2,Social Democratic Party,OTH
+yougov-2026-08-03,YG_OTHER_FOLLOWUP,3,Trade Unionist and Socialist Coalition,OTH
+yougov-2026-08-03,YG_OTHER_FOLLOWUP,4,Heritage Party,OTH
+yougov-2026-08-03,YG_OTHER_FOLLOWUP,5,UK Independence Party (UKIP),OTH
+yougov-2026-08-03,YG_OTHER_FOLLOWUP,6,Your Party,YP
+yougov-2026-08-03,YG_OTHER_FOLLOWUP,7,Restore Britain,RB
+yougov-2026-08-03,YG_OTHER_FOLLOWUP,8,Some other party,OTH
+yougov-2026-08-03,YG_OTHER_FOLLOWUP,9,Don't know,DK
+yougov-2026-08-03,YG_OTHER_FOLLOWUP,10,Refused,REFUSED
+yougov-2026-08-10,YG_GENERIC,1,Conservative,CON
+yougov-2026-08-10,YG_GENERIC,2,Labour,LAB
+yougov-2026-08-10,YG_GENERIC,3,Liberal Democrat,LD
+yougov-2026-08-10,YG_GENERIC,4,Scottish National Party (SNP),SNP
+yougov-2026-08-10,YG_GENERIC,5,Plaid Cymru,PC
+yougov-2026-08-10,YG_GENERIC,6,Reform UK,REF
+yougov-2026-08-10,YG_GENERIC,7,Green,GRN
+yougov-2026-08-10,YG_GENERIC,8,Some other party,OTH
+yougov-2026-08-10,YG_GENERIC,9,Would not vote,WNV
+yougov-2026-08-10,YG_GENERIC,10,Don't know,DK
+yougov-2026-08-10,YG_GENERIC,11,Refused,REFUSED
+yougov-2026-08-10,YG_CONSTITUENCY,1,Conservative,CON
+yougov-2026-08-10,YG_CONSTITUENCY,2,Labour,LAB
+yougov-2026-08-10,YG_CONSTITUENCY,3,Liberal Democrat,LD
+yougov-2026-08-10,YG_CONSTITUENCY,4,Scottish National Party (SNP),SNP
+yougov-2026-08-10,YG_CONSTITUENCY,5,Plaid Cymru,PC
+yougov-2026-08-10,YG_CONSTITUENCY,6,Reform UK,REF
+yougov-2026-08-10,YG_CONSTITUENCY,7,Green,GRN
+yougov-2026-08-10,YG_CONSTITUENCY,8,Some other party,OTH
+yougov-2026-08-10,YG_CONSTITUENCY,9,Would not vote,WNV
+yougov-2026-08-10,YG_CONSTITUENCY,10,Don't know,DK
+yougov-2026-08-10,YG_CONSTITUENCY,11,Refused,REFUSED
+yougov-2026-08-10,YG_OTHER_FOLLOWUP,1,Workers Party GB,OTH
+yougov-2026-08-10,YG_OTHER_FOLLOWUP,2,Social Democratic Party,OTH
+yougov-2026-08-10,YG_OTHER_FOLLOWUP,3,Trade Unionist and Socialist Coalition,OTH
+yougov-2026-08-10,YG_OTHER_FOLLOWUP,4,Heritage Party,OTH
+yougov-2026-08-10,YG_OTHER_FOLLOWUP,5,UK Independence Party (UKIP),OTH
+yougov-2026-08-10,YG_OTHER_FOLLOWUP,6,Your Party,YP
+yougov-2026-08-10,YG_OTHER_FOLLOWUP,7,Restore Britain,RB
+yougov-2026-08-10,YG_OTHER_FOLLOWUP,8,Some other party,OTH
+yougov-2026-08-10,YG_OTHER_FOLLOWUP,9,Don't know,DK
+yougov-2026-08-10,YG_OTHER_FOLLOWUP,10,Refused,REFUSED
+yougov-2026-08-17,YG_GENERIC,1,Conservative,CON
+yougov-2026-08-17,YG_GENERIC,2,Labour,LAB
+yougov-2026-08-17,YG_GENERIC,3,Liberal Democrat,LD
+yougov-2026-08-17,YG_GENERIC,4,Scottish National Party (SNP),SNP
+yougov-2026-08-17,YG_GENERIC,5,Plaid Cymru,PC
+yougov-2026-08-17,YG_GENERIC,6,Reform UK,REF
+yougov-2026-08-17,YG_GENERIC,7,Green,GRN
+yougov-2026-08-17,YG_GENERIC,8,Some other party,OTH
+yougov-2026-08-17,YG_GENERIC,9,Would not vote,WNV
+yougov-2026-08-17,YG_GENERIC,10,Don't know,DK
+yougov-2026-08-17,YG_GENERIC,11,Refused,REFUSED
+yougov-2026-08-17,YG_CONSTITUENCY,1,Conservative,CON
+yougov-2026-08-17,YG_CONSTITUENCY,2,Labour,LAB
+yougov-2026-08-17,YG_CONSTITUENCY,3,Liberal Democrat,LD
+yougov-2026-08-17,YG_CONSTITUENCY,4,Scottish National Party (SNP),SNP
+yougov-2026-08-17,YG_CONSTITUENCY,5,Plaid Cymru,PC
+yougov-2026-08-17,YG_CONSTITUENCY,6,Reform UK,REF
+yougov-2026-08-17,YG_CONSTITUENCY,7,Green,GRN
+yougov-2026-08-17,YG_CONSTITUENCY,8,Some other party,OTH
+yougov-2026-08-17,YG_CONSTITUENCY,9,Would not vote,WNV
+yougov-2026-08-17,YG_CONSTITUENCY,10,Don't know,DK
+yougov-2026-08-17,YG_CONSTITUENCY,11,Refused,REFUSED
+yougov-2026-08-17,YG_OTHER_FOLLOWUP,1,Workers Party GB,OTH
+yougov-2026-08-17,YG_OTHER_FOLLOWUP,2,Social Democratic Party,OTH
+yougov-2026-08-17,YG_OTHER_FOLLOWUP,3,Trade Unionist and Socialist Coalition,OTH
+yougov-2026-08-17,YG_OTHER_FOLLOWUP,4,Heritage Party,OTH
+yougov-2026-08-17,YG_OTHER_FOLLOWUP,5,UK Independence Party (UKIP),OTH
+yougov-2026-08-17,YG_OTHER_FOLLOWUP,6,Your Party,YP
+yougov-2026-08-17,YG_OTHER_FOLLOWUP,7,Restore Britain,RB
+yougov-2026-08-17,YG_OTHER_FOLLOWUP,8,Some other party,OTH
+yougov-2026-08-17,YG_OTHER_FOLLOWUP,9,Don't know,DK
+yougov-2026-08-17,YG_OTHER_FOLLOWUP,10,Refused,REFUSED
+yougov-2026-08-24,YG_GENERIC,1,Conservative,CON
+yougov-2026-08-24,YG_GENERIC,2,Labour,LAB
+yougov-2026-08-24,YG_GENERIC,3,Liberal Democrat,LD
+yougov-2026-08-24,YG_GENERIC,4,Scottish National Party (SNP),SNP
+yougov-2026-08-24,YG_GENERIC,5,Plaid Cymru,PC
+yougov-2026-08-24,YG_GENERIC,6,Reform UK,REF
+yougov-2026-08-24,YG_GENERIC,7,Green,GRN
+yougov-2026-08-24,YG_GENERIC,8,Some other party,OTH
+yougov-2026-08-24,YG_GENERIC,9,Would not vote,WNV
+yougov-2026-08-24,YG_GENERIC,10,Don't know,DK
+yougov-2026-08-24,YG_GENERIC,11,Refused,REFUSED
+yougov-2026-08-24,YG_CONSTITUENCY,1,Conservative,CON
+yougov-2026-08-24,YG_CONSTITUENCY,2,Labour,LAB
+yougov-2026-08-24,YG_CONSTITUENCY,3,Liberal Democrat,LD
+yougov-2026-08-24,YG_CONSTITUENCY,4,Scottish National Party (SNP),SNP
+yougov-2026-08-24,YG_CONSTITUENCY,5,Plaid Cymru,PC
+yougov-2026-08-24,YG_CONSTITUENCY,6,Reform UK,REF
+yougov-2026-08-24,YG_CONSTITUENCY,7,Green,GRN
+yougov-2026-08-24,YG_CONSTITUENCY,8,Some other party,OTH
+yougov-2026-08-24,YG_CONSTITUENCY,9,Would not vote,WNV
+yougov-2026-08-24,YG_CONSTITUENCY,10,Don't know,DK
+yougov-2026-08-24,YG_CONSTITUENCY,11,Refused,REFUSED
+yougov-2026-08-24,YG_OTHER_FOLLOWUP,1,Workers Party GB,OTH
+yougov-2026-08-24,YG_OTHER_FOLLOWUP,2,Social Democratic Party,OTH
+yougov-2026-08-24,YG_OTHER_FOLLOWUP,3,Trade Unionist and Socialist Coalition,OTH
+yougov-2026-08-24,YG_OTHER_FOLLOWUP,4,Heritage Party,OTH
+yougov-2026-08-24,YG_OTHER_FOLLOWUP,5,UK Independence Party (UKIP),OTH
+yougov-2026-08-24,YG_OTHER_FOLLOWUP,6,Your Party,YP
+yougov-2026-08-24,YG_OTHER_FOLLOWUP,7,Restore Britain,RB
+yougov-2026-08-24,YG_OTHER_FOLLOWUP,8,Some other party,OTH
+yougov-2026-08-24,YG_OTHER_FOLLOWUP,9,Don't know,DK
+yougov-2026-08-24,YG_OTHER_FOLLOWUP,10,Refused,REFUSED
+yougov-2026-09-01,YG_GENERIC,1,Conservative,CON
+yougov-2026-09-01,YG_GENERIC,2,Labour,LAB
+yougov-2026-09-01,YG_GENERIC,3,Liberal Democrat,LD
+yougov-2026-09-01,YG_GENERIC,4,Scottish National Party (SNP),SNP
+yougov-2026-09-01,YG_GENERIC,5,Plaid Cymru,PC
+yougov-2026-09-01,YG_GENERIC,6,Reform UK,REF
+yougov-2026-09-01,YG_GENERIC,7,Green,GRN
+yougov-2026-09-01,YG_GENERIC,8,Some other party,OTH
+yougov-2026-09-01,YG_GENERIC,9,Would not vote,WNV
+yougov-2026-09-01,YG_GENERIC,10,Don't know,DK
+yougov-2026-09-01,YG_GENERIC,11,Refused,REFUSED
+yougov-2026-09-01,YG_CONSTITUENCY,1,Conservative,CON
+yougov-2026-09-01,YG_CONSTITUENCY,2,Labour,LAB
+yougov-2026-09-01,YG_CONSTITUENCY,3,Liberal Democrat,LD
+yougov-2026-09-01,YG_CONSTITUENCY,4,Scottish National Party (SNP),SNP
+yougov-2026-09-01,YG_CONSTITUENCY,5,Plaid Cymru,PC
+yougov-2026-09-01,YG_CONSTITUENCY,6,Reform UK,REF
+yougov-2026-09-01,YG_CONSTITUENCY,7,Green,GRN
+yougov-2026-09-01,YG_CONSTITUENCY,8,Some other party,OTH
+yougov-2026-09-01,YG_CONSTITUENCY,9,Would not vote,WNV
+yougov-2026-09-01,YG_CONSTITUENCY,10,Don't know,DK
+yougov-2026-09-01,YG_CONSTITUENCY,11,Refused,REFUSED
+yougov-2026-09-01,YG_OTHER_FOLLOWUP,1,Workers Party GB,OTH
+yougov-2026-09-01,YG_OTHER_FOLLOWUP,2,Social Democratic Party,OTH
+yougov-2026-09-01,YG_OTHER_FOLLOWUP,3,Trade Unionist and Socialist Coalition,OTH
+yougov-2026-09-01,YG_OTHER_FOLLOWUP,4,Heritage Party,OTH
+yougov-2026-09-01,YG_OTHER_FOLLOWUP,5,UK Independence Party (UKIP),OTH
+yougov-2026-09-01,YG_OTHER_FOLLOWUP,6,Your Party,YP
+yougov-2026-09-01,YG_OTHER_FOLLOWUP,7,Restore Britain,RB
+yougov-2026-09-01,YG_OTHER_FOLLOWUP,8,Some other party,OTH
+yougov-2026-09-01,YG_OTHER_FOLLOWUP,9,Don't know,DK
+yougov-2026-09-01,YG_OTHER_FOLLOWUP,10,Refused,REFUSED
+yougov-2026-09-07,YG_GENERIC,1,Conservative,CON
+yougov-2026-09-07,YG_GENERIC,2,Labour,LAB
+yougov-2026-09-07,YG_GENERIC,3,Liberal Democrat,LD
+yougov-2026-09-07,YG_GENERIC,4,Scottish National Party (SNP),SNP
+yougov-2026-09-07,YG_GENERIC,5,Plaid Cymru,PC
+yougov-2026-09-07,YG_GENERIC,6,Reform UK,REF
+yougov-2026-09-07,YG_GENERIC,7,Green,GRN
+yougov-2026-09-07,YG_GENERIC,8,Some other party,OTH
+yougov-2026-09-07,YG_GENERIC,9,Would not vote,WNV
+yougov-2026-09-07,YG_GENERIC,10,Don't know,DK
+yougov-2026-09-07,YG_GENERIC,11,Refused,REFUSED
+yougov-2026-09-07,YG_CONSTITUENCY,1,Conservative,CON
+yougov-2026-09-07,YG_CONSTITUENCY,2,Labour,LAB
+yougov-2026-09-07,YG_CONSTITUENCY,3,Liberal Democrat,LD
+yougov-2026-09-07,YG_CONSTITUENCY,4,Scottish National Party (SNP),SNP
+yougov-2026-09-07,YG_CONSTITUENCY,5,Plaid Cymru,PC
+yougov-2026-09-07,YG_CONSTITUENCY,6,Reform UK,REF
+yougov-2026-09-07,YG_CONSTITUENCY,7,Green,GRN
+yougov-2026-09-07,YG_CONSTITUENCY,8,Some other party,OTH
+yougov-2026-09-07,YG_CONSTITUENCY,9,Would not vote,WNV
+yougov-2026-09-07,YG_CONSTITUENCY,10,Don't know,DK
+yougov-2026-09-07,YG_CONSTITUENCY,11,Refused,REFUSED
+yougov-2026-09-07,YG_OTHER_FOLLOWUP,1,Workers Party GB,OTH
+yougov-2026-09-07,YG_OTHER_FOLLOWUP,2,Social Democratic Party,OTH
+yougov-2026-09-07,YG_OTHER_FOLLOWUP,3,Trade Unionist and Socialist Coalition,OTH
+yougov-2026-09-07,YG_OTHER_FOLLOWUP,4,Heritage Party,OTH
+yougov-2026-09-07,YG_OTHER_FOLLOWUP,5,UK Independence Party (UKIP),OTH
+yougov-2026-09-07,YG_OTHER_FOLLOWUP,6,Your Party,YP
+yougov-2026-09-07,YG_OTHER_FOLLOWUP,7,Restore Britain,RB
+yougov-2026-09-07,YG_OTHER_FOLLOWUP,8,Some other party,OTH
+yougov-2026-09-07,YG_OTHER_FOLLOWUP,9,Don't know,DK
+yougov-2026-09-07,YG_OTHER_FOLLOWUP,10,Refused,REFUSED
+yougov-2026-09-14,YG_GENERIC,1,Conservative,CON
+yougov-2026-09-14,YG_GENERIC,2,Labour,LAB
+yougov-2026-09-14,YG_GENERIC,3,Liberal Democrat,LD
+yougov-2026-09-14,YG_GENERIC,4,Scottish National Party (SNP),SNP
+yougov-2026-09-14,YG_GENERIC,5,Plaid Cymru,PC
+yougov-2026-09-14,YG_GENERIC,6,Reform UK,REF
+yougov-2026-09-14,YG_GENERIC,7,Green,GRN
+yougov-2026-09-14,YG_GENERIC,8,Some other party,OTH
+yougov-2026-09-14,YG_GENERIC,9,Would not vote,WNV
+yougov-2026-09-14,YG_GENERIC,10,Don't know,DK
+yougov-2026-09-14,YG_GENERIC,11,Refused,REFUSED
+yougov-2026-09-14,YG_CONSTITUENCY,1,Conservative,CON
+yougov-2026-09-14,YG_CONSTITUENCY,2,Labour,LAB
+yougov-2026-09-14,YG_CONSTITUENCY,3,Liberal Democrat,LD
+yougov-2026-09-14,YG_CONSTITUENCY,4,Scottish National Party (SNP),SNP
+yougov-2026-09-14,YG_CONSTITUENCY,5,Plaid Cymru,PC
+yougov-2026-09-14,YG_CONSTITUENCY,6,Reform UK,REF
+yougov-2026-09-14,YG_CONSTITUENCY,7,Green,GRN
+yougov-2026-09-14,YG_CONSTITUENCY,8,Some other party,OTH
+yougov-2026-09-14,YG_CONSTITUENCY,9,Would not vote,WNV
+yougov-2026-09-14,YG_CONSTITUENCY,10,Don't know,DK
+yougov-2026-09-14,YG_CONSTITUENCY,11,Refused,REFUSED
+yougov-2026-09-14,YG_OTHER_FOLLOWUP,1,Workers Party GB,OTH
+yougov-2026-09-14,YG_OTHER_FOLLOWUP,2,Social Democratic Party,OTH
+yougov-2026-09-14,YG_OTHER_FOLLOWUP,3,Trade Unionist and Socialist Coalition,OTH
+yougov-2026-09-14,YG_OTHER_FOLLOWUP,4,Heritage Party,OTH
+yougov-2026-09-14,YG_OTHER_FOLLOWUP,5,UK Independence Party (UKIP),OTH
+yougov-2026-09-14,YG_OTHER_FOLLOWUP,6,Your Party,YP
+yougov-2026-09-14,YG_OTHER_FOLLOWUP,7,Restore Britain,RB
+yougov-2026-09-14,YG_OTHER_FOLLOWUP,8,Some other party,OTH
+yougov-2026-09-14,YG_OTHER_FOLLOWUP,9,Don't know,DK
+yougov-2026-09-14,YG_OTHER_FOLLOWUP,10,Refused,REFUSED
+yougov-2026-09-21,YG_GENERIC,1,Conservative,CON
+yougov-2026-09-21,YG_GENERIC,2,Labour,LAB
+yougov-2026-09-21,YG_GENERIC,3,Liberal Democrat,LD
+yougov-2026-09-21,YG_GENERIC,4,Scottish National Party (SNP),SNP
+yougov-2026-09-21,YG_GENERIC,5,Plaid Cymru,PC
+yougov-2026-09-21,YG_GENERIC,6,Reform UK,REF
+yougov-2026-09-21,YG_GENERIC,7,Green,GRN
+yougov-2026-09-21,YG_GENERIC,8,Some other party,OTH
+yougov-2026-09-21,YG_GENERIC,9,Would not vote,WNV
+yougov-2026-09-21,YG_GENERIC,10,Don't know,DK
+yougov-2026-09-21,YG_GENERIC,11,Refused,REFUSED
+yougov-2026-09-21,YG_CONSTITUENCY,1,Conservative,CON
+yougov-2026-09-21,YG_CONSTITUENCY,2,Labour,LAB
+yougov-2026-09-21,YG_CONSTITUENCY,3,Liberal Democrat,LD
+yougov-2026-09-21,YG_CONSTITUENCY,4,Scottish National Party (SNP),SNP
+yougov-2026-09-21,YG_CONSTITUENCY,5,Plaid Cymru,PC
+yougov-2026-09-21,YG_CONSTITUENCY,6,Reform UK,REF
+yougov-2026-09-21,YG_CONSTITUENCY,7,Green,GRN
+yougov-2026-09-21,YG_CONSTITUENCY,8,Some other party,OTH
+yougov-2026-09-21,YG_CONSTITUENCY,9,Would not vote,WNV
+yougov-2026-09-21,YG_CONSTITUENCY,10,Don't know,DK
+yougov-2026-09-21,YG_CONSTITUENCY,11,Refused,REFUSED
+yougov-2026-09-21,YG_OTHER_FOLLOWUP,1,Workers Party GB,OTH
+yougov-2026-09-21,YG_OTHER_FOLLOWUP,2,Social Democratic Party,OTH
+yougov-2026-09-21,YG_OTHER_FOLLOWUP,3,Trade Unionist and Socialist Coalition,OTH
+yougov-2026-09-21,YG_OTHER_FOLLOWUP,4,Heritage Party,OTH
+yougov-2026-09-21,YG_OTHER_FOLLOWUP,5,UK Independence Party (UKIP),OTH
+yougov-2026-09-21,YG_OTHER_FOLLOWUP,6,Your Party,YP
+yougov-2026-09-21,YG_OTHER_FOLLOWUP,7,Restore Britain,RB
+yougov-2026-09-21,YG_OTHER_FOLLOWUP,8,Some other party,OTH
+yougov-2026-09-21,YG_OTHER_FOLLOWUP,9,Don't know,DK
+yougov-2026-09-21,YG_OTHER_FOLLOWUP,10,Refused,REFUSED
+yougov-2026-09-28,YG_GENERIC,1,Conservative,CON
+yougov-2026-09-28,YG_GENERIC,2,Labour,LAB
+yougov-2026-09-28,YG_GENERIC,3,Liberal Democrat,LD
+yougov-2026-09-28,YG_GENERIC,4,Scottish National Party (SNP),SNP
+yougov-2026-09-28,YG_GENERIC,5,Plaid Cymru,PC
+yougov-2026-09-28,YG_GENERIC,6,Reform UK,REF
+yougov-2026-09-28,YG_GENERIC,7,Green,GRN
+yougov-2026-09-28,YG_GENERIC,8,Some other party,OTH
+yougov-2026-09-28,YG_GENERIC,9,Would not vote,WNV
+yougov-2026-09-28,YG_GENERIC,10,Don't know,DK
+yougov-2026-09-28,YG_GENERIC,11,Refused,REFUSED
+yougov-2026-09-28,YG_CONSTITUENCY,1,Conservative,CON
+yougov-2026-09-28,YG_CONSTITUENCY,2,Labour,LAB
+yougov-2026-09-28,YG_CONSTITUENCY,3,Liberal Democrat,LD
+yougov-2026-09-28,YG_CONSTITUENCY,4,Scottish National Party (SNP),SNP
+yougov-2026-09-28,YG_CONSTITUENCY,5,Plaid Cymru,PC
+yougov-2026-09-28,YG_CONSTITUENCY,6,Reform UK,REF
+yougov-2026-09-28,YG_CONSTITUENCY,7,Green,GRN
+yougov-2026-09-28,YG_CONSTITUENCY,8,Some other party,OTH
+yougov-2026-09-28,YG_CONSTITUENCY,9,Would not vote,WNV
+yougov-2026-09-28,YG_CONSTITUENCY,10,Don't know,DK
+yougov-2026-09-28,YG_CONSTITUENCY,11,Refused,REFUSED
+yougov-2026-09-28,YG_OTHER_FOLLOWUP,1,Workers Party GB,OTH
+yougov-2026-09-28,YG_OTHER_FOLLOWUP,2,Social Democratic Party,OTH
+yougov-2026-09-28,YG_OTHER_FOLLOWUP,3,Trade Unionist and Socialist Coalition,OTH
+yougov-2026-09-28,YG_OTHER_FOLLOWUP,4,Heritage Party,OTH
+yougov-2026-09-28,YG_OTHER_FOLLOWUP,5,UK Independence Party (UKIP),OTH
+yougov-2026-09-28,YG_OTHER_FOLLOWUP,6,Your Party,YP
+yougov-2026-09-28,YG_OTHER_FOLLOWUP,7,Restore Britain,RB
+yougov-2026-09-28,YG_OTHER_FOLLOWUP,8,Some other party,OTH
+yougov-2026-09-28,YG_OTHER_FOLLOWUP,9,Don't know,DK
+yougov-2026-09-28,YG_OTHER_FOLLOWUP,10,Refused,REFUSED
+yougov-2026-10-12,YG_GENERIC,1,Conservative,CON
+yougov-2026-10-12,YG_GENERIC,2,Labour,LAB
+yougov-2026-10-12,YG_GENERIC,3,Liberal Democrat,LD
+yougov-2026-10-12,YG_GENERIC,4,Scottish National Party (SNP),SNP
+yougov-2026-10-12,YG_GENERIC,5,Plaid Cymru,PC
+yougov-2026-10-12,YG_GENERIC,6,Reform UK,REF
+yougov-2026-10-12,YG_GENERIC,7,Green,GRN
+yougov-2026-10-12,YG_GENERIC,8,Some other party,OTH
+yougov-2026-10-12,YG_GENERIC,9,Would not vote,WNV
+yougov-2026-10-12,YG_GENERIC,10,Don't know,DK
+yougov-2026-10-12,YG_GENERIC,11,Refused,REFUSED
+yougov-2026-10-12,YG_CONSTITUENCY,1,Conservative,CON
+yougov-2026-10-12,YG_CONSTITUENCY,2,Labour,LAB
+yougov-2026-10-12,YG_CONSTITUENCY,3,Liberal Democrat,LD
+yougov-2026-10-12,YG_CONSTITUENCY,4,Scottish National Party (SNP),SNP
+yougov-2026-10-12,YG_CONSTITUENCY,5,Plaid Cymru,PC
+yougov-2026-10-12,YG_CONSTITUENCY,6,Reform UK,REF
+yougov-2026-10-12,YG_CONSTITUENCY,7,Green,GRN
+yougov-2026-10-12,YG_CONSTITUENCY,8,Some other party,OTH
+yougov-2026-10-12,YG_CONSTITUENCY,9,Would not vote,WNV
+yougov-2026-10-12,YG_CONSTITUENCY,10,Don't know,DK
+yougov-2026-10-12,YG_CONSTITUENCY,11,Refused,REFUSED
+yougov-2026-10-12,YG_OTHER_FOLLOWUP,1,Workers Party GB,OTH
+yougov-2026-10-12,YG_OTHER_FOLLOWUP,2,Social Democratic Party,OTH
+yougov-2026-10-12,YG_OTHER_FOLLOWUP,3,Trade Unionist and Socialist Coalition,OTH
+yougov-2026-10-12,YG_OTHER_FOLLOWUP,4,Heritage Party,OTH
+yougov-2026-10-12,YG_OTHER_FOLLOWUP,5,UK Independence Party (UKIP),OTH
+yougov-2026-10-12,YG_OTHER_FOLLOWUP,6,Your Party,YP
+yougov-2026-10-12,YG_OTHER_FOLLOWUP,7,Restore Britain,RB
+yougov-2026-10-12,YG_OTHER_FOLLOWUP,8,Some other party,OTH
+yougov-2026-10-12,YG_OTHER_FOLLOWUP,9,Don't know,DK
+yougov-2026-10-12,YG_OTHER_FOLLOWUP,10,Refused,REFUSED
+yougov-2026-10-19,YG_GENERIC,1,Conservative,CON
+yougov-2026-10-19,YG_GENERIC,2,Labour,LAB
+yougov-2026-10-19,YG_GENERIC,3,Liberal Democrat,LD
+yougov-2026-10-19,YG_GENERIC,4,Scottish National Party (SNP),SNP
+yougov-2026-10-19,YG_GENERIC,5,Plaid Cymru,PC
+yougov-2026-10-19,YG_GENERIC,6,Reform UK,REF
+yougov-2026-10-19,YG_GENERIC,7,Green,GRN
+yougov-2026-10-19,YG_GENERIC,8,Some other party,OTH
+yougov-2026-10-19,YG_GENERIC,9,Would not vote,WNV
+yougov-2026-10-19,YG_GENERIC,10,Don't know,DK
+yougov-2026-10-19,YG_GENERIC,11,Refused,REFUSED
+yougov-2026-10-19,YG_CONSTITUENCY,1,Conservative,CON
+yougov-2026-10-19,YG_CONSTITUENCY,2,Labour,LAB
+yougov-2026-10-19,YG_CONSTITUENCY,3,Liberal Democrat,LD
+yougov-2026-10-19,YG_CONSTITUENCY,4,Scottish National Party (SNP),SNP
+yougov-2026-10-19,YG_CONSTITUENCY,5,Plaid Cymru,PC
+yougov-2026-10-19,YG_CONSTITUENCY,6,Reform UK,REF
+yougov-2026-10-19,YG_CONSTITUENCY,7,Green,GRN
+yougov-2026-10-19,YG_CONSTITUENCY,8,Some other party,OTH
+yougov-2026-10-19,YG_CONSTITUENCY,9,Would not vote,WNV
+yougov-2026-10-19,YG_CONSTITUENCY,10,Don't know,DK
+yougov-2026-10-19,YG_CONSTITUENCY,11,Refused,REFUSED
+yougov-2026-10-19,YG_OTHER_FOLLOWUP,1,Workers Party GB,OTH
+yougov-2026-10-19,YG_OTHER_FOLLOWUP,2,Social Democratic Party,OTH
+yougov-2026-10-19,YG_OTHER_FOLLOWUP,3,Trade Unionist and Socialist Coalition,OTH
+yougov-2026-10-19,YG_OTHER_FOLLOWUP,4,Heritage Party,OTH
+yougov-2026-10-19,YG_OTHER_FOLLOWUP,5,UK Independence Party (UKIP),OTH
+yougov-2026-10-19,YG_OTHER_FOLLOWUP,6,Your Party,YP
+yougov-2026-10-19,YG_OTHER_FOLLOWUP,7,Restore Britain,RB
+yougov-2026-10-19,YG_OTHER_FOLLOWUP,8,Some other party,OTH
+yougov-2026-10-19,YG_OTHER_FOLLOWUP,9,Don't know,DK
+yougov-2026-10-19,YG_OTHER_FOLLOWUP,10,Refused,REFUSED
+yougov-2026-10-26,YG_GENERIC,1,Conservative,CON
+yougov-2026-10-26,YG_GENERIC,2,Labour,LAB
+yougov-2026-10-26,YG_GENERIC,3,Liberal Democrat,LD
+yougov-2026-10-26,YG_GENERIC,4,Scottish National Party (SNP),SNP
+yougov-2026-10-26,YG_GENERIC,5,Plaid Cymru,PC
+yougov-2026-10-26,YG_GENERIC,6,Reform UK,REF
+yougov-2026-10-26,YG_GENERIC,7,Green,GRN
+yougov-2026-10-26,YG_GENERIC,8,Some other party,OTH
+yougov-2026-10-26,YG_GENERIC,9,Would not vote,WNV
+yougov-2026-10-26,YG_GENERIC,10,Don't know,DK
+yougov-2026-10-26,YG_GENERIC,11,Refused,REFUSED
+yougov-2026-10-26,YG_CONSTITUENCY,1,Conservative,CON
+yougov-2026-10-26,YG_CONSTITUENCY,2,Labour,LAB
+yougov-2026-10-26,YG_CONSTITUENCY,3,Liberal Democrat,LD
+yougov-2026-10-26,YG_CONSTITUENCY,4,Scottish National Party (SNP),SNP
+yougov-2026-10-26,YG_CONSTITUENCY,5,Plaid Cymru,PC
+yougov-2026-10-26,YG_CONSTITUENCY,6,Reform UK,REF
+yougov-2026-10-26,YG_CONSTITUENCY,7,Green,GRN
+yougov-2026-10-26,YG_CONSTITUENCY,8,Some other party,OTH
+yougov-2026-10-26,YG_CONSTITUENCY,9,Would not vote,WNV
+yougov-2026-10-26,YG_CONSTITUENCY,10,Don't know,DK
+yougov-2026-10-26,YG_CONSTITUENCY,11,Refused,REFUSED
+yougov-2026-10-26,YG_OTHER_FOLLOWUP,1,Workers Party GB,OTH
+yougov-2026-10-26,YG_OTHER_FOLLOWUP,2,Social Democratic Party,OTH
+yougov-2026-10-26,YG_OTHER_FOLLOWUP,3,Trade Unionist and Socialist Coalition,OTH
+yougov-2026-10-26,YG_OTHER_FOLLOWUP,4,Heritage Party,OTH
+yougov-2026-10-26,YG_OTHER_FOLLOWUP,5,UK Independence Party (UKIP),OTH
+yougov-2026-10-26,YG_OTHER_FOLLOWUP,6,Your Party,YP
+yougov-2026-10-26,YG_OTHER_FOLLOWUP,7,Restore Britain,RB
+yougov-2026-10-26,YG_OTHER_FOLLOWUP,8,Some other party,OTH
+yougov-2026-10-26,YG_OTHER_FOLLOWUP,9,Don't know,DK
+yougov-2026-10-26,YG_OTHER_FOLLOWUP,10,Refused,REFUSED
+yougov-2026-11-09,YG_GENERIC,1,Conservative,CON
+yougov-2026-11-09,YG_GENERIC,2,Labour,LAB
+yougov-2026-11-09,YG_GENERIC,3,Liberal Democrat,LD
+yougov-2026-11-09,YG_GENERIC,4,Scottish National Party (SNP),SNP
+yougov-2026-11-09,YG_GENERIC,5,Plaid Cymru,PC
+yougov-2026-11-09,YG_GENERIC,6,Reform UK,REF
+yougov-2026-11-09,YG_GENERIC,7,Green,GRN
+yougov-2026-11-09,YG_GENERIC,8,Some other party,OTH
+yougov-2026-11-09,YG_GENERIC,9,Would not vote,WNV
+yougov-2026-11-09,YG_GENERIC,10,Don't know,DK
+yougov-2026-11-09,YG_GENERIC,11,Refused,REFUSED
+yougov-2026-11-09,YG_CONSTITUENCY,1,Conservative,CON
+yougov-2026-11-09,YG_CONSTITUENCY,2,Labour,LAB
+yougov-2026-11-09,YG_CONSTITUENCY,3,Liberal Democrat,LD
+yougov-2026-11-09,YG_CONSTITUENCY,4,Scottish National Party (SNP),SNP
+yougov-2026-11-09,YG_CONSTITUENCY,5,Plaid Cymru,PC
+yougov-2026-11-09,YG_CONSTITUENCY,6,Reform UK,REF
+yougov-2026-11-09,YG_CONSTITUENCY,7,Green,GRN
+yougov-2026-11-09,YG_CONSTITUENCY,8,Some other party,OTH
+yougov-2026-11-09,YG_CONSTITUENCY,9,Would not vote,WNV
+yougov-2026-11-09,YG_CONSTITUENCY,10,Don't know,DK
+yougov-2026-11-09,YG_CONSTITUENCY,11,Refused,REFUSED
+yougov-2026-11-09,YG_OTHER_FOLLOWUP,1,Workers Party GB,OTH
+yougov-2026-11-09,YG_OTHER_FOLLOWUP,2,Social Democratic Party,OTH
+yougov-2026-11-09,YG_OTHER_FOLLOWUP,3,Trade Unionist and Socialist Coalition,OTH
+yougov-2026-11-09,YG_OTHER_FOLLOWUP,4,Heritage Party,OTH
+yougov-2026-11-09,YG_OTHER_FOLLOWUP,5,UK Independence Party (UKIP),OTH
+yougov-2026-11-09,YG_OTHER_FOLLOWUP,6,Your Party,YP
+yougov-2026-11-09,YG_OTHER_FOLLOWUP,7,Restore Britain,RB
+yougov-2026-11-09,YG_OTHER_FOLLOWUP,8,Some other party,OTH
+yougov-2026-11-09,YG_OTHER_FOLLOWUP,9,Don't know,DK
+yougov-2026-11-09,YG_OTHER_FOLLOWUP,10,Refused,REFUSED
