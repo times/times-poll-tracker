@@ -42,10 +42,11 @@ widget_parties_json <- function() {
 # ---------------------------------------------------------------- reading
 
 # every column as text, empty cells kept as "" (never NA), like Python's csv module
+# a CSV as all-character columns, exactly as Python's csv module reads it ("" stays "", spaces kept,
+# doubled quotes inside quoted multi-line fields unescaped once)
 read_chr <- function(f) {
-  d <- fread(f, colClasses = "character", na.strings = NULL, encoding = "UTF-8", showProgress = FALSE)
-  setDF(d)
-  d
+  read.csv(f, colClasses = "character", na.strings = character(0), strip.white = FALSE, check.names = FALSE,
+           encoding = "UTF-8", quote = "\"", comment.char = "")
 }
 num <- function(x) suppressWarnings(as.numeric(x))
 truthy <- function(x) !is.na(x) & x != 0            # Python truthiness for a number (None and 0 are false)
@@ -80,30 +81,57 @@ np_sum <- function(a) {
 }
 
 # a float written as Python writes it (repr): shortest digits that read back exactly, '31.0' not '31'
+# text -> double, correctly rounded as Python's float() (R's own parser can be a bit out on 17 digits)
+parse_num_text <- function(v) {               # correctly rounded, as Python's float()
+  if (!length(v)) return(numeric(0))
+  out <- tryCatch(as.numeric(jsonlite::parse_json(paste0("[", paste(v, collapse = ","), "]"), simplifyVector = TRUE)),
+                  error = function(e) NULL)
+  if (is.null(out) || length(out) != length(v))
+    out <- vapply(v, function(x) tryCatch(jsonlite::parse_json(x), error = function(e) as.numeric(x)), 0, USE.NAMES = FALSE)
+  out
+}
+
 pyfloat <- function(x) {
   out <- rep("", length(x))
   out[is.nan(x)] <- "nan"
-  idx <- which(!is.na(x))
+  out[!is.na(x) & is.infinite(x)] <- ifelse(x[!is.na(x) & is.infinite(x)] > 0, "inf", "-inf")
+  idx <- which(is.finite(x))
   if (!length(idx)) return(out)
   v <- x[idx]
-  res <- character(length(v))
-  ax <- abs(v)
-  fixed <- ax == 0 | (ax >= 1e-4 & ax < 1e16)
-  todo <- which(fixed)
-  for (k in 0:17) {
-    if (!length(todo)) break
-    s <- sprintf(paste0("%.", k, "f"), v[todo])
-    hit <- as.numeric(s) == v[todo]
-    res[todo[hit]] <- if (k == 0) paste0(s[hit], ".0") else s[hit]
+  # shortest digits that round-trip: %.15g is exact when 15 or fewer digits suffice; else 16, else 17
+  m <- character(length(v)); todo <- seq_along(v)
+  for (k in 15:17) {
+    s <- sprintf(paste0("%.", k - 1, "e"), v[todo])
+    hit <- if (k == 17) rep(TRUE, length(todo)) else parse_num_text(s) == v[todo]
+    m[todo[hit]] <- s[hit]
     todo <- todo[!hit]
+    if (!length(todo)) break
   }
-  for (j in which(!fixed)) {
-    for (k in 0:16) {
-      s <- sprintf(paste0("%.", k, "e"), v[j])
-      if (as.numeric(s) == v[j]) break
-    }
-    res[j] <- sub("e([+-])0*(\\d\\d)", "e\\1\\2", s)
+  neg <- startsWith(m, "-")
+  mant <- sub("^-", "", sub("e.*$", "", m)); ex <- as.integer(sub("^.*e", "", m))
+  digits <- sub("0+$", "", sub(".", "", mant, fixed = TRUE))
+  digits[digits == ""] <- "0"
+  zero <- v == 0
+  ex[zero] <- 0L; digits[zero] <- "0"
+  nd <- nchar(digits)
+  res <- character(length(v))
+  fixed <- ex >= -4 & ex < 16
+  # fixed notation
+  f <- which(fixed)
+  if (length(f)) {
+    d <- digits[f]; e <- ex[f]; n <- nd[f]
+    r <- ifelse(e < 0, paste0("0.", strrep("0", pmax(0, -e - 1)), d),
+         ifelse(n <= e + 1, paste0(d, strrep("0", pmax(0, e + 1 - n)), ".0"),
+                paste0(substr(d, 1, e + 1), ".", substr(d, e + 2, n))))
+    res[f] <- r
   }
+  g <- which(!fixed)
+  if (length(g)) {
+    d <- digits[g]; e <- ex[g]
+    mm <- ifelse(nchar(d) > 1, paste0(substr(d, 1, 1), ".", substr(d, 2, nchar(d))), d)
+    res[g] <- paste0(mm, "e", ifelse(e < 0, "-", "+"), sprintf("%02d", abs(e)))
+  }
+  res[neg] <- paste0("-", res[neg])
   out[idx] <- res
   out
 }
@@ -151,6 +179,8 @@ write_pycsv <- function(df, f, eol = "\r\n") {
 # an array. Integers stay integers; doubles are written as Python floats (29.0).
 json_str <- function(s, ascii) {
   s <- enc2utf8(s)
+  if (!grepl("[\"\\\\\001-\037]", s, perl = TRUE) && (!ascii || !grepl("[^\001-\177]", s, perl = TRUE)))
+    return(paste0("\"", s, "\""))                   # nothing to escape
   cps <- utf8ToInt(s)
   out <- character(length(cps))
   for (i in seq_along(cps)) {
@@ -164,14 +194,15 @@ json_str <- function(s, ascii) {
   }
   paste0("\"", paste(out, collapse = ""), "\"")
 }
-to_pyjson <- function(x, indent = NULL, ascii = FALSE, level = 0) {
+# compact output uses "," and ":" unless py_default = TRUE (Python's json.dumps default ", " and ": ")
+to_pyjson <- function(x, indent = NULL, ascii = FALSE, level = 0, py_default = FALSE) {
   nl <- function(l) if (is.null(indent)) "" else paste0("\n", strrep(" ", indent * l))
-  sep <- if (is.null(indent)) "," else ","
-  kv <- if (is.null(indent)) ":" else ": "
+  sep <- if (is.null(indent) && py_default) ", " else ","
+  kv <- if (is.null(indent) && !py_default) ":" else ": "
   if (is.null(x)) return("null")
   if (is.list(x)) {
     if (!length(x)) return(if (!is.null(names(x))) "{}" else "[]")
-    inner <- vapply(x, to_pyjson, "", indent = indent, ascii = ascii, level = level + 1)
+    inner <- vapply(x, to_pyjson, "", indent = indent, ascii = ascii, level = level + 1, py_default = py_default)
     if (!is.null(names(x))) {
       inner <- paste0(vapply(names(x), json_str, "", ascii = ascii), kv, inner)
       return(paste0("{", nl(level + 1), paste(inner, collapse = paste0(sep, nl(level + 1))), nl(level), "}"))
@@ -179,6 +210,7 @@ to_pyjson <- function(x, indent = NULL, ascii = FALSE, level = 0) {
     return(paste0("[", nl(level + 1), paste(inner, collapse = paste0(sep, nl(level + 1))), nl(level), "]"))
   }
   if (length(x) != 1) stop("to_pyjson: use as.list() for arrays (got a vector of length ", length(x), ")")
+  if (is.double(x) && is.nan(x)) return("NaN")
   if (is.na(x)) return("null")
   if (is.logical(x)) return(if (x) "true" else "false")
   if (is.integer(x)) return(as.character(x))
