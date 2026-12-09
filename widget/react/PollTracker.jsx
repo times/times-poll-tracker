@@ -6,8 +6,11 @@
     <PollTracker />                                  // reads widget.json live from GitHub
     <PollTracker src="/data/widget.json" />          // or from another URL
     <PollTracker data={widgetJson} />                // or from data you already have (no fetch)
-    <PollTracker theme="dark" />                     // dark colours; "auto" follows the reader's system setting
-                                                     // (default "light")
+    <PollTracker theme="dark" />                     // dark colours (default "light")
+    <PollTracker theme="auto" />                     // dark only on phone-size screens set to dark mode;
+                                                     // light on desktop, like the rest of thetimes.com
+    <PollTracker theme="auto" darkBelow={1024} />    // auto, with dark up to a different screen width (px);
+                                                     // darkBelow={null} follows the dark setting at any width
 
   Needs React 16.8+ and nothing else. The styles are inside the component and scoped to .tt-poll-tracker.
   The colours are CSS variables on .tt-poll-tracker (and .tt-poll-tracker.tt-dark), so a page can override them:
@@ -24,6 +27,7 @@ const SHORT = { LAB: 'Lab', CON: 'Con', REF: 'Ref', LD: 'LD', GRN: 'Grn' };
 const NOUN = { LAB: 'Labour', CON: 'The Conservatives', REF: 'Reform UK', LD: 'The Lib Dems', GRN: 'The Greens' };
 const SING = { LAB: true, REF: true };
 const WIDE = 680, MID = 940, NARROW = 560, NARROW_POLLS = 8;   // container widths (px); polls shown when not side by side
+const DARK_BELOW = 768;   // theme="auto": dark mode only on windows narrower than this (px); desktop stays light
 const SVG_FONT = 'Times Roboto, Roboto, Roboto-Regular, Arial, sans-serif';
 const DAY = 864e5;
 
@@ -61,17 +65,19 @@ function useWidth(ref) {
   return w;
 }
 
-// True while the reader's system is set to dark mode (only watched when `enabled`).
-function usePrefersDark(enabled) {
+// True while the reader's system is set to dark mode and, if maxWidth is given, the window is narrower than
+// that (px). Only watched when `enabled`; it updates as the setting changes or the window is resized.
+function usePrefersDark(enabled, maxWidth) {
   const [dark, setDark] = useState(false);
   useEffect(() => {
     if (!enabled || typeof window === 'undefined' || !window.matchMedia) return undefined;
-    const m = window.matchMedia('(prefers-color-scheme: dark)');
+    const m = window.matchMedia('(prefers-color-scheme: dark)' +
+      (maxWidth > 0 && isFinite(maxWidth) ? ' and (max-width: ' + (maxWidth - 0.02) + 'px)' : ''));
     const on = () => setDark(m.matches);
     on();
     if (m.addEventListener) m.addEventListener('change', on); else m.addListener(on);
     return () => { if (m.removeEventListener) m.removeEventListener('change', on); else m.removeListener(on); };
-  }, [enabled]);
+  }, [enabled, maxWidth]);
   return enabled && dark;
 }
 
@@ -108,7 +114,7 @@ function buildChart(D, range, W, mid) {
   return { W, H, small, padL, padR, padT, padB, i0, ds, ts, t0, t1, lo, hi, X, Y, grid, ticks, lines, labels, axisY: H - padB };
 }
 
-export default function PollTracker({ src = DEFAULT_SRC, data: dataProp = null, theme = 'light' }) {
+export default function PollTracker({ src = DEFAULT_SRC, data: dataProp = null, theme = 'light', darkBelow = DARK_BELOW }) {
   const [fetched, setFetched] = useState(null);
   const [failed, setFailed] = useState(false);
   const [range, setRange] = useState('365');
@@ -125,7 +131,7 @@ export default function PollTracker({ src = DEFAULT_SRC, data: dataProp = null, 
   const rootRef = useRef(null), cardsRef = useRef(null), chartRef = useRef(null), wrapRef = useRef(null), tipRef = useRef(null);
   const rootW = useWidth(rootRef), chartW = useWidth(chartRef);
   const D = dataProp || fetched;
-  const systemDark = usePrefersDark(theme === 'auto');
+  const systemDark = usePrefersDark(theme === 'auto', darkBelow);
   const dark = theme === 'dark' || systemDark;
   // Party text: the darker text_colour on white; on dark, the brighter line colour reads better (all 5:1 or more).
   const ptext = (p) => (dark ? p.colour : p.text_colour);
