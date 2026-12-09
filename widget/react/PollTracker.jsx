@@ -7,9 +7,9 @@
     <PollTracker src="/data/widget.json" />          // or from another URL
     <PollTracker data={widgetJson} />                // or from data you already have (no fetch)
     <PollTracker theme="dark" />                     // dark colours (default "light")
-    <PollTracker theme="auto" />                     // dark only on phone-size screens set to dark mode;
+    <PollTracker theme="auto" />                     // dark only on phone/tablet screens (under 1024px) set to dark mode;
                                                      // light on desktop, like the rest of thetimes.com
-    <PollTracker theme="auto" darkBelow={1024} />    // auto, with dark up to a different screen width (px);
+    <PollTracker theme="auto" darkBelow={768} />     // auto, with dark up to a different screen width (px);
                                                      // darkBelow={null} follows the dark setting at any width
 
   Needs React 16.8+ and nothing else. The styles are inside the component and scoped to .tt-poll-tracker.
@@ -27,7 +27,7 @@ const SHORT = { LAB: 'Lab', CON: 'Con', REF: 'Ref', LD: 'LD', GRN: 'Grn' };
 const NOUN = { LAB: 'Labour', CON: 'The Conservatives', REF: 'Reform UK', LD: 'The Lib Dems', GRN: 'The Greens' };
 const SING = { LAB: true, REF: true };
 const WIDE = 680, MID = 940, NARROW = 560, NARROW_POLLS = 8;   // container widths (px); polls shown when not side by side
-const DARK_BELOW = 768;   // theme="auto": dark mode only on windows narrower than this (px); desktop stays light
+const DARK_BELOW = 1024;  // theme="auto": dark mode only on windows narrower than this (px); desktop stays light
 const SVG_FONT = 'Times Roboto, Roboto, Roboto-Regular, Arial, sans-serif';
 const DAY = 864e5;
 
