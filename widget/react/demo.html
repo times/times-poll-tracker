@@ -40,11 +40,11 @@ const { default: PollTracker, DEFAULT_SRC } = await import(URL.createObjectURL(n
 
 const h = React.createElement;
 const src = new URLSearchParams(location.search).has('live') ? DEFAULT_SRC : '../../outputs/widget.json';
-const WIDTHS = [980, 760, 600, 375, 320];
+const WIDTHS = [1280, 980, 760, 600, 375, 320];
 const THEMES = ['light', 'dark', 'auto'];
 
 function Demo() {
-  const [w, setW] = useState(980);
+  const [w, setW] = useState(1280);
   const [theme, setTheme] = useState(new URLSearchParams(location.search).get('theme') || 'light');
   document.body.className = theme;
   return h(React.Fragment, null,

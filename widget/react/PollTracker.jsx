@@ -352,7 +352,7 @@ const CSS = `
   --tt-serif: "Times Digital W04 Regular", "TimesDigitalW04-Regular", "Times Digital", Georgia, "Times New Roman", serif;
   --tt-sans: "Times Roboto", Roboto, "Roboto-Regular", "Helvetica Neue", Arial, sans-serif;
   --tt-dots: linear-gradient(to right, var(--tt-dot) 2px, transparent 2px);
-  background: var(--tt-bg); color: var(--tt-ink); font-family: var(--tt-sans); max-width: 980px; margin: 0 auto;
+  background: var(--tt-bg); color: var(--tt-ink); font-family: var(--tt-sans); margin: 0 auto;
   padding: 0; box-sizing: border-box; -webkit-text-size-adjust: 100%;
 }
 /* Dark: the same layout, light ink on a near-black background. */
