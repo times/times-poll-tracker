@@ -6,8 +6,12 @@
     <PollTracker />                                  // reads widget.json live from GitHub
     <PollTracker src="/data/widget.json" />          // or from another URL
     <PollTracker data={widgetJson} />                // or from data you already have (no fetch)
+    <PollTracker theme="dark" />                     // dark colours; "auto" follows the reader's system setting
+                                                     // (default "light")
 
   Needs React 16.8+ and nothing else. The styles are inside the component and scoped to .tt-poll-tracker.
+  The colours are CSS variables on .tt-poll-tracker (and .tt-poll-tracker.tt-dark), so a page can override them:
+  e.g. set --tt-bg to match a dark page's own background.
   Keep this file ASCII-only, like the blocks: special characters are written as \u escapes.
 */
 import React, { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
@@ -15,7 +19,7 @@ import React, { useEffect, useLayoutEffect, useMemo, useRef, useState } from 're
 export const DEFAULT_SRC = 'https://raw.githubusercontent.com/times/times-poll-tracker/main/outputs/widget.json';
 
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
-const NDASH = '–', UP = '▲', DOWN = '▼', MINUS = '−', APOS = '’';
+const NDASH = '\u2013', UP = '\u25b2', DOWN = '\u25bc', MINUS = '\u2212', APOS = '\u2019';
 const SHORT = { LAB: 'Lab', CON: 'Con', REF: 'Ref', LD: 'LD', GRN: 'Grn' };
 const NOUN = { LAB: 'Labour', CON: 'The Conservatives', REF: 'Reform UK', LD: 'The Lib Dems', GRN: 'The Greens' };
 const SING = { LAB: true, REF: true };
@@ -57,6 +61,20 @@ function useWidth(ref) {
   return w;
 }
 
+// True while the reader's system is set to dark mode (only watched when `enabled`).
+function usePrefersDark(enabled) {
+  const [dark, setDark] = useState(false);
+  useEffect(() => {
+    if (!enabled || typeof window === 'undefined' || !window.matchMedia) return undefined;
+    const m = window.matchMedia('(prefers-color-scheme: dark)');
+    const on = () => setDark(m.matches);
+    on();
+    if (m.addEventListener) m.addEventListener('change', on); else m.addListener(on);
+    return () => { if (m.removeEventListener) m.removeEventListener('change', on); else m.removeListener(on); };
+  }, [enabled]);
+  return enabled && dark;
+}
+
 function buildChart(D, range, W, mid) {
   const small = W < 620, H = mid ? 280 : W < 420 ? 200 : 250;
   const padL = 28, padR = small ? 44 : 100, padT = 10, padB = 24;
@@ -90,7 +108,7 @@ function buildChart(D, range, W, mid) {
   return { W, H, small, padL, padR, padT, padB, i0, ds, ts, t0, t1, lo, hi, X, Y, grid, ticks, lines, labels, axisY: H - padB };
 }
 
-export default function PollTracker({ src = DEFAULT_SRC, data: dataProp = null }) {
+export default function PollTracker({ src = DEFAULT_SRC, data: dataProp = null, theme = 'light' }) {
   const [fetched, setFetched] = useState(null);
   const [failed, setFailed] = useState(false);
   const [range, setRange] = useState('365');
@@ -107,6 +125,10 @@ export default function PollTracker({ src = DEFAULT_SRC, data: dataProp = null }
   const rootRef = useRef(null), cardsRef = useRef(null), chartRef = useRef(null), wrapRef = useRef(null), tipRef = useRef(null);
   const rootW = useWidth(rootRef), chartW = useWidth(chartRef);
   const D = dataProp || fetched;
+  const systemDark = usePrefersDark(theme === 'auto');
+  const dark = theme === 'dark' || systemDark;
+  // Party text: the darker text_colour on white; on dark, the brighter line colour reads better (all 5:1 or more).
+  const ptext = (p) => (dark ? p.colour : p.text_colour);
 
   useEffect(() => {
     if (dataProp) return undefined;
@@ -181,7 +203,7 @@ export default function PollTracker({ src = DEFAULT_SRC, data: dataProp = null }
   }
   const onOut = () => setHover(null);
 
-  const cls = ['tt-poll-tracker', wide && 'tt-wide', mid && 'tt-mid', narrow && 'tt-narrow', chgBelow && 'tt-chg-below', stack && 'tt-tbl-stack']
+  const cls = ['tt-poll-tracker', dark && 'tt-dark', wide && 'tt-wide', mid && 'tt-mid', narrow && 'tt-narrow', chgBelow && 'tt-chg-below', stack && 'tt-tbl-stack']
     .filter(Boolean).join(' ');
 
   return (
@@ -190,12 +212,12 @@ export default function PollTracker({ src = DEFAULT_SRC, data: dataProp = null }
       <h2 className="tt-title">{parties.length > 1 ? headline(parties) : 'Westminster voting intention'}</h2>
       <p className="tt-sub">
         {D ? 'The Times average of Westminster voting intention polls, with change over 30 days'
-          : failed ? 'The poll tracker couldn' + APOS + 't load just now.' : 'Loading the latest polls…'}
+          : failed ? 'The poll tracker couldn' + APOS + 't load just now.' : 'Loading the latest polls\u2026'}
       </p>
 
       <div className="tt-cards" ref={cardsRef}>
         {parties.map((p) => (
-          <div key={p.code} className="tt-card" style={{ '--c': p.colour, '--t': p.text_colour }}
+          <div key={p.code} className="tt-card" style={{ '--c': p.colour, '--t': ptext(p) }}
             aria-label={p.name + ', ' + p.share.toFixed(1) + ' per cent; change over 30 days ' + p.change_30d.toFixed(1) + ' points'}>
             <div className="tt-name"><span className="tt-l">{p.name}</span><span className="tt-s">{SHORT[p.code]}</span></div>
             <div className="tt-chg">{chg(p.change_30d)}</div>
@@ -219,7 +241,7 @@ export default function PollTracker({ src = DEFAULT_SRC, data: dataProp = null }
             </div>
           </div>
           <div className="tt-chart" ref={chartRef}>
-            {chart && <Chart c={chart} hover={hover} onMove={onMove} onOut={onOut} />}
+            {chart && <Chart c={chart} hover={hover} onMove={onMove} onOut={onOut} ptext={ptext} />}
             {chart && hover != null && (
               <div className="tt-tip" ref={tipRef} style={{ display: 'block', left: tipLeft + 'px' }}>
                 <b>{(hover === chart.ds.length - 1 ? 'Latest, ' : 'Week to ') + fdate(chart.ds[hover], true)}</b>
@@ -266,7 +288,7 @@ export default function PollTracker({ src = DEFAULT_SRC, data: dataProp = null }
   );
 }
 
-function Chart({ c, hover, onMove, onOut }) {
+function Chart({ c, hover, onMove, onOut, ptext }) {
   const { W, H, padL, padR, padT, padB, X, Y, lo, hi, t1, ds } = c;
   const hx = hover == null ? 0 : X(c.ts[hover]);
   return (
@@ -274,28 +296,28 @@ function Chart({ c, hover, onMove, onOut }) {
       aria-label={'Line chart of the Times poll average by party, ' + fdate(ds[0], true) + ' to ' + fdate(ds[ds.length - 1], true)}>
       {c.grid.map((g) => (
         <g key={'g' + g}>
-          <line x1={padL} x2={W - padR + 4} y1={Y(g)} y2={Y(g)} stroke={g === lo ? '#000' : '#e4e4e4'} />
-          <text x={padL - 6} y={Y(g) + 4} textAnchor="end" fontSize="12" fill="#717171" fontFamily={SVG_FONT}>{g + (g === hi ? '%' : '')}</text>
+          <line x1={padL} x2={W - padR + 4} y1={Y(g)} y2={Y(g)} style={{ stroke: g === lo ? 'var(--tt-axis)' : 'var(--tt-rule)' }} />
+          <text x={padL - 6} y={Y(g) + 4} textAnchor="end" fontSize="12" style={{ fill: 'var(--tt-muted)' }} fontFamily={SVG_FONT}>{g + (g === hi ? '%' : '')}</text>
         </g>
       ))}
       {c.ticks.map((t) => (
         <g key={'t' + t.label + t.x}>
-          <line x1={t.x} x2={t.x} y1={Y(lo)} y2={Y(lo) + 4} stroke="#000" />
-          <text x={t.x} y={H - 6} textAnchor="middle" fontSize="12" fill="#717171" fontFamily={SVG_FONT}>{t.label}</text>
+          <line x1={t.x} x2={t.x} y1={Y(lo)} y2={Y(lo) + 4} style={{ stroke: 'var(--tt-axis)' }} />
+          <text x={t.x} y={H - 6} textAnchor="middle" fontSize="12" style={{ fill: 'var(--tt-muted)' }} fontFamily={SVG_FONT}>{t.label}</text>
         </g>
       ))}
       {c.lines.map((l) => (
         <g key={l.p.code}>
           <polyline points={l.points} fill="none" stroke={l.p.colour} strokeWidth="2.5" strokeLinejoin="round" strokeLinecap="round" />
-          <circle cx={X(t1)} cy={l.endY} r="4" fill={l.p.colour} stroke="#fff" strokeWidth="1.5" />
+          <circle cx={X(t1)} cy={l.endY} r="4" fill={l.p.colour} style={{ stroke: 'var(--tt-bg)' }} strokeWidth="1.5" />
         </g>
       ))}
       {c.labels.map((e) => (
-        <text key={'l' + e.p.code} x={X(t1) + 9} y={e.y + 4} fontSize="13" fontWeight="500" fill={e.p.text_colour} fontFamily={SVG_FONT}>
+        <text key={'l' + e.p.code} x={X(t1) + 9} y={e.y + 4} fontSize="13" fontWeight="500" fill={ptext(e.p)} fontFamily={SVG_FONT}>
           {c.small ? SHORT[e.p.code] : e.p.name}
         </text>
       ))}
-      <line x1={hx} x2={hx} y1={padT} y2={H - padB} stroke="#717171" strokeDasharray="2 3" visibility={hover == null ? 'hidden' : 'visible'} />
+      <line x1={hx} x2={hx} y1={padT} y2={H - padB} style={{ stroke: 'var(--tt-muted)' }} strokeDasharray="2 3" visibility={hover == null ? 'hidden' : 'visible'} />
       <rect x={padL} y={padT} width={W - padL - padR} height={H - padT - padB} fill="transparent"
         onMouseMove={onMove} onMouseLeave={onOut} onTouchStart={onMove} onTouchMove={onMove} onTouchEnd={onOut} />
     </svg>
@@ -319,13 +341,18 @@ const CSS = `
        url("https://static.dwcdn.net/custom/themes/thetimes/TimesModern-Regular/TIMESMODERN-REGULAR.woff") format("woff"); }
 .tt-poll-tracker {
   --tt-ink: #000; --tt-label: #191919; --tt-muted: #717171; --tt-hint: #8c8c8c; --tt-border: #8c8c8c;
-  --tt-rule: #e4e4e4; --tt-dot: #cbcbcb; --tt-chip: #f2f2f2;
+  --tt-rule: #e4e4e4; --tt-dot: #cbcbcb; --tt-chip: #f2f2f2; --tt-bg: #fff; --tt-axis: #000;
   --tt-head: "Times Modern", "TimesModern-Bold", "TT Times Modern", Georgia, "Times New Roman", serif;
   --tt-serif: "Times Digital W04 Regular", "TimesDigitalW04-Regular", "Times Digital", Georgia, "Times New Roman", serif;
   --tt-sans: "Times Roboto", Roboto, "Roboto-Regular", "Helvetica Neue", Arial, sans-serif;
   --tt-dots: linear-gradient(to right, var(--tt-dot) 2px, transparent 2px);
-  background: #fff; color: var(--tt-ink); font-family: var(--tt-sans); max-width: 980px; margin: 0 auto;
+  background: var(--tt-bg); color: var(--tt-ink); font-family: var(--tt-sans); max-width: 980px; margin: 0 auto;
   padding: 0; box-sizing: border-box; -webkit-text-size-adjust: 100%;
+}
+/* Dark: the same layout, light ink on a near-black background. */
+.tt-poll-tracker.tt-dark {
+  --tt-bg: #141414; --tt-ink: #f2f2f2; --tt-label: #e6e6e6; --tt-muted: #a3a3a3; --tt-hint: #8c8c8c; --tt-border: #6b6b6b;
+  --tt-rule: #333; --tt-dot: #4a4a4a; --tt-chip: #262626; --tt-axis: #d9d9d9; color-scheme: dark;
 }
 .tt-poll-tracker *, .tt-poll-tracker *::before, .tt-poll-tracker *::after { box-sizing: border-box; }
 .tt-poll-tracker .tt-title { margin: 0 0 4px; padding: 0; font-family: var(--tt-head); font-size: 24px; font-weight: 700; line-height: 28px; color: var(--tt-ink); }
@@ -352,12 +379,12 @@ const CSS = `
   min-height: 26px; margin: 0 0 4px; }
 .tt-poll-tracker .tt-label { margin: 0; font-size: 15px; font-weight: 500; line-height: 20px; color: var(--tt-label); }
 .tt-poll-tracker .tt-toggle { display: inline-flex; border: 1px solid var(--tt-border); }
-.tt-poll-tracker .tt-toggle button { font-family: var(--tt-sans); font-size: 12px; line-height: 16px; border: 0; border-radius: 0; background: #fff;
+.tt-poll-tracker .tt-toggle button { font-family: var(--tt-sans); font-size: 12px; line-height: 16px; border: 0; border-radius: 0; background: var(--tt-bg);
   color: var(--tt-label); padding: 4px 8px; margin: 0; cursor: pointer; white-space: nowrap; }
-.tt-poll-tracker .tt-toggle button[aria-pressed="true"] { background: var(--tt-ink); color: #fff; }
+.tt-poll-tracker .tt-toggle button[aria-pressed="true"] { background: var(--tt-ink); color: var(--tt-bg); }
 .tt-poll-tracker .tt-chart { position: relative; margin: 0; }
 .tt-poll-tracker .tt-chart svg { display: block; width: 100%; height: auto; overflow: visible; }
-.tt-poll-tracker .tt-tip { position: absolute; top: 6px; display: none; pointer-events: none; background: #fff; border: 1px solid var(--tt-border);
+.tt-poll-tracker .tt-tip { position: absolute; top: 6px; display: none; pointer-events: none; background: var(--tt-bg); border: 1px solid var(--tt-border);
   padding: 6px 9px; font-size: 13px; line-height: 19px; white-space: nowrap; z-index: 3; }
 .tt-poll-tracker .tt-tip b { font-weight: 500; }
 .tt-poll-tracker .tt-tip i { display: inline-block; width: 9px; height: 9px; margin-right: 5px; }
@@ -368,7 +395,7 @@ const CSS = `
   background: var(--tt-dots) left bottom / 4px 1px repeat-x; }
 .tt-poll-tracker th:first-child, .tt-poll-tracker td:first-child { text-align: left; padding-left: 0; white-space: nowrap; }
 .tt-poll-tracker thead th { white-space: nowrap; font-size: 12px; font-weight: 500; color: var(--tt-muted); vertical-align: bottom;
-  position: sticky; top: 0; z-index: 2; background: #fff; box-shadow: inset 0 -1px 0 var(--tt-ink); }
+  position: sticky; top: 0; z-index: 2; background: var(--tt-bg); box-shadow: inset 0 -1px 0 var(--tt-ink); }
 .tt-poll-tracker thead th i { display: inline-block; width: 9px; height: 9px; background: var(--c); margin-right: 4px; vertical-align: -1px; }
 .tt-poll-tracker .tt-date { margin-left: 6px; font-size: 12px; color: var(--tt-muted); }
 .tt-poll-tracker.tt-tbl-stack .tt-date { display: block; margin-left: 0; line-height: 15px; }
