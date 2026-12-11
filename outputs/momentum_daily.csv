@@ -4404,3 +4404,8 @@ date,party,n_polls,up,down,mean_change,p,fires,flag_on
 2026-12-09,REF,3,0,3,-1.32,0.25,False,False
 2026-12-09,LD,3,1,0,0.74,1.0,False,False
 2026-12-09,GRN,3,1,0,0.55,1.0,False,False
+2026-12-10,LAB,4,2,2,-0.61,1.0,False,False
+2026-12-10,CON,4,1,2,-0.43,1.0,False,False
+2026-12-10,REF,4,0,3,-0.9,0.25,False,False
+2026-12-10,LD,4,1,2,-0.08,1.0,False,False
+2026-12-10,GRN,4,3,0,0.87,0.25,False,False

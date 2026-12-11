@@ -9815,3 +9815,898 @@ freshwater-2026-11-01,Vote_Intentions_squeezed_VALID,vi_headline_derived,Party (
 freshwater-2026-11-01,Vote_Intentions_squeezed_VALID,vi_headline_derived,Party (unlabelled),Liberal Democrats,party_unlabelled:liberal democrats,Other party or independent,OTH,0.0,,64.0,70.77382870352
 freshwater-2026-11-01,Vote_Intentions_squeezed_VALID,vi_headline_derived,Party (unlabelled),Green Party,party_unlabelled:green party,Other party or independent,OTH,0.0,,53.0,70.75274894463
 freshwater-2026-11-01,Vote_Intentions_squeezed_VALID,vi_headline_derived,Party (unlabelled),Other party or independent,party_unlabelled:other party or independent,Other party or independent,OTH,59.2949,,58.0,39.72157478382
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Total,Total,total,0 – Certain I WON’T vote,,7.1327,,1588.0,1588.0
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Gender,Male,sex:male,0 – Certain I WON’T vote,,5.5266,,729.0,784.8739796504
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Gender,Female,sex:female,0 – Certain I WON’T vote,,8.7023,,859.0,803.1260203496
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Age,Aged 18-34,age:aged 18-34,0 – Certain I WON’T vote,,7.7663,,504.0,427.83667725
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Age,Aged 35-54,age:aged 35-54,0 – Certain I WON’T vote,,5.8189,,543.0,532.1388370004
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Age,Aged 55+,age:aged 55+,0 – Certain I WON’T vote,,7.8142,,541.0,628.0244857496
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Income,"Less than £30,000","income:less than £30,000",0 – Certain I WON’T vote,,10.4957,,524.0,661.0284204553
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Income,"£30,000 - £59,999","income:£30,000 - £59,999",0 – Certain I WON’T vote,,4.8506,,514.0,494.9736551991
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Income,"£60,000 or higher","income:£60,000 or higher",0 – Certain I WON’T vote,,3.046,,486.0,345.8519528988
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,East England,region:east england,0 – Certain I WON’T vote,,4.1191,,105.0,152.6068
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,East Midlands,region:east midlands,0 – Certain I WON’T vote,,5.1184,,91.0,118.306
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,London,region:london,0 – Certain I WON’T vote,,4.1257,,503.0,214.5388
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,North East,region:north east,0 – Certain I WON’T vote,,6.2275,,49.0,65.2668
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,North West,region:north west,0 – Certain I WON’T vote,,4.5489,,144.0,179.6028
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,South East,region:south east,0 – Certain I WON’T vote,,5.8461,,169.0,222.9552
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,South West,region:south west,0 – Certain I WON’T vote,,11.3813,,109.0,136.0916
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,West Midlands,region:west midlands,0 – Certain I WON’T vote,,12.9435,,128.0,145.1432
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,Yorkshire and the Humber,region:yorkshire and the humber,0 – Certain I WON’T vote,,7.3367,,99.0,134.6624
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,Scotland,region:scotland,0 – Certain I WON’T vote,,6.3776,,98.0,101.7865578838
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,Wales,region:wales,0 – Certain I WON’T vote,,16.1419,,54.0,57.69717472688
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,Northern Ireland,region:northern ireland,0 – Certain I WON’T vote,,11.5357,,39.0,59.34266738933
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Party (unlabelled),Labour Party,party_unlabelled:labour party,0 – Certain I WON’T vote,,0.0,,529.0,401.3690276592
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Party (unlabelled),Conservative Party,party_unlabelled:conservative party,0 – Certain I WON’T vote,,0.0,,283.0,282.1776715437
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Party (unlabelled),Reform UK,party_unlabelled:reform uk,0 – Certain I WON’T vote,,0.0,,299.0,285.02982068
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Party (unlabelled),Liberal Democrats,party_unlabelled:liberal democrats,0 – Certain I WON’T vote,,0.0,,95.0,113.8107031566
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Party (unlabelled),Green Party,party_unlabelled:green party,0 – Certain I WON’T vote,,0.0,,149.0,176.0307046565
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Party (unlabelled),Other party or independent,party_unlabelled:other party or independent,0 – Certain I WON’T vote,,0.0,,93.0,112.3165403255
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Total,Total,total,1,,1.5236,,1588.0,1588.0
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Gender,Male,sex:male,1,,1.2215,,729.0,784.8739796504
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Gender,Female,sex:female,1,,1.8188,,859.0,803.1260203496
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Age,Aged 18-34,age:aged 18-34,1,,1.6714,,504.0,427.83667725
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Age,Aged 35-54,age:aged 35-54,1,,1.4158,,543.0,532.1388370004
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Age,Aged 55+,age:aged 55+,1,,1.5143,,541.0,628.0244857496
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Income,"Less than £30,000","income:less than £30,000",1,,1.0425,,524.0,661.0284204553
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Income,"£30,000 - £59,999","income:£30,000 - £59,999",1,,1.9485,,514.0,494.9736551991
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Income,"£60,000 or higher","income:£60,000 or higher",1,,2.2145,,486.0,345.8519528988
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,East England,region:east england,1,,3.7248,,105.0,152.6068
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,East Midlands,region:east midlands,1,,2.6827,,91.0,118.306
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,London,region:london,1,,0.5512,,503.0,214.5388
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,North East,region:north east,1,,0.0,,49.0,65.2668
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,North West,region:north west,1,,0.4407,,144.0,179.6028
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,South East,region:south east,1,,1.3155,,169.0,222.9552
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,South West,region:south west,1,,0.0,,109.0,136.0916
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,West Midlands,region:west midlands,1,,1.435,,128.0,145.1432
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,Yorkshire and the Humber,region:yorkshire and the humber,1,,5.0757,,99.0,134.6624
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,Scotland,region:scotland,1,,0.0,,98.0,101.7865578838
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,Wales,region:wales,1,,0.0,,54.0,57.69717472688
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,Northern Ireland,region:northern ireland,1,,2.5475,,39.0,59.34266738933
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Party (unlabelled),Labour Party,party_unlabelled:labour party,1,,0.6085,,529.0,401.3690276592
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Party (unlabelled),Conservative Party,party_unlabelled:conservative party,1,,1.1247,,283.0,282.1776715437
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Party (unlabelled),Reform UK,party_unlabelled:reform uk,1,,2.2702,,299.0,285.02982068
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Party (unlabelled),Liberal Democrats,party_unlabelled:liberal democrats,1,,1.0419,,95.0,113.8107031566
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Party (unlabelled),Green Party,party_unlabelled:green party,1,,2.3836,,149.0,176.0307046565
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Party (unlabelled),Other party or independent,party_unlabelled:other party or independent,1,,0.7379,,93.0,112.3165403255
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Total,Total,total,2,,0.9856,,1588.0,1588.0
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Gender,Male,sex:male,2,,0.9584,,729.0,784.8739796504
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Gender,Female,sex:female,2,,1.0122,,859.0,803.1260203496
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Age,Aged 18-34,age:aged 18-34,2,,0.6528,,504.0,427.83667725
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Age,Aged 35-54,age:aged 35-54,2,,1.2109,,543.0,532.1388370004
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Age,Aged 55+,age:aged 55+,2,,1.0214,,541.0,628.0244857496
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Income,"Less than £30,000","income:less than £30,000",2,,1.4088,,524.0,661.0284204553
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Income,"£30,000 - £59,999","income:£30,000 - £59,999",2,,1.2806,,514.0,494.9736551991
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Income,"£60,000 or higher","income:£60,000 or higher",2,,0.0,,486.0,345.8519528988
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,East England,region:east england,2,,0.0,,105.0,152.6068
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,East Midlands,region:east midlands,2,,2.4135,,91.0,118.306
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,London,region:london,2,,0.6822,,503.0,214.5388
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,North East,region:north east,2,,0.0,,49.0,65.2668
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,North West,region:north west,2,,2.0872,,144.0,179.6028
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,South East,region:south east,2,,0.5176,,169.0,222.9552
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,South West,region:south west,2,,0.4864,,109.0,136.0916
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,West Midlands,region:west midlands,2,,0.8014,,128.0,145.1432
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,Yorkshire and the Humber,region:yorkshire and the humber,2,,3.4193,,99.0,134.6624
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,Scotland,region:scotland,2,,0.0,,98.0,101.7865578838
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,Wales,region:wales,2,,0.0,,54.0,57.69717472688
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,Northern Ireland,region:northern ireland,2,,0.0,,39.0,59.34266738933
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Party (unlabelled),Labour Party,party_unlabelled:labour party,2,,0.5507,,529.0,401.3690276592
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Party (unlabelled),Conservative Party,party_unlabelled:conservative party,2,,1.3266,,283.0,282.1776715437
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Party (unlabelled),Reform UK,party_unlabelled:reform uk,2,,0.4696,,299.0,285.02982068
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Party (unlabelled),Liberal Democrats,party_unlabelled:liberal democrats,2,,0.0,,95.0,113.8107031566
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Party (unlabelled),Green Party,party_unlabelled:green party,2,,2.5239,,149.0,176.0307046565
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Party (unlabelled),Other party or independent,party_unlabelled:other party or independent,2,,2.1363,,93.0,112.3165403255
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Total,Total,total,3,,1.801,,1588.0,1588.0
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Gender,Male,sex:male,3,,2.0927,,729.0,784.8739796504
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Gender,Female,sex:female,3,,1.516,,859.0,803.1260203496
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Age,Aged 18-34,age:aged 18-34,3,,3.4879,,504.0,427.83667725
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Age,Aged 35-54,age:aged 35-54,3,,2.0554,,543.0,532.1388370004
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Age,Aged 55+,age:aged 55+,3,,0.4363,,541.0,628.0244857496
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Income,"Less than £30,000","income:less than £30,000",3,,1.9445,,524.0,661.0284204553
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Income,"£30,000 - £59,999","income:£30,000 - £59,999",3,,2.2923,,514.0,494.9736551991
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Income,"£60,000 or higher","income:£60,000 or higher",3,,1.153,,486.0,345.8519528988
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,East England,region:east england,3,,1.1582,,105.0,152.6068
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,East Midlands,region:east midlands,3,,1.367,,91.0,118.306
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,London,region:london,3,,0.8245,,503.0,214.5388
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,North East,region:north east,3,,0.0,,49.0,65.2668
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,North West,region:north west,3,,2.0939,,144.0,179.6028
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,South East,region:south east,3,,3.7732,,169.0,222.9552
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,South West,region:south west,3,,0.0,,109.0,136.0916
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,West Midlands,region:west midlands,3,,3.7854,,128.0,145.1432
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,Yorkshire and the Humber,region:yorkshire and the humber,3,,2.0374,,99.0,134.6624
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,Scotland,region:scotland,3,,1.7457,,98.0,101.7865578838
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,Wales,region:wales,3,,0.0,,54.0,57.69717472688
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,Northern Ireland,region:northern ireland,3,,2.121,,39.0,59.34266738933
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Party (unlabelled),Labour Party,party_unlabelled:labour party,3,,0.9913,,529.0,401.3690276592
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Party (unlabelled),Conservative Party,party_unlabelled:conservative party,3,,0.5209,,283.0,282.1776715437
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Party (unlabelled),Reform UK,party_unlabelled:reform uk,3,,0.4046,,299.0,285.02982068
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Party (unlabelled),Liberal Democrats,party_unlabelled:liberal democrats,3,,1.9853,,95.0,113.8107031566
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Party (unlabelled),Green Party,party_unlabelled:green party,3,,4.1781,,149.0,176.0307046565
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Party (unlabelled),Other party or independent,party_unlabelled:other party or independent,3,,3.5603,,93.0,112.3165403255
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Total,Total,total,4,,1.035,,1588.0,1588.0
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Gender,Male,sex:male,4,,1.4738,,729.0,784.8739796504
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Gender,Female,sex:female,4,,0.6062,,859.0,803.1260203496
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Age,Aged 18-34,age:aged 18-34,4,,2.556,,504.0,427.83667725
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Age,Aged 35-54,age:aged 35-54,4,,0.7882,,543.0,532.1388370004
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Age,Aged 55+,age:aged 55+,4,,0.208,,541.0,628.0244857496
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Income,"Less than £30,000","income:less than £30,000",4,,0.916,,524.0,661.0284204553
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Income,"£30,000 - £59,999","income:£30,000 - £59,999",4,,1.5584,,514.0,494.9736551991
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Income,"£60,000 or higher","income:£60,000 or higher",4,,0.7714,,486.0,345.8519528988
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,East England,region:east england,4,,0.0,,105.0,152.6068
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,East Midlands,region:east midlands,4,,0.0,,91.0,118.306
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,London,region:london,4,,2.4913,,503.0,214.5388
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,North East,region:north east,4,,0.0,,49.0,65.2668
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,North West,region:north west,4,,1.5017,,144.0,179.6028
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,South East,region:south east,4,,1.888,,169.0,222.9552
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,South West,region:south west,4,,0.0,,109.0,136.0916
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,West Midlands,region:west midlands,4,,2.8834,,128.0,145.1432
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,Yorkshire and the Humber,region:yorkshire and the humber,4,,0.0,,99.0,134.6624
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,Scotland,region:scotland,4,,0.0,,98.0,101.7865578838
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,Wales,region:wales,4,,0.0,,54.0,57.69717472688
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,Northern Ireland,region:northern ireland,4,,0.0,,39.0,59.34266738933
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Party (unlabelled),Labour Party,party_unlabelled:labour party,4,,0.2931,,529.0,401.3690276592
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Party (unlabelled),Conservative Party,party_unlabelled:conservative party,4,,1.7335,,283.0,282.1776715437
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Party (unlabelled),Reform UK,party_unlabelled:reform uk,4,,0.1844,,299.0,285.02982068
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Party (unlabelled),Liberal Democrats,party_unlabelled:liberal democrats,4,,2.8676,,95.0,113.8107031566
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Party (unlabelled),Green Party,party_unlabelled:green party,4,,3.7376,,149.0,176.0307046565
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Party (unlabelled),Other party or independent,party_unlabelled:other party or independent,4,,0.0,,93.0,112.3165403255
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Total,Total,total,5 – About 50/50,,9.1968,,1588.0,1588.0
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Gender,Male,sex:male,5 – About 50/50,,7.5921,,729.0,784.8739796504
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Gender,Female,sex:female,5 – About 50/50,,10.765,,859.0,803.1260203496
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Age,Aged 18-34,age:aged 18-34,5 – About 50/50,,12.7719,,504.0,427.83667725
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Age,Aged 35-54,age:aged 35-54,5 – About 50/50,,12.7401,,543.0,532.1388370004
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Age,Aged 55+,age:aged 55+,5 – About 50/50,,3.759,,541.0,628.0244857496
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Income,"Less than £30,000","income:less than £30,000",5 – About 50/50,,11.7335,,524.0,661.0284204553
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Income,"£30,000 - £59,999","income:£30,000 - £59,999",5 – About 50/50,,5.6817,,514.0,494.9736551991
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Income,"£60,000 or higher","income:£60,000 or higher",5 – About 50/50,,6.1265,,486.0,345.8519528988
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,East England,region:east england,5 – About 50/50,,13.4134,,105.0,152.6068
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,East Midlands,region:east midlands,5 – About 50/50,,16.4504,,91.0,118.306
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,London,region:london,5 – About 50/50,,9.8313,,503.0,214.5388
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,North East,region:north east,5 – About 50/50,,15.4955,,49.0,65.2668
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,North West,region:north west,5 – About 50/50,,8.3406,,144.0,179.6028
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,South East,region:south east,5 – About 50/50,,4.5248,,169.0,222.9552
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,South West,region:south west,5 – About 50/50,,5.7164,,109.0,136.0916
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,West Midlands,region:west midlands,5 – About 50/50,,6.5981,,128.0,145.1432
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,Yorkshire and the Humber,region:yorkshire and the humber,5 – About 50/50,,12.5283,,99.0,134.6624
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,Scotland,region:scotland,5 – About 50/50,,4.9115,,98.0,101.7865578838
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,Wales,region:wales,5 – About 50/50,,4.6356,,54.0,57.69717472688
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,Northern Ireland,region:northern ireland,5 – About 50/50,,13.3785,,39.0,59.34266738933
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Party (unlabelled),Labour Party,party_unlabelled:labour party,5 – About 50/50,,9.8172,,529.0,401.3690276592
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Party (unlabelled),Conservative Party,party_unlabelled:conservative party,5 – About 50/50,,6.2912,,283.0,282.1776715437
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Party (unlabelled),Reform UK,party_unlabelled:reform uk,5 – About 50/50,,11.6003,,299.0,285.02982068
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Party (unlabelled),Liberal Democrats,party_unlabelled:liberal democrats,5 – About 50/50,,2.5123,,95.0,113.8107031566
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Party (unlabelled),Green Party,party_unlabelled:green party,5 – About 50/50,,9.034,,149.0,176.0307046565
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Party (unlabelled),Other party or independent,party_unlabelled:other party or independent,5 – About 50/50,,3.6228,,93.0,112.3165403255
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Total,Total,total,6,,2.2836,,1588.0,1588.0
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Gender,Male,sex:male,6,,2.3261,,729.0,784.8739796504
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Gender,Female,sex:female,6,,2.242,,859.0,803.1260203496
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Age,Aged 18-34,age:aged 18-34,6,,4.5459,,504.0,427.83667725
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Age,Aged 35-54,age:aged 35-54,6,,2.1612,,543.0,532.1388370004
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Age,Aged 55+,age:aged 55+,6,,0.846,,541.0,628.0244857496
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Income,"Less than £30,000","income:less than £30,000",6,,3.1145,,524.0,661.0284204553
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Income,"£30,000 - £59,999","income:£30,000 - £59,999",6,,2.8262,,514.0,494.9736551991
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Income,"£60,000 or higher","income:£60,000 or higher",6,,0.4875,,486.0,345.8519528988
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,East England,region:east england,6,,0.3758,,105.0,152.6068
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,East Midlands,region:east midlands,6,,1.9749,,91.0,118.306
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,London,region:london,6,,2.2736,,503.0,214.5388
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,North East,region:north east,6,,2.6529,,49.0,65.2668
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,North West,region:north west,6,,4.1687,,144.0,179.6028
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,South East,region:south east,6,,2.3949,,169.0,222.9552
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,South West,region:south west,6,,0.0,,109.0,136.0916
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,West Midlands,region:west midlands,6,,6.1063,,128.0,145.1432
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,Yorkshire and the Humber,region:yorkshire and the humber,6,,1.3835,,99.0,134.6624
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,Scotland,region:scotland,6,,1.3523,,98.0,101.7865578838
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,Wales,region:wales,6,,3.1454,,54.0,57.69717472688
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,Northern Ireland,region:northern ireland,6,,0.0,,39.0,59.34266738933
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Party (unlabelled),Labour Party,party_unlabelled:labour party,6,,2.7844,,529.0,401.3690276592
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Party (unlabelled),Conservative Party,party_unlabelled:conservative party,6,,1.1443,,283.0,282.1776715437
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Party (unlabelled),Reform UK,party_unlabelled:reform uk,6,,2.9033,,299.0,285.02982068
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Party (unlabelled),Liberal Democrats,party_unlabelled:liberal democrats,6,,1.7198,,95.0,113.8107031566
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Party (unlabelled),Green Party,party_unlabelled:green party,6,,5.0718,,149.0,176.0307046565
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Party (unlabelled),Other party or independent,party_unlabelled:other party or independent,6,,0.7001,,93.0,112.3165403255
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Total,Total,total,7,,3.94,,1588.0,1588.0
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Gender,Male,sex:male,7,,3.2361,,729.0,784.8739796504
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Gender,Female,sex:female,7,,4.6279,,859.0,803.1260203496
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Age,Aged 18-34,age:aged 18-34,7,,3.9304,,504.0,427.83667725
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Age,Aged 35-54,age:aged 35-54,7,,3.7303,,543.0,532.1388370004
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Age,Aged 55+,age:aged 55+,7,,4.1241,,541.0,628.0244857496
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Income,"Less than £30,000","income:less than £30,000",7,,4.8934,,524.0,661.0284204553
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Income,"£30,000 - £59,999","income:£30,000 - £59,999",7,,3.1023,,514.0,494.9736551991
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Income,"£60,000 or higher","income:£60,000 or higher",7,,3.654,,486.0,345.8519528988
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,East England,region:east england,7,,6.2782,,105.0,152.6068
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,East Midlands,region:east midlands,7,,2.0482,,91.0,118.306
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,London,region:london,7,,4.0077,,503.0,214.5388
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,North East,region:north east,7,,5.7346,,49.0,65.2668
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,North West,region:north west,7,,2.7219,,144.0,179.6028
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,South East,region:south east,7,,3.6705,,169.0,222.9552
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,South West,region:south west,7,,6.0313,,109.0,136.0916
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,West Midlands,region:west midlands,7,,4.2929,,128.0,145.1432
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,Yorkshire and the Humber,region:yorkshire and the humber,7,,3.434,,99.0,134.6624
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,Scotland,region:scotland,7,,2.6496,,98.0,101.7865578838
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,Wales,region:wales,7,,3.3888,,54.0,57.69717472688
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,Northern Ireland,region:northern ireland,7,,2.4169,,39.0,59.34266738933
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Party (unlabelled),Labour Party,party_unlabelled:labour party,7,,4.6643,,529.0,401.3690276592
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Party (unlabelled),Conservative Party,party_unlabelled:conservative party,7,,5.8798,,283.0,282.1776715437
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Party (unlabelled),Reform UK,party_unlabelled:reform uk,7,,5.2008,,299.0,285.02982068
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Party (unlabelled),Liberal Democrats,party_unlabelled:liberal democrats,7,,2.5597,,95.0,113.8107031566
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Party (unlabelled),Green Party,party_unlabelled:green party,7,,2.8481,,149.0,176.0307046565
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Party (unlabelled),Other party or independent,party_unlabelled:other party or independent,7,,2.4012,,93.0,112.3165403255
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Total,Total,total,8,,9.4685,,1588.0,1588.0
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Gender,Male,sex:male,8,,8.1329,,729.0,784.8739796504
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Gender,Female,sex:female,8,,10.7736,,859.0,803.1260203496
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Age,Aged 18-34,age:aged 18-34,8,,14.2678,,504.0,427.83667725
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Age,Aged 35-54,age:aged 35-54,8,,9.0745,,543.0,532.1388370004
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Age,Aged 55+,age:aged 55+,8,,6.5328,,541.0,628.0244857496
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Income,"Less than £30,000","income:less than £30,000",8,,9.0676,,524.0,661.0284204553
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Income,"£30,000 - £59,999","income:£30,000 - £59,999",8,,8.4278,,514.0,494.9736551991
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Income,"£60,000 or higher","income:£60,000 or higher",8,,9.6224,,486.0,345.8519528988
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,East England,region:east england,8,,14.0856,,105.0,152.6068
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,East Midlands,region:east midlands,8,,13.1978,,91.0,118.306
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,London,region:london,8,,11.2177,,503.0,214.5388
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,North East,region:north east,8,,5.2698,,49.0,65.2668
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,North West,region:north west,8,,7.4596,,144.0,179.6028
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,South East,region:south east,8,,5.1876,,169.0,222.9552
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,South West,region:south west,8,,14.0091,,109.0,136.0916
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,West Midlands,region:west midlands,8,,10.2264,,128.0,145.1432
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,Yorkshire and the Humber,region:yorkshire and the humber,8,,6.7778,,99.0,134.6624
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,Scotland,region:scotland,8,,10.102,,98.0,101.7865578838
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,Wales,region:wales,8,,6.4753,,54.0,57.69717472688
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,Northern Ireland,region:northern ireland,8,,6.2802,,39.0,59.34266738933
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Party (unlabelled),Labour Party,party_unlabelled:labour party,8,,12.6619,,529.0,401.3690276592
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Party (unlabelled),Conservative Party,party_unlabelled:conservative party,8,,8.0304,,283.0,282.1776715437
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Party (unlabelled),Reform UK,party_unlabelled:reform uk,8,,9.5664,,299.0,285.02982068
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Party (unlabelled),Liberal Democrats,party_unlabelled:liberal democrats,8,,15.3873,,95.0,113.8107031566
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Party (unlabelled),Green Party,party_unlabelled:green party,8,,9.4521,,149.0,176.0307046565
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Party (unlabelled),Other party or independent,party_unlabelled:other party or independent,8,,6.4582,,93.0,112.3165403255
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Total,Total,total,9,,9.9213,,1588.0,1588.0
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Gender,Male,sex:male,9,,12.428,,729.0,784.8739796504
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Gender,Female,sex:female,9,,7.4715,,859.0,803.1260203496
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Age,Aged 18-34,age:aged 18-34,9,,7.3433,,504.0,427.83667725
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Age,Aged 35-54,age:aged 35-54,9,,12.1736,,543.0,532.1388370004
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Age,Aged 55+,age:aged 55+,9,,9.769,,541.0,628.0244857496
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Income,"Less than £30,000","income:less than £30,000",9,,8.8865,,524.0,661.0284204553
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Income,"£30,000 - £59,999","income:£30,000 - £59,999",9,,10.8439,,514.0,494.9736551991
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Income,"£60,000 or higher","income:£60,000 or higher",9,,11.7273,,486.0,345.8519528988
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,East England,region:east england,9,,8.109,,105.0,152.6068
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,East Midlands,region:east midlands,9,,12.1026,,91.0,118.306
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,London,region:london,9,,9.3931,,503.0,214.5388
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,North East,region:north east,9,,8.232,,49.0,65.2668
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,North West,region:north west,9,,10.2723,,144.0,179.6028
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,South East,region:south east,9,,8.251,,169.0,222.9552
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,South West,region:south west,9,,13.7083,,109.0,136.0916
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,West Midlands,region:west midlands,9,,13.9961,,128.0,145.1432
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,Yorkshire and the Humber,region:yorkshire and the humber,9,,10.5989,,99.0,134.6624
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,Scotland,region:scotland,9,,7.8685,,98.0,101.7865578838
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,Wales,region:wales,9,,0.8686,,54.0,57.69717472688
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,Northern Ireland,region:northern ireland,9,,11.3469,,39.0,59.34266738933
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Party (unlabelled),Labour Party,party_unlabelled:labour party,9,,11.2242,,529.0,401.3690276592
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Party (unlabelled),Conservative Party,party_unlabelled:conservative party,9,,10.507,,283.0,282.1776715437
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Party (unlabelled),Reform UK,party_unlabelled:reform uk,9,,8.6262,,299.0,285.02982068
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Party (unlabelled),Liberal Democrats,party_unlabelled:liberal democrats,9,,4.727,,95.0,113.8107031566
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Party (unlabelled),Green Party,party_unlabelled:green party,9,,9.6475,,149.0,176.0307046565
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Party (unlabelled),Other party or independent,party_unlabelled:other party or independent,9,,22.7525,,93.0,112.3165403255
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Total,Total,total,10 – Certain I WILL vote,,52.712,,1588.0,1588.0
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Gender,Male,sex:male,10 – Certain I WILL vote,,55.0117,,729.0,784.8739796504
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Gender,Female,sex:female,10 – Certain I WILL vote,,50.4645,,859.0,803.1260203496
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Age,Aged 18-34,age:aged 18-34,10 – Certain I WILL vote,,41.0061,,504.0,427.83667725
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Age,Aged 35-54,age:aged 35-54,10 – Certain I WILL vote,,48.8311,,543.0,532.1388370004
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Age,Aged 55+,age:aged 55+,10 – Certain I WILL vote,,63.9748,,541.0,628.0244857496
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Income,"Less than £30,000","income:less than £30,000",10 – Certain I WILL vote,,46.4969,,524.0,661.0284204553
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Income,"£30,000 - £59,999","income:£30,000 - £59,999",10 – Certain I WILL vote,,57.1878,,514.0,494.9736551991
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Income,"£60,000 or higher","income:£60,000 or higher",10 – Certain I WILL vote,,61.1974,,486.0,345.8519528988
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,East England,region:east england,10 – Certain I WILL vote,,48.7358,,105.0,152.6068
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,East Midlands,region:east midlands,10 – Certain I WILL vote,,42.6447,,91.0,118.306
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,London,region:london,10 – Certain I WILL vote,,54.6017,,503.0,214.5388
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,North East,region:north east,10 – Certain I WILL vote,,56.3876,,49.0,65.2668
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,North West,region:north west,10 – Certain I WILL vote,,56.3645,,144.0,179.6028
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,South East,region:south east,10 – Certain I WILL vote,,62.6308,,169.0,222.9552
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,South West,region:south west,10 – Certain I WILL vote,,48.6671,,109.0,136.0916
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,West Midlands,region:west midlands,10 – Certain I WILL vote,,36.9314,,128.0,145.1432
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,Yorkshire and the Humber,region:yorkshire and the humber,10 – Certain I WILL vote,,47.4085,,99.0,134.6624
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,Scotland,region:scotland,10 – Certain I WILL vote,,64.9929,,98.0,101.7865578838
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,Wales,region:wales,10 – Certain I WILL vote,,65.3445,,54.0,57.69717472688
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Region,Northern Ireland,region:northern ireland,10 – Certain I WILL vote,,50.3733,,39.0,59.34266738933
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Party (unlabelled),Labour Party,party_unlabelled:labour party,10 – Certain I WILL vote,,56.4044,,529.0,401.3690276592
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Party (unlabelled),Conservative Party,party_unlabelled:conservative party,10 – Certain I WILL vote,,63.4414,,283.0,282.1776715437
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Party (unlabelled),Reform UK,party_unlabelled:reform uk,10 – Certain I WILL vote,,58.7743,,299.0,285.02982068
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Party (unlabelled),Liberal Democrats,party_unlabelled:liberal democrats,10 – Certain I WILL vote,,67.1991,,95.0,113.8107031566
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Party (unlabelled),Green Party,party_unlabelled:green party,10 – Certain I WILL vote,,51.1234,,149.0,176.0307046565
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,Party (unlabelled),Other party or independent,party_unlabelled:other party or independent,10 – Certain I WILL vote,,57.6308,,93.0,112.3165403255
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Total,Total,total,Labour Party,LAB,26.4598,,1052.0,957.989267395
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Gender,Male,sex:male,Labour Party,LAB,27.8997,,516.0,504.4557459268
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Gender,Female,sex:female,Labour Party,LAB,24.8582,,536.0,453.5335214682
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Age,Aged 18-34,age:aged 18-34,Labour Party,LAB,35.1401,,279.0,202.0867139045
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Age,Aged 35-54,age:aged 35-54,Labour Party,LAB,31.4057,,353.0,308.5994515281
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Age,Aged 55+,age:aged 55+,Labour Party,LAB,19.1259,,420.0,447.3031019623
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Income,"Less than £30,000","income:less than £30,000",Labour Party,LAB,23.1835,,301.0,349.4078947072
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Income,"£30,000 - £59,999","income:£30,000 - £59,999",Labour Party,LAB,25.5535,,353.0,324.7108223633
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Income,"£60,000 or higher","income:£60,000 or higher",Labour Party,LAB,33.3401,,366.0,244.3051052458
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,East England,region:east england,Labour Party,LAB,27.0061,,69.0,86.74916337157
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,East Midlands,region:east midlands,Labour Party,LAB,23.7278,,53.0,64.76929261366
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,London,region:london,Labour Party,LAB,34.0071,,344.0,137.2935897255
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,North East,region:north east,Labour Party,LAB,38.2565,,33.0,42.17514779388
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,North West,region:north west,Labour Party,LAB,45.2413,,105.0,119.6815039071
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,South East,region:south east,Labour Party,LAB,13.4412,,125.0,158.0346730981
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,South West,region:south west,Labour Party,LAB,17.3389,,71.0,84.88778230084
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,West Midlands,region:west midlands,Labour Party,LAB,30.5443,,74.0,73.91780464949
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,Yorkshire and the Humber,region:yorkshire and the humber,Labour Party,LAB,20.3033,,64.0,78.11421461927
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,Scotland,region:scotland,Labour Party,LAB,20.5582,,74.0,74.16303270212
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,Wales,region:wales,Labour Party,LAB,21.1287,,40.0,38.20306261344
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Party (unlabelled),Labour Party,party_unlabelled:labour party,Labour Party,LAB,94.9048,,375.0,267.0905777561
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Party (unlabelled),Conservative Party,party_unlabelled:conservative party,Labour Party,LAB,0.0,,213.0,206.3130871532
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Party (unlabelled),Reform UK,party_unlabelled:reform uk,Labour Party,LAB,0.0,,212.0,190.053422204
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Party (unlabelled),Liberal Democrats,party_unlabelled:liberal democrats,Labour Party,LAB,0.0,,66.0,81.8597079287
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Party (unlabelled),Green Party,party_unlabelled:green party,Labour Party,LAB,0.0,,99.0,106.9753997075
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Party (unlabelled),Other party or independent,party_unlabelled:other party or independent,Labour Party,LAB,0.0,,64.0,63.73731332858
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Total,Total,total,Conservative Party,CON,19.7145,,1052.0,957.989267395
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Gender,Male,sex:male,Conservative Party,CON,21.0189,,516.0,504.4557459268
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Gender,Female,sex:female,Conservative Party,CON,18.2638,,536.0,453.5335214682
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Age,Aged 18-34,age:aged 18-34,Conservative Party,CON,12.8169,,279.0,202.0867139045
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Age,Aged 35-54,age:aged 35-54,Conservative Party,CON,14.4996,,353.0,308.5994515281
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Age,Aged 55+,age:aged 55+,Conservative Party,CON,26.4287,,420.0,447.3031019623
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Income,"Less than £30,000","income:less than £30,000",Conservative Party,CON,15.3626,,301.0,349.4078947072
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Income,"£30,000 - £59,999","income:£30,000 - £59,999",Conservative Party,CON,23.3351,,353.0,324.7108223633
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Income,"£60,000 or higher","income:£60,000 or higher",Conservative Party,CON,18.7342,,366.0,244.3051052458
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,East England,region:east england,Conservative Party,CON,22.5679,,69.0,86.74916337157
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,East Midlands,region:east midlands,Conservative Party,CON,23.8925,,53.0,64.76929261366
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,London,region:london,Conservative Party,CON,19.076,,344.0,137.2935897255
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,North East,region:north east,Conservative Party,CON,12.3735,,33.0,42.17514779388
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,North West,region:north west,Conservative Party,CON,15.2995,,105.0,119.6815039071
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,South East,region:south east,Conservative Party,CON,24.8947,,125.0,158.0346730981
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,South West,region:south west,Conservative Party,CON,28.1239,,71.0,84.88778230084
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,West Midlands,region:west midlands,Conservative Party,CON,16.6275,,74.0,73.91780464949
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,Yorkshire and the Humber,region:yorkshire and the humber,Conservative Party,CON,15.3102,,64.0,78.11421461927
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,Scotland,region:scotland,Conservative Party,CON,13.4645,,74.0,74.16303270212
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,Wales,region:wales,Conservative Party,CON,17.3798,,40.0,38.20306261344
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Party (unlabelled),Labour Party,party_unlabelled:labour party,Conservative Party,CON,0.0,,375.0,267.0905777561
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Party (unlabelled),Conservative Party,party_unlabelled:conservative party,Conservative Party,CON,91.5421,,213.0,206.3130871532
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Party (unlabelled),Reform UK,party_unlabelled:reform uk,Conservative Party,CON,0.0,,212.0,190.053422204
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Party (unlabelled),Liberal Democrats,party_unlabelled:liberal democrats,Conservative Party,CON,0.0,,66.0,81.8597079287
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Party (unlabelled),Green Party,party_unlabelled:green party,Conservative Party,CON,0.0,,99.0,106.9753997075
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Party (unlabelled),Other party or independent,party_unlabelled:other party or independent,Conservative Party,CON,0.0,,64.0,63.73731332858
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Total,Total,total,Reform UK,REF,19.0196,,1052.0,957.989267395
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Gender,Male,sex:male,Reform UK,REF,21.451,,516.0,504.4557459268
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Gender,Female,sex:female,Reform UK,REF,16.3151,,536.0,453.5335214682
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Age,Aged 18-34,age:aged 18-34,Reform UK,REF,13.9689,,279.0,202.0867139045
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Age,Aged 35-54,age:aged 35-54,Reform UK,REF,17.0439,,353.0,308.5994515281
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Age,Aged 55+,age:aged 55+,Reform UK,REF,22.6645,,420.0,447.3031019623
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Income,"Less than £30,000","income:less than £30,000",Reform UK,REF,23.8652,,301.0,349.4078947072
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Income,"£30,000 - £59,999","income:£30,000 - £59,999",Reform UK,REF,16.8677,,353.0,324.7108223633
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Income,"£60,000 or higher","income:£60,000 or higher",Reform UK,REF,16.6096,,366.0,244.3051052458
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,East England,region:east england,Reform UK,REF,25.7405,,69.0,86.74916337157
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,East Midlands,region:east midlands,Reform UK,REF,15.4271,,53.0,64.76929261366
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,London,region:london,Reform UK,REF,15.5665,,344.0,137.2935897255
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,North East,region:north east,Reform UK,REF,20.3364,,33.0,42.17514779388
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,North West,region:north west,Reform UK,REF,23.9333,,105.0,119.6815039071
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,South East,region:south east,Reform UK,REF,18.6146,,125.0,158.0346730981
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,South West,region:south west,Reform UK,REF,16.162,,71.0,84.88778230084
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,West Midlands,region:west midlands,Reform UK,REF,17.1615,,74.0,73.91780464949
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,Yorkshire and the Humber,region:yorkshire and the humber,Reform UK,REF,20.5361,,64.0,78.11421461927
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,Scotland,region:scotland,Reform UK,REF,12.6146,,74.0,74.16303270212
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,Wales,region:wales,Reform UK,REF,26.3642,,40.0,38.20306261344
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Party (unlabelled),Labour Party,party_unlabelled:labour party,Reform UK,REF,0.0,,375.0,267.0905777561
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Party (unlabelled),Conservative Party,party_unlabelled:conservative party,Reform UK,REF,0.0,,213.0,206.3130871532
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Party (unlabelled),Reform UK,party_unlabelled:reform uk,Reform UK,REF,95.8707,,212.0,190.053422204
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Party (unlabelled),Liberal Democrats,party_unlabelled:liberal democrats,Reform UK,REF,0.0,,66.0,81.8597079287
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Party (unlabelled),Green Party,party_unlabelled:green party,Reform UK,REF,0.0,,99.0,106.9753997075
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Party (unlabelled),Other party or independent,party_unlabelled:other party or independent,Reform UK,REF,0.0,,64.0,63.73731332858
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Total,Total,total,The Green Party,GRN,11.0888,,1052.0,957.989267395
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Gender,Male,sex:male,The Green Party,GRN,10.5707,,516.0,504.4557459268
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Gender,Female,sex:female,The Green Party,GRN,11.6651,,536.0,453.5335214682
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Age,Aged 18-34,age:aged 18-34,The Green Party,GRN,20.5242,,279.0,202.0867139045
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Age,Aged 35-54,age:aged 35-54,The Green Party,GRN,10.6298,,353.0,308.5994515281
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Age,Aged 55+,age:aged 55+,The Green Party,GRN,7.1427,,420.0,447.3031019623
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Income,"Less than £30,000","income:less than £30,000",The Green Party,GRN,11.6208,,301.0,349.4078947072
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Income,"£30,000 - £59,999","income:£30,000 - £59,999",The Green Party,GRN,8.7562,,353.0,324.7108223633
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Income,"£60,000 or higher","income:£60,000 or higher",The Green Party,GRN,13.4528,,366.0,244.3051052458
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,East England,region:east england,The Green Party,GRN,4.7747,,69.0,86.74916337157
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,East Midlands,region:east midlands,The Green Party,GRN,20.1167,,53.0,64.76929261366
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,London,region:london,The Green Party,GRN,19.5214,,344.0,137.2935897255
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,North East,region:north east,The Green Party,GRN,13.8672,,33.0,42.17514779388
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,North West,region:north west,The Green Party,GRN,4.1601,,105.0,119.6815039071
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,South East,region:south east,The Green Party,GRN,13.0797,,125.0,158.0346730981
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,South West,region:south west,The Green Party,GRN,12.0237,,71.0,84.88778230084
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,West Midlands,region:west midlands,The Green Party,GRN,2.9703,,74.0,73.91780464949
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,Yorkshire and the Humber,region:yorkshire and the humber,The Green Party,GRN,12.4451,,64.0,78.11421461927
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,Scotland,region:scotland,The Green Party,GRN,10.3657,,74.0,74.16303270212
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,Wales,region:wales,The Green Party,GRN,2.4802,,40.0,38.20306261344
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Party (unlabelled),Labour Party,party_unlabelled:labour party,The Green Party,GRN,0.0,,375.0,267.0905777561
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Party (unlabelled),Conservative Party,party_unlabelled:conservative party,The Green Party,GRN,0.0,,213.0,206.3130871532
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Party (unlabelled),Reform UK,party_unlabelled:reform uk,The Green Party,GRN,0.0,,212.0,190.053422204
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Party (unlabelled),Liberal Democrats,party_unlabelled:liberal democrats,The Green Party,GRN,0.0,,66.0,81.8597079287
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Party (unlabelled),Green Party,party_unlabelled:green party,The Green Party,GRN,99.3029,,99.0,106.9753997075
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Party (unlabelled),Other party or independent,party_unlabelled:other party or independent,The Green Party,GRN,0.0,,64.0,63.73731332858
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Total,Total,total,Liberal Democrats,LD,8.3851,,1052.0,957.989267395
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Gender,Male,sex:male,Liberal Democrats,LD,6.1925,,516.0,504.4557459268
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Gender,Female,sex:female,Liberal Democrats,LD,10.8239,,536.0,453.5335214682
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Age,Aged 18-34,age:aged 18-34,Liberal Democrats,LD,9.2349,,279.0,202.0867139045
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Age,Aged 35-54,age:aged 35-54,Liberal Democrats,LD,9.0592,,353.0,308.5994515281
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Age,Aged 55+,age:aged 55+,Liberal Democrats,LD,7.5361,,420.0,447.3031019623
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Income,"Less than £30,000","income:less than £30,000",Liberal Democrats,LD,6.0601,,301.0,349.4078947072
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Income,"£30,000 - £59,999","income:£30,000 - £59,999",Liberal Democrats,LD,10.8174,,353.0,324.7108223633
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Income,"£60,000 or higher","income:£60,000 or higher",Liberal Democrats,LD,9.7585,,366.0,244.3051052458
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,East England,region:east england,Liberal Democrats,LD,13.1077,,69.0,86.74916337157
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,East Midlands,region:east midlands,Liberal Democrats,LD,9.204,,53.0,64.76929261366
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,London,region:london,Liberal Democrats,LD,6.6914,,344.0,137.2935897255
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,North East,region:north east,Liberal Democrats,LD,15.1663,,33.0,42.17514779388
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,North West,region:north west,Liberal Democrats,LD,4.2598,,105.0,119.6815039071
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,South East,region:south east,Liberal Democrats,LD,8.6783,,125.0,158.0346730981
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,South West,region:south west,Liberal Democrats,LD,19.9502,,71.0,84.88778230084
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,West Midlands,region:west midlands,Liberal Democrats,LD,8.2961,,74.0,73.91780464949
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,Yorkshire and the Humber,region:yorkshire and the humber,Liberal Democrats,LD,2.2156,,64.0,78.11421461927
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,Scotland,region:scotland,Liberal Democrats,LD,5.126,,74.0,74.16303270212
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,Wales,region:wales,Liberal Democrats,LD,0.0,,40.0,38.20306261344
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Party (unlabelled),Labour Party,party_unlabelled:labour party,Liberal Democrats,LD,0.0,,375.0,267.0905777561
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Party (unlabelled),Conservative Party,party_unlabelled:conservative party,Liberal Democrats,LD,0.0,,213.0,206.3130871532
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Party (unlabelled),Reform UK,party_unlabelled:reform uk,Liberal Democrats,LD,0.0,,212.0,190.053422204
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Party (unlabelled),Liberal Democrats,party_unlabelled:liberal democrats,Liberal Democrats,LD,98.1292,,66.0,81.8597079287
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Party (unlabelled),Green Party,party_unlabelled:green party,Liberal Democrats,LD,0.0,,99.0,106.9753997075
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Party (unlabelled),Other party or independent,party_unlabelled:other party or independent,Liberal Democrats,LD,0.0,,64.0,63.73731332858
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Total,Total,total,Scottish National Party,SNP,2.2695,,1052.0,957.989267395
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Gender,Male,sex:male,Scottish National Party,SNP,2.6265,,516.0,504.4557459268
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Gender,Female,sex:female,Scottish National Party,SNP,1.8725,,536.0,453.5335214682
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Age,Aged 18-34,age:aged 18-34,Scottish National Party,SNP,1.7337,,279.0,202.0867139045
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Age,Aged 35-54,age:aged 35-54,Scottish National Party,SNP,2.1723,,353.0,308.5994515281
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Age,Aged 55+,age:aged 55+,Scottish National Party,SNP,2.5787,,420.0,447.3031019623
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Income,"Less than £30,000","income:less than £30,000",Scottish National Party,SNP,3.4725,,301.0,349.4078947072
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Income,"£30,000 - £59,999","income:£30,000 - £59,999",Scottish National Party,SNP,1.673,,353.0,324.7108223633
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Income,"£60,000 or higher","income:£60,000 or higher",Scottish National Party,SNP,1.3039,,366.0,244.3051052458
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,East England,region:east england,Scottish National Party,SNP,0.0,,69.0,86.74916337157
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,East Midlands,region:east midlands,Scottish National Party,SNP,0.0,,53.0,64.76929261366
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,London,region:london,Scottish National Party,SNP,0.0,,344.0,137.2935897255
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,North East,region:north east,Scottish National Party,SNP,0.0,,33.0,42.17514779388
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,North West,region:north west,Scottish National Party,SNP,0.0,,105.0,119.6815039071
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,South East,region:south east,Scottish National Party,SNP,0.0,,125.0,158.0346730981
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,South West,region:south west,Scottish National Party,SNP,0.0,,71.0,84.88778230084
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,West Midlands,region:west midlands,Scottish National Party,SNP,0.0,,74.0,73.91780464949
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,Yorkshire and the Humber,region:yorkshire and the humber,Scottish National Party,SNP,0.0,,64.0,78.11421461927
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,Scotland,region:scotland,Scottish National Party,SNP,29.3161,,74.0,74.16303270212
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,Wales,region:wales,Scottish National Party,SNP,0.0,,40.0,38.20306261344
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Party (unlabelled),Labour Party,party_unlabelled:labour party,Scottish National Party,SNP,0.0,,375.0,267.0905777561
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Party (unlabelled),Conservative Party,party_unlabelled:conservative party,Scottish National Party,SNP,0.0,,213.0,206.3130871532
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Party (unlabelled),Reform UK,party_unlabelled:reform uk,Scottish National Party,SNP,0.0,,212.0,190.053422204
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Party (unlabelled),Liberal Democrats,party_unlabelled:liberal democrats,Scottish National Party,SNP,0.0,,66.0,81.8597079287
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Party (unlabelled),Green Party,party_unlabelled:green party,Scottish National Party,SNP,0.0,,99.0,106.9753997075
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Party (unlabelled),Other party or independent,party_unlabelled:other party or independent,Scottish National Party,SNP,34.1114,,64.0,63.73731332858
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Total,Total,total,Other party or independent,OTH,3.3521,,1052.0,957.989267395
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Gender,Male,sex:male,Other party or independent,OTH,2.7495,,516.0,504.4557459268
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Gender,Female,sex:female,Other party or independent,OTH,4.0223,,536.0,453.5335214682
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Age,Aged 18-34,age:aged 18-34,Other party or independent,OTH,3.3252,,279.0,202.0867139045
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Age,Aged 35-54,age:aged 35-54,Other party or independent,OTH,3.1198,,353.0,308.5994515281
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Age,Aged 55+,age:aged 55+,Other party or independent,OTH,3.5245,,420.0,447.3031019623
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Income,"Less than £30,000","income:less than £30,000",Other party or independent,OTH,3.0987,,301.0,349.4078947072
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Income,"£30,000 - £59,999","income:£30,000 - £59,999",Other party or independent,OTH,5.6757,,353.0,324.7108223633
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Income,"£60,000 or higher","income:£60,000 or higher",Other party or independent,OTH,1.1691,,366.0,244.3051052458
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,East England,region:east england,Other party or independent,OTH,0.9104,,69.0,86.74916337157
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,East Midlands,region:east midlands,Other party or independent,OTH,2.8164,,53.0,64.76929261366
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,London,region:london,Other party or independent,OTH,2.0564,,344.0,137.2935897255
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,North East,region:north east,Other party or independent,OTH,0.0,,33.0,42.17514779388
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,North West,region:north west,Other party or independent,OTH,0.6881,,105.0,119.6815039071
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,South East,region:south east,Other party or independent,OTH,3.7635,,125.0,158.0346730981
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,South West,region:south west,Other party or independent,OTH,2.6409,,71.0,84.88778230084
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,West Midlands,region:west midlands,Other party or independent,OTH,10.8865,,74.0,73.91780464949
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,Yorkshire and the Humber,region:yorkshire and the humber,Other party or independent,OTH,0.0,,64.0,78.11421461927
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,Scotland,region:scotland,Other party or independent,OTH,0.0,,74.0,74.16303270212
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,Wales,region:wales,Other party or independent,OTH,25.1695,,40.0,38.20306261344
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Party (unlabelled),Labour Party,party_unlabelled:labour party,Other party or independent,OTH,0.0,,375.0,267.0905777561
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Party (unlabelled),Conservative Party,party_unlabelled:conservative party,Other party or independent,OTH,0.0,,213.0,206.3130871532
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Party (unlabelled),Reform UK,party_unlabelled:reform uk,Other party or independent,OTH,0.0,,212.0,190.053422204
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Party (unlabelled),Liberal Democrats,party_unlabelled:liberal democrats,Other party or independent,OTH,0.0,,66.0,81.8597079287
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Party (unlabelled),Green Party,party_unlabelled:green party,Other party or independent,OTH,0.0,,99.0,106.9753997075
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Party (unlabelled),Other party or independent,party_unlabelled:other party or independent,Other party or independent,OTH,50.383,,64.0,63.73731332858
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Total,Total,total,Unsure / PNTS,DK,9.7106,,1052.0,957.989267395
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Gender,Male,sex:male,Unsure / PNTS,DK,7.4912,,516.0,504.4557459268
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Gender,Female,sex:female,Unsure / PNTS,DK,12.1791,,536.0,453.5335214682
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Age,Aged 18-34,age:aged 18-34,Unsure / PNTS,DK,3.2561,,279.0,202.0867139045
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Age,Aged 35-54,age:aged 35-54,Unsure / PNTS,DK,12.0697,,353.0,308.5994515281
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Age,Aged 55+,age:aged 55+,Unsure / PNTS,DK,10.999,,420.0,447.3031019623
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Income,"Less than £30,000","income:less than £30,000",Unsure / PNTS,DK,13.3365,,301.0,349.4078947072
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Income,"£30,000 - £59,999","income:£30,000 - £59,999",Unsure / PNTS,DK,7.3213,,353.0,324.7108223633
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Income,"£60,000 or higher","income:£60,000 or higher",Unsure / PNTS,DK,5.6319,,366.0,244.3051052458
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,East England,region:east england,Unsure / PNTS,DK,5.8928,,69.0,86.74916337157
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,East Midlands,region:east midlands,Unsure / PNTS,DK,4.8154,,53.0,64.76929261366
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,London,region:london,Unsure / PNTS,DK,3.0812,,344.0,137.2935897255
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,North East,region:north east,Unsure / PNTS,DK,0.0,,33.0,42.17514779388
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,North West,region:north west,Unsure / PNTS,DK,6.4179,,105.0,119.6815039071
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,South East,region:south east,Unsure / PNTS,DK,17.5279,,125.0,158.0346730981
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,South West,region:south west,Unsure / PNTS,DK,3.7605,,71.0,84.88778230084
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,West Midlands,region:west midlands,Unsure / PNTS,DK,13.5137,,74.0,73.91780464949
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,Yorkshire and the Humber,region:yorkshire and the humber,Unsure / PNTS,DK,29.1897,,64.0,78.11421461927
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,Scotland,region:scotland,Unsure / PNTS,DK,8.555,,74.0,74.16303270212
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Region,Wales,region:wales,Unsure / PNTS,DK,7.4776,,40.0,38.20306261344
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Party (unlabelled),Labour Party,party_unlabelled:labour party,Unsure / PNTS,DK,5.0952,,375.0,267.0905777561
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Party (unlabelled),Conservative Party,party_unlabelled:conservative party,Unsure / PNTS,DK,8.4579,,213.0,206.3130871532
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Party (unlabelled),Reform UK,party_unlabelled:reform uk,Unsure / PNTS,DK,4.1293,,212.0,190.053422204
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Party (unlabelled),Liberal Democrats,party_unlabelled:liberal democrats,Unsure / PNTS,DK,1.8708,,66.0,81.8597079287
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Party (unlabelled),Green Party,party_unlabelled:green party,Unsure / PNTS,DK,0.6971,,99.0,106.9753997075
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,Party (unlabelled),Other party or independent,party_unlabelled:other party or independent,Unsure / PNTS,DK,15.5056,,64.0,63.73731332858
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Total,Total,total,Labour Party,LAB,27.8803,,1052.0,957.989267395
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Gender,Male,sex:male,Labour Party,LAB,28.6551,,516.0,504.4557459268
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Gender,Female,sex:female,Labour Party,LAB,27.0186,,536.0,453.5335214682
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Age,Aged 18-34,age:aged 18-34,Labour Party,LAB,36.3916,,279.0,202.0867139045
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Age,Aged 35-54,age:aged 35-54,Labour Party,LAB,32.7716,,353.0,308.5994515281
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Age,Aged 55+,age:aged 55+,Labour Party,LAB,20.6605,,420.0,447.3031019623
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Income,"Less than £30,000","income:less than £30,000",Labour Party,LAB,25.4933,,301.0,349.4078947072
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Income,"£30,000 - £59,999","income:£30,000 - £59,999",Labour Party,LAB,25.9418,,353.0,324.7108223633
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Income,"£60,000 or higher","income:£60,000 or higher",Labour Party,LAB,34.811,,366.0,244.3051052458
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,East England,region:east england,Labour Party,LAB,27.0061,,69.0,86.74916337157
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,East Midlands,region:east midlands,Labour Party,LAB,24.5462,,53.0,64.76929261366
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,London,region:london,Labour Party,LAB,34.0951,,344.0,137.2935897255
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,North East,region:north east,Labour Party,LAB,38.2565,,33.0,42.17514779388
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,North West,region:north west,Labour Party,LAB,49.414,,105.0,119.6815039071
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,South East,region:south east,Labour Party,LAB,15.873,,125.0,158.0346730981
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,South West,region:south west,Labour Party,LAB,17.8073,,71.0,84.88778230084
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,West Midlands,region:west midlands,Labour Party,LAB,30.5443,,74.0,73.91780464949
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,Yorkshire and the Humber,region:yorkshire and the humber,Labour Party,LAB,21.9097,,64.0,78.11421461927
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,Scotland,region:scotland,Labour Party,LAB,22.9642,,74.0,74.16303270212
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,Wales,region:wales,Labour Party,LAB,22.919,,40.0,38.20306261344
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Party (unlabelled),Labour Party,party_unlabelled:labour party,Labour Party,LAB,100.0,,375.0,267.0905777561
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Party (unlabelled),Conservative Party,party_unlabelled:conservative party,Labour Party,LAB,0.0,,213.0,206.3130871532
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Party (unlabelled),Reform UK,party_unlabelled:reform uk,Labour Party,LAB,0.0,,212.0,190.053422204
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Party (unlabelled),Liberal Democrats,party_unlabelled:liberal democrats,Labour Party,LAB,0.0,,66.0,81.8597079287
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Party (unlabelled),Green Party,party_unlabelled:green party,Labour Party,LAB,0.0,,99.0,106.9753997075
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Party (unlabelled),Other party or independent,party_unlabelled:other party or independent,Labour Party,LAB,0.0,,64.0,63.73731332858
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Total,Total,total,Conservative Party,CON,21.5361,,1052.0,957.989267395
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Gender,Male,sex:male,Conservative Party,CON,21.9511,,516.0,504.4557459268
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Gender,Female,sex:female,Conservative Party,CON,21.0744,,536.0,453.5335214682
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Age,Aged 18-34,age:aged 18-34,Conservative Party,CON,13.5431,,279.0,202.0867139045
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Age,Aged 35-54,age:aged 35-54,Conservative Party,CON,14.4996,,353.0,308.5994515281
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Age,Aged 55+,age:aged 55+,Conservative Party,CON,30.0017,,420.0,447.3031019623
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Income,"Less than £30,000","income:less than £30,000",Conservative Party,CON,17.4576,,301.0,349.4078947072
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Income,"£30,000 - £59,999","income:£30,000 - £59,999",Conservative Party,CON,25.6347,,353.0,324.7108223633
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Income,"£60,000 or higher","income:£60,000 or higher",Conservative Party,CON,19.8242,,366.0,244.3051052458
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,East England,region:east england,Conservative Party,CON,25.7878,,69.0,86.74916337157
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,East Midlands,region:east midlands,Conservative Party,CON,23.8925,,53.0,64.76929261366
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,London,region:london,Conservative Party,CON,19.076,,344.0,137.2935897255
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,North East,region:north east,Conservative Party,CON,12.3735,,33.0,42.17514779388
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,North West,region:north west,Conservative Party,CON,15.8382,,105.0,119.6815039071
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,South East,region:south east,Conservative Party,CON,30.6575,,125.0,158.0346730981
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,South West,region:south west,Conservative Party,CON,28.1239,,71.0,84.88778230084
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,West Midlands,region:west midlands,Conservative Party,CON,19.0872,,74.0,73.91780464949
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,Yorkshire and the Humber,region:yorkshire and the humber,Conservative Party,CON,19.2613,,64.0,78.11421461927
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,Scotland,region:scotland,Conservative Party,CON,13.4645,,74.0,74.16303270212
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,Wales,region:wales,Conservative Party,CON,17.3798,,40.0,38.20306261344
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Party (unlabelled),Labour Party,party_unlabelled:labour party,Conservative Party,CON,0.0,,375.0,267.0905777561
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Party (unlabelled),Conservative Party,party_unlabelled:conservative party,Conservative Party,CON,100.0,,213.0,206.3130871532
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Party (unlabelled),Reform UK,party_unlabelled:reform uk,Conservative Party,CON,0.0,,212.0,190.053422204
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Party (unlabelled),Liberal Democrats,party_unlabelled:liberal democrats,Conservative Party,CON,0.0,,66.0,81.8597079287
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Party (unlabelled),Green Party,party_unlabelled:green party,Conservative Party,CON,0.0,,99.0,106.9753997075
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Party (unlabelled),Other party or independent,party_unlabelled:other party or independent,Conservative Party,CON,0.0,,64.0,63.73731332858
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Total,Total,total,Reform UK,REF,19.8388,,1052.0,957.989267395
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Gender,Male,sex:male,Reform UK,REF,22.7382,,516.0,504.4557459268
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Gender,Female,sex:female,Reform UK,REF,16.6138,,536.0,453.5335214682
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Age,Aged 18-34,age:aged 18-34,Reform UK,REF,13.9689,,279.0,202.0867139045
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Age,Aged 35-54,age:aged 35-54,Reform UK,REF,19.3743,,353.0,308.5994515281
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Age,Aged 55+,age:aged 55+,Reform UK,REF,22.8112,,420.0,447.3031019623
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Income,"Less than £30,000","income:less than £30,000",Reform UK,REF,25.4788,,301.0,349.4078947072
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Income,"£30,000 - £59,999","income:£30,000 - £59,999",Reform UK,REF,17.3209,,353.0,324.7108223633
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Income,"£60,000 or higher","income:£60,000 or higher",Reform UK,REF,16.9118,,366.0,244.3051052458
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,East England,region:east england,Reform UK,REF,25.7405,,69.0,86.74916337157
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,East Midlands,region:east midlands,Reform UK,REF,15.4271,,53.0,64.76929261366
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,London,region:london,Reform UK,REF,16.1044,,344.0,137.2935897255
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,North East,region:north east,Reform UK,REF,20.3364,,33.0,42.17514779388
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,North West,region:north west,Reform UK,REF,23.9333,,105.0,119.6815039071
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,South East,region:south east,Reform UK,REF,19.03,,125.0,158.0346730981
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,South West,region:south west,Reform UK,REF,17.1222,,71.0,84.88778230084
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,West Midlands,region:west midlands,Reform UK,REF,23.1836,,74.0,73.91780464949
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,Yorkshire and the Humber,region:yorkshire and the humber,Reform UK,REF,20.5361,,64.0,78.11421461927
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,Scotland,region:scotland,Reform UK,REF,14.2143,,74.0,74.16303270212
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,Wales,region:wales,Reform UK,REF,26.3642,,40.0,38.20306261344
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Party (unlabelled),Labour Party,party_unlabelled:labour party,Reform UK,REF,0.0,,375.0,267.0905777561
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Party (unlabelled),Conservative Party,party_unlabelled:conservative party,Reform UK,REF,0.0,,213.0,206.3130871532
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Party (unlabelled),Reform UK,party_unlabelled:reform uk,Reform UK,REF,100.0,,212.0,190.053422204
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Party (unlabelled),Liberal Democrats,party_unlabelled:liberal democrats,Reform UK,REF,0.0,,66.0,81.8597079287
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Party (unlabelled),Green Party,party_unlabelled:green party,Reform UK,REF,0.0,,99.0,106.9753997075
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Party (unlabelled),Other party or independent,party_unlabelled:other party or independent,Reform UK,REF,0.0,,64.0,63.73731332858
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Total,Total,total,Liberal Democrats,LD,8.545,,1052.0,957.989267395
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Gender,Male,sex:male,Liberal Democrats,LD,6.1925,,516.0,504.4557459268
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Gender,Female,sex:female,Liberal Democrats,LD,11.1616,,536.0,453.5335214682
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Age,Aged 18-34,age:aged 18-34,Liberal Democrats,LD,9.405,,279.0,202.0867139045
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Age,Aged 35-54,age:aged 35-54,Liberal Democrats,LD,9.444,,353.0,308.5994515281
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Age,Aged 55+,age:aged 55+,Liberal Democrats,LD,7.5361,,420.0,447.3031019623
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Income,"Less than £30,000","income:less than £30,000",Liberal Democrats,LD,6.0601,,301.0,349.4078947072
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Income,"£30,000 - £59,999","income:£30,000 - £59,999",Liberal Democrats,LD,11.1831,,353.0,324.7108223633
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Income,"£60,000 or higher","income:£60,000 or higher",Liberal Democrats,LD,9.8992,,366.0,244.3051052458
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,East England,region:east england,Liberal Democrats,LD,13.1077,,69.0,86.74916337157
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,East Midlands,region:east midlands,Liberal Democrats,LD,9.204,,53.0,64.76929261366
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,London,region:london,Liberal Democrats,LD,6.6914,,344.0,137.2935897255
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,North East,region:north east,Liberal Democrats,LD,15.1663,,33.0,42.17514779388
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,North West,region:north west,Liberal Democrats,LD,4.2598,,105.0,119.6815039071
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,South East,region:south east,Liberal Democrats,LD,9.6474,,125.0,158.0346730981
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,South West,region:south west,Liberal Democrats,LD,19.9502,,71.0,84.88778230084
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,West Midlands,region:west midlands,Liberal Democrats,LD,8.2961,,74.0,73.91780464949
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,Yorkshire and the Humber,region:yorkshire and the humber,Liberal Democrats,LD,2.2156,,64.0,78.11421461927
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,Scotland,region:scotland,Liberal Democrats,LD,5.126,,74.0,74.16303270212
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,Wales,region:wales,Liberal Democrats,LD,0.0,,40.0,38.20306261344
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Party (unlabelled),Labour Party,party_unlabelled:labour party,Liberal Democrats,LD,0.0,,375.0,267.0905777561
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Party (unlabelled),Conservative Party,party_unlabelled:conservative party,Liberal Democrats,LD,0.0,,213.0,206.3130871532
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Party (unlabelled),Reform UK,party_unlabelled:reform uk,Liberal Democrats,LD,0.0,,212.0,190.053422204
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Party (unlabelled),Liberal Democrats,party_unlabelled:liberal democrats,Liberal Democrats,LD,100.0,,66.0,81.8597079287
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Party (unlabelled),Green Party,party_unlabelled:green party,Liberal Democrats,LD,0.0,,99.0,106.9753997075
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Party (unlabelled),Other party or independent,party_unlabelled:other party or independent,Liberal Democrats,LD,0.0,,64.0,63.73731332858
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Total,Total,total,Green Party,GRN,11.1667,,1052.0,957.989267395
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Gender,Male,sex:male,Green Party,GRN,10.5707,,516.0,504.4557459268
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Gender,Female,sex:female,Green Party,GRN,11.8295,,536.0,453.5335214682
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Age,Aged 18-34,age:aged 18-34,Green Party,GRN,20.5242,,279.0,202.0867139045
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Age,Aged 35-54,age:aged 35-54,Green Party,GRN,10.8715,,353.0,308.5994515281
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Age,Aged 55+,age:aged 55+,Green Party,GRN,7.1427,,420.0,447.3031019623
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Income,"Less than £30,000","income:less than £30,000",Green Party,GRN,11.8343,,301.0,349.4078947072
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Income,"£30,000 - £59,999","income:£30,000 - £59,999",Green Party,GRN,8.7562,,353.0,324.7108223633
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Income,"£60,000 or higher","income:£60,000 or higher",Green Party,GRN,13.4528,,366.0,244.3051052458
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,East England,region:east england,Green Party,GRN,4.7747,,69.0,86.74916337157
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,East Midlands,region:east midlands,Green Party,GRN,20.1167,,53.0,64.76929261366
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,London,region:london,Green Party,GRN,19.5214,,344.0,137.2935897255
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,North East,region:north east,Green Party,GRN,13.8672,,33.0,42.17514779388
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,North West,region:north west,Green Party,GRN,4.1601,,105.0,119.6815039071
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,South East,region:south east,Green Party,GRN,13.5516,,125.0,158.0346730981
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,South West,region:south west,Green Party,GRN,12.0237,,71.0,84.88778230084
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,West Midlands,region:west midlands,Green Party,GRN,2.9703,,74.0,73.91780464949
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,Yorkshire and the Humber,region:yorkshire and the humber,Green Party,GRN,12.4451,,64.0,78.11421461927
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,Scotland,region:scotland,Green Party,GRN,10.3657,,74.0,74.16303270212
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,Wales,region:wales,Green Party,GRN,2.4802,,40.0,38.20306261344
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Party (unlabelled),Labour Party,party_unlabelled:labour party,Green Party,GRN,0.0,,375.0,267.0905777561
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Party (unlabelled),Conservative Party,party_unlabelled:conservative party,Green Party,GRN,0.0,,213.0,206.3130871532
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Party (unlabelled),Reform UK,party_unlabelled:reform uk,Green Party,GRN,0.0,,212.0,190.053422204
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Party (unlabelled),Liberal Democrats,party_unlabelled:liberal democrats,Green Party,GRN,0.0,,66.0,81.8597079287
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Party (unlabelled),Green Party,party_unlabelled:green party,Green Party,GRN,100.0,,99.0,106.9753997075
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Party (unlabelled),Other party or independent,party_unlabelled:other party or independent,Green Party,GRN,0.0,,64.0,63.73731332858
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Total,Total,total,Scottish National Party,SNP,2.2695,,1052.0,957.989267395
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Gender,Male,sex:male,Scottish National Party,SNP,2.6265,,516.0,504.4557459268
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Gender,Female,sex:female,Scottish National Party,SNP,1.8725,,536.0,453.5335214682
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Age,Aged 18-34,age:aged 18-34,Scottish National Party,SNP,1.7337,,279.0,202.0867139045
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Age,Aged 35-54,age:aged 35-54,Scottish National Party,SNP,2.1723,,353.0,308.5994515281
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Age,Aged 55+,age:aged 55+,Scottish National Party,SNP,2.5787,,420.0,447.3031019623
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Income,"Less than £30,000","income:less than £30,000",Scottish National Party,SNP,3.4725,,301.0,349.4078947072
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Income,"£30,000 - £59,999","income:£30,000 - £59,999",Scottish National Party,SNP,1.673,,353.0,324.7108223633
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Income,"£60,000 or higher","income:£60,000 or higher",Scottish National Party,SNP,1.3039,,366.0,244.3051052458
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,East England,region:east england,Scottish National Party,SNP,0.0,,69.0,86.74916337157
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,East Midlands,region:east midlands,Scottish National Party,SNP,0.0,,53.0,64.76929261366
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,London,region:london,Scottish National Party,SNP,0.0,,344.0,137.2935897255
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,North East,region:north east,Scottish National Party,SNP,0.0,,33.0,42.17514779388
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,North West,region:north west,Scottish National Party,SNP,0.0,,105.0,119.6815039071
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,South East,region:south east,Scottish National Party,SNP,0.0,,125.0,158.0346730981
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,South West,region:south west,Scottish National Party,SNP,0.0,,71.0,84.88778230084
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,West Midlands,region:west midlands,Scottish National Party,SNP,0.0,,74.0,73.91780464949
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,Yorkshire and the Humber,region:yorkshire and the humber,Scottish National Party,SNP,0.0,,64.0,78.11421461927
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,Scotland,region:scotland,Scottish National Party,SNP,29.3161,,74.0,74.16303270212
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,Wales,region:wales,Scottish National Party,SNP,0.0,,40.0,38.20306261344
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Party (unlabelled),Labour Party,party_unlabelled:labour party,Scottish National Party,SNP,0.0,,375.0,267.0905777561
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Party (unlabelled),Conservative Party,party_unlabelled:conservative party,Scottish National Party,SNP,0.0,,213.0,206.3130871532
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Party (unlabelled),Reform UK,party_unlabelled:reform uk,Scottish National Party,SNP,0.0,,212.0,190.053422204
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Party (unlabelled),Liberal Democrats,party_unlabelled:liberal democrats,Scottish National Party,SNP,0.0,,66.0,81.8597079287
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Party (unlabelled),Green Party,party_unlabelled:green party,Scottish National Party,SNP,0.0,,99.0,106.9753997075
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Party (unlabelled),Other party or independent,party_unlabelled:other party or independent,Scottish National Party,SNP,34.1114,,64.0,63.73731332858
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Total,Total,total,Other party or independent,OTH,4.3837,,1052.0,957.989267395
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Gender,Male,sex:male,Other party or independent,OTH,4.242,,516.0,504.4557459268
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Gender,Female,sex:female,Other party or independent,OTH,4.5414,,536.0,453.5335214682
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Age,Aged 18-34,age:aged 18-34,Other party or independent,OTH,3.3252,,279.0,202.0867139045
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Age,Aged 35-54,age:aged 35-54,Other party or independent,OTH,5.4764,,353.0,308.5994515281
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Age,Aged 55+,age:aged 55+,Other party or independent,OTH,4.1081,,420.0,447.3031019623
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Income,"Less than £30,000","income:less than £30,000",Other party or independent,OTH,4.0887,,301.0,349.4078947072
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Income,"£30,000 - £59,999","income:£30,000 - £59,999",Other party or independent,OTH,6.1393,,353.0,324.7108223633
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Income,"£60,000 or higher","income:£60,000 or higher",Other party or independent,OTH,3.1822,,366.0,244.3051052458
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,East England,region:east england,Other party or independent,OTH,0.9104,,69.0,86.74916337157
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,East Midlands,region:east midlands,Other party or independent,OTH,4.659,,53.0,64.76929261366
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,London,region:london,Other party or independent,OTH,3.3157,,344.0,137.2935897255
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,North East,region:north east,Other party or independent,OTH,0.0,,33.0,42.17514779388
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,North West,region:north west,Other party or independent,OTH,2.3946,,105.0,119.6815039071
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,South East,region:south east,Other party or independent,OTH,3.7635,,125.0,158.0346730981
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,South West,region:south west,Other party or independent,OTH,2.6409,,71.0,84.88778230084
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,West Midlands,region:west midlands,Other party or independent,OTH,10.8865,,74.0,73.91780464949
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,Yorkshire and the Humber,region:yorkshire and the humber,Other party or independent,OTH,6.2961,,64.0,78.11421461927
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,Scotland,region:scotland,Other party or independent,OTH,0.0,,74.0,74.16303270212
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,Wales,region:wales,Other party or independent,OTH,25.1695,,40.0,38.20306261344
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Party (unlabelled),Labour Party,party_unlabelled:labour party,Other party or independent,OTH,0.0,,375.0,267.0905777561
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Party (unlabelled),Conservative Party,party_unlabelled:conservative party,Other party or independent,OTH,0.0,,213.0,206.3130871532
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Party (unlabelled),Reform UK,party_unlabelled:reform uk,Other party or independent,OTH,0.0,,212.0,190.053422204
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Party (unlabelled),Liberal Democrats,party_unlabelled:liberal democrats,Other party or independent,OTH,0.0,,66.0,81.8597079287
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Party (unlabelled),Green Party,party_unlabelled:green party,Other party or independent,OTH,0.0,,99.0,106.9753997075
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Party (unlabelled),Other party or independent,party_unlabelled:other party or independent,Other party or independent,OTH,65.8886,,64.0,63.73731332858
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Total,Total,total,Unsure / PNTS,DK,4.38,,1052.0,957.989267395
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Gender,Male,sex:male,Unsure / PNTS,DK,3.024,,516.0,504.4557459268
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Gender,Female,sex:female,Unsure / PNTS,DK,5.8882,,536.0,453.5335214682
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Age,Aged 18-34,age:aged 18-34,Unsure / PNTS,DK,1.1083,,279.0,202.0867139045
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Age,Aged 35-54,age:aged 35-54,Unsure / PNTS,DK,5.3903,,353.0,308.5994515281
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Age,Aged 55+,age:aged 55+,Unsure / PNTS,DK,5.161,,420.0,447.3031019623
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Income,"Less than £30,000","income:less than £30,000",Unsure / PNTS,DK,6.1148,,301.0,349.4078947072
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Income,"£30,000 - £59,999","income:£30,000 - £59,999",Unsure / PNTS,DK,3.3509,,353.0,324.7108223633
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Income,"£60,000 or higher","income:£60,000 or higher",Unsure / PNTS,DK,0.6149,,366.0,244.3051052458
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,East England,region:east england,Unsure / PNTS,DK,2.6728,,69.0,86.74916337157
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,East Midlands,region:east midlands,Unsure / PNTS,DK,2.1544,,53.0,64.76929261366
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,London,region:london,Unsure / PNTS,DK,1.1961,,344.0,137.2935897255
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,North East,region:north east,Unsure / PNTS,DK,0.0,,33.0,42.17514779388
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,North West,region:north west,Unsure / PNTS,DK,0.0,,105.0,119.6815039071
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,South East,region:south east,Unsure / PNTS,DK,7.477,,125.0,158.0346730981
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,South West,region:south west,Unsure / PNTS,DK,2.3318,,71.0,84.88778230084
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,West Midlands,region:west midlands,Unsure / PNTS,DK,5.0319,,74.0,73.91780464949
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,Yorkshire and the Humber,region:yorkshire and the humber,Unsure / PNTS,DK,17.3361,,64.0,78.11421461927
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,Scotland,region:scotland,Unsure / PNTS,DK,4.5492,,74.0,74.16303270212
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Region,Wales,region:wales,Unsure / PNTS,DK,5.6873,,40.0,38.20306261344
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Party (unlabelled),Labour Party,party_unlabelled:labour party,Unsure / PNTS,DK,0.0,,375.0,267.0905777561
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Party (unlabelled),Conservative Party,party_unlabelled:conservative party,Unsure / PNTS,DK,0.0,,213.0,206.3130871532
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Party (unlabelled),Reform UK,party_unlabelled:reform uk,Unsure / PNTS,DK,0.0,,212.0,190.053422204
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Party (unlabelled),Liberal Democrats,party_unlabelled:liberal democrats,Unsure / PNTS,DK,0.0,,66.0,81.8597079287
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Party (unlabelled),Green Party,party_unlabelled:green party,Unsure / PNTS,DK,0.0,,99.0,106.9753997075
+freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,Party (unlabelled),Other party or independent,party_unlabelled:other party or independent,Unsure / PNTS,DK,0.0,,64.0,63.73731332858
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Total,Total,total,Labour Party,LAB,29.1574,,1029.0,916.029508078
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Gender,Male,sex:male,Labour Party,LAB,29.5486,,509.0,489.2010840598
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Gender,Female,sex:female,Labour Party,LAB,28.7091,,520.0,426.8284240182
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Age,Aged 18-34,age:aged 18-34,Labour Party,LAB,36.7994,,278.0,199.846889416
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Age,Aged 35-54,age:aged 35-54,Labour Party,LAB,34.6388,,343.0,291.9649192734
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Age,Aged 55+,age:aged 55+,Labour Party,LAB,21.7848,,408.0,424.2176993886
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Income,"Less than £30,000","income:less than £30,000",Labour Party,LAB,27.1537,,292.0,328.0423127112
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Income,"£30,000 - £59,999","income:£30,000 - £59,999",Labour Party,LAB,26.8412,,345.0,313.8301760425
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Income,"£60,000 or higher","income:£60,000 or higher",Labour Party,LAB,35.0264,,364.0,242.8027543588
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Region,East England,region:east england,Labour Party,LAB,27.7477,,67.0,84.43053041635
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Region,East Midlands,region:east midlands,Labour Party,LAB,25.0867,,52.0,63.37388353323
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Region,London,region:london,Labour Party,LAB,34.5078,,342.0,135.6514626789
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Region,North East,region:north east,Labour Party,LAB,38.2565,,33.0,42.17514779388
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Region,North West,region:north west,Labour Party,LAB,49.414,,105.0,119.6815039071
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Region,South East,region:south east,Labour Party,LAB,17.1558,,120.0,146.2184045334
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Region,South West,region:south west,Labour Party,LAB,18.2325,,70.0,82.90839591492
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Region,West Midlands,region:west midlands,Labour Party,LAB,32.1627,,72.0,70.19831973886
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Region,Yorkshire and the Humber,region:yorkshire and the humber,Labour Party,LAB,26.5046,,58.0,64.57228329405
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Region,Scotland,region:scotland,Labour Party,LAB,24.0587,,72.0,70.78921872854
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Region,Wales,region:wales,Labour Party,LAB,24.3011,,38.0,36.03035753874
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Party (unlabelled),Labour Party,party_unlabelled:labour party,Labour Party,LAB,100.0,,375.0,267.0905777561
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Party (unlabelled),Conservative Party,party_unlabelled:conservative party,Labour Party,LAB,0.0,,213.0,206.3130871532
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Party (unlabelled),Reform UK,party_unlabelled:reform uk,Labour Party,LAB,0.0,,212.0,190.053422204
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Party (unlabelled),Liberal Democrats,party_unlabelled:liberal democrats,Labour Party,LAB,0.0,,66.0,81.8597079287
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Party (unlabelled),Green Party,party_unlabelled:green party,Labour Party,LAB,0.0,,99.0,106.9753997075
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Party (unlabelled),Other party or independent,party_unlabelled:other party or independent,Labour Party,LAB,0.0,,64.0,63.73731332858
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Total,Total,total,Conservative Party,CON,22.5225,,1029.0,916.029508078
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Gender,Male,sex:male,Conservative Party,CON,22.6356,,509.0,489.2010840598
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Gender,Female,sex:female,Conservative Party,CON,22.393,,520.0,426.8284240182
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Age,Aged 18-34,age:aged 18-34,Conservative Party,CON,13.6949,,278.0,199.846889416
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Age,Aged 35-54,age:aged 35-54,Conservative Party,CON,15.3257,,343.0,291.9649192734
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Age,Aged 55+,age:aged 55+,Conservative Party,CON,31.6344,,408.0,424.2176993886
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Income,"Less than £30,000","income:less than £30,000",Conservative Party,CON,18.5946,,292.0,328.0423127112
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Income,"£30,000 - £59,999","income:£30,000 - £59,999",Conservative Party,CON,26.5235,,345.0,313.8301760425
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Income,"£60,000 or higher","income:£60,000 or higher",Conservative Party,CON,19.9468,,364.0,242.8027543588
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Region,East England,region:east england,Conservative Party,CON,26.496,,67.0,84.43053041635
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Region,East Midlands,region:east midlands,Conservative Party,CON,24.4186,,52.0,63.37388353323
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Region,London,region:london,Conservative Party,CON,19.3069,,342.0,135.6514626789
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Region,North East,region:north east,Conservative Party,CON,12.3735,,33.0,42.17514779388
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Region,North West,region:north west,Conservative Party,CON,15.8382,,105.0,119.6815039071
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Region,South East,region:south east,Conservative Party,CON,33.135,,120.0,146.2184045334
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Region,South West,region:south west,Conservative Party,CON,28.7953,,70.0,82.90839591492
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Region,West Midlands,region:west midlands,Conservative Party,CON,20.0986,,72.0,70.19831973886
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Region,Yorkshire and the Humber,region:yorkshire and the humber,Conservative Party,CON,23.3008,,58.0,64.57228329405
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Region,Scotland,region:scotland,Conservative Party,CON,14.1062,,72.0,70.78921872854
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Region,Wales,region:wales,Conservative Party,CON,18.4278,,38.0,36.03035753874
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Party (unlabelled),Labour Party,party_unlabelled:labour party,Conservative Party,CON,0.0,,375.0,267.0905777561
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Party (unlabelled),Conservative Party,party_unlabelled:conservative party,Conservative Party,CON,100.0,,213.0,206.3130871532
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Party (unlabelled),Reform UK,party_unlabelled:reform uk,Conservative Party,CON,0.0,,212.0,190.053422204
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Party (unlabelled),Liberal Democrats,party_unlabelled:liberal democrats,Conservative Party,CON,0.0,,66.0,81.8597079287
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Party (unlabelled),Green Party,party_unlabelled:green party,Conservative Party,CON,0.0,,99.0,106.9753997075
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Party (unlabelled),Other party or independent,party_unlabelled:other party or independent,Conservative Party,CON,0.0,,64.0,63.73731332858
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Total,Total,total,Reform UK,REF,20.7475,,1029.0,916.029508078
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Gender,Male,sex:male,Reform UK,REF,23.4473,,509.0,489.2010840598
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Gender,Female,sex:female,Reform UK,REF,17.6533,,520.0,426.8284240182
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Age,Aged 18-34,age:aged 18-34,Reform UK,REF,14.1254,,278.0,199.846889416
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Age,Aged 35-54,age:aged 35-54,Reform UK,REF,20.4781,,343.0,291.9649192734
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Age,Aged 55+,age:aged 55+,Reform UK,REF,24.0526,,408.0,424.2176993886
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Income,"Less than £30,000","income:less than £30,000",Reform UK,REF,27.1382,,292.0,328.0423127112
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Income,"£30,000 - £59,999","income:£30,000 - £59,999",Reform UK,REF,17.9214,,345.0,313.8301760425
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Income,"£60,000 or higher","income:£60,000 or higher",Reform UK,REF,17.0165,,364.0,242.8027543588
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Region,East England,region:east england,Reform UK,REF,26.4474,,67.0,84.43053041635
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Region,East Midlands,region:east midlands,Reform UK,REF,15.7668,,52.0,63.37388353323
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Region,London,region:london,Reform UK,REF,16.2993,,342.0,135.6514626789
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Region,North East,region:north east,Reform UK,REF,20.3364,,33.0,42.17514779388
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Region,North West,region:north west,Reform UK,REF,23.9333,,105.0,119.6815039071
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Region,South East,region:south east,Reform UK,REF,20.5678,,120.0,146.2184045334
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Region,South West,region:south west,Reform UK,REF,17.531,,70.0,82.90839591492
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Region,West Midlands,region:west midlands,Reform UK,REF,24.412,,72.0,70.19831973886
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Region,Yorkshire and the Humber,region:yorkshire and the humber,Reform UK,REF,24.8428,,58.0,64.57228329405
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Region,Scotland,region:scotland,Reform UK,REF,14.8918,,72.0,70.78921872854
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Region,Wales,region:wales,Reform UK,REF,27.954,,38.0,36.03035753874
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Party (unlabelled),Labour Party,party_unlabelled:labour party,Reform UK,REF,0.0,,375.0,267.0905777561
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Party (unlabelled),Conservative Party,party_unlabelled:conservative party,Reform UK,REF,0.0,,213.0,206.3130871532
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Party (unlabelled),Reform UK,party_unlabelled:reform uk,Reform UK,REF,100.0,,212.0,190.053422204
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Party (unlabelled),Liberal Democrats,party_unlabelled:liberal democrats,Reform UK,REF,0.0,,66.0,81.8597079287
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Party (unlabelled),Green Party,party_unlabelled:green party,Reform UK,REF,0.0,,99.0,106.9753997075
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Party (unlabelled),Other party or independent,party_unlabelled:other party or independent,Reform UK,REF,0.0,,64.0,63.73731332858
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Total,Total,total,Liberal Democrats,LD,8.9364,,1029.0,916.029508078
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Gender,Male,sex:male,Liberal Democrats,LD,6.3856,,509.0,489.2010840598
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Gender,Female,sex:female,Liberal Democrats,LD,11.8599,,520.0,426.8284240182
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Age,Aged 18-34,age:aged 18-34,Liberal Democrats,LD,9.5104,,278.0,199.846889416
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Age,Aged 35-54,age:aged 35-54,Liberal Democrats,LD,9.9821,,343.0,291.9649192734
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Age,Aged 55+,age:aged 55+,Liberal Democrats,LD,7.9462,,408.0,424.2176993886
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Income,"Less than £30,000","income:less than £30,000",Liberal Democrats,LD,6.4548,,292.0,328.0423127112
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Income,"£30,000 - £59,999","income:£30,000 - £59,999",Liberal Democrats,LD,11.5709,,345.0,313.8301760425
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Income,"£60,000 or higher","income:£60,000 or higher",Liberal Democrats,LD,9.9604,,364.0,242.8027543588
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Region,East England,region:east england,Liberal Democrats,LD,13.4677,,67.0,84.43053041635
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Region,East Midlands,region:east midlands,Liberal Democrats,LD,9.4067,,52.0,63.37388353323
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Region,London,region:london,Liberal Democrats,LD,6.7724,,342.0,135.6514626789
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Region,North East,region:north east,Liberal Democrats,LD,15.1663,,33.0,42.17514779388
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Region,North West,region:north west,Liberal Democrats,LD,4.2598,,105.0,119.6815039071
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Region,South East,region:south east,Liberal Democrats,LD,10.427,,120.0,146.2184045334
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Region,South West,region:south west,Liberal Democrats,LD,20.4265,,70.0,82.90839591492
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Region,West Midlands,region:west midlands,Liberal Democrats,LD,8.7357,,72.0,70.19831973886
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Region,Yorkshire and the Humber,region:yorkshire and the humber,Liberal Democrats,LD,2.6802,,58.0,64.57228329405
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Region,Scotland,region:scotland,Liberal Democrats,LD,5.3703,,72.0,70.78921872854
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Region,Wales,region:wales,Liberal Democrats,LD,0.0,,38.0,36.03035753874
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Party (unlabelled),Labour Party,party_unlabelled:labour party,Liberal Democrats,LD,0.0,,375.0,267.0905777561
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Party (unlabelled),Conservative Party,party_unlabelled:conservative party,Liberal Democrats,LD,0.0,,213.0,206.3130871532
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Party (unlabelled),Reform UK,party_unlabelled:reform uk,Liberal Democrats,LD,0.0,,212.0,190.053422204
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Party (unlabelled),Liberal Democrats,party_unlabelled:liberal democrats,Liberal Democrats,LD,100.0,,66.0,81.8597079287
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Party (unlabelled),Green Party,party_unlabelled:green party,Liberal Democrats,LD,0.0,,99.0,106.9753997075
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Party (unlabelled),Other party or independent,party_unlabelled:other party or independent,Liberal Democrats,LD,0.0,,64.0,63.73731332858
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Total,Total,total,Green Party,GRN,11.6782,,1029.0,916.029508078
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Gender,Male,sex:male,Green Party,GRN,10.9004,,509.0,489.2010840598
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Gender,Female,sex:female,Green Party,GRN,12.5696,,520.0,426.8284240182
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Age,Aged 18-34,age:aged 18-34,Green Party,GRN,20.7542,,278.0,199.846889416
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Age,Aged 35-54,age:aged 35-54,Green Party,GRN,11.4909,,343.0,291.9649192734
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Age,Aged 55+,age:aged 55+,Green Party,GRN,7.5314,,408.0,424.2176993886
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Income,"Less than £30,000","income:less than £30,000",Green Party,GRN,12.605,,292.0,328.0423127112
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Income,"£30,000 - £59,999","income:£30,000 - £59,999",Green Party,GRN,9.0598,,345.0,313.8301760425
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Income,"£60,000 or higher","income:£60,000 or higher",Green Party,GRN,13.536,,364.0,242.8027543588
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Region,East England,region:east england,Green Party,GRN,4.9058,,67.0,84.43053041635
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Region,East Midlands,region:east midlands,Green Party,GRN,20.5597,,52.0,63.37388353323
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Region,London,region:london,Green Party,GRN,19.7577,,342.0,135.6514626789
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Region,North East,region:north east,Green Party,GRN,13.8672,,33.0,42.17514779388
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Region,North West,region:north west,Green Party,GRN,4.1601,,105.0,119.6815039071
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Region,South East,region:south east,Green Party,GRN,14.6467,,120.0,146.2184045334
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Region,South West,region:south west,Green Party,GRN,12.3107,,70.0,82.90839591492
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Region,West Midlands,region:west midlands,Green Party,GRN,3.1277,,72.0,70.19831973886
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Region,Yorkshire and the Humber,region:yorkshire and the humber,Green Party,GRN,15.0551,,58.0,64.57228329405
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Region,Scotland,region:scotland,Green Party,GRN,10.8598,,72.0,70.78921872854
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Region,Wales,region:wales,Green Party,GRN,2.6298,,38.0,36.03035753874
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Party (unlabelled),Labour Party,party_unlabelled:labour party,Green Party,GRN,0.0,,375.0,267.0905777561
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Party (unlabelled),Conservative Party,party_unlabelled:conservative party,Green Party,GRN,0.0,,213.0,206.3130871532
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Party (unlabelled),Reform UK,party_unlabelled:reform uk,Green Party,GRN,0.0,,212.0,190.053422204
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Party (unlabelled),Liberal Democrats,party_unlabelled:liberal democrats,Green Party,GRN,0.0,,66.0,81.8597079287
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Party (unlabelled),Green Party,party_unlabelled:green party,Green Party,GRN,100.0,,99.0,106.9753997075
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Party (unlabelled),Other party or independent,party_unlabelled:other party or independent,Green Party,GRN,0.0,,64.0,63.73731332858
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Total,Total,total,Scottish National Party,SNP,2.3735,,1029.0,916.029508078
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Gender,Male,sex:male,Scottish National Party,SNP,2.7084,,509.0,489.2010840598
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Gender,Female,sex:female,Scottish National Party,SNP,1.9896,,520.0,426.8284240182
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Age,Aged 18-34,age:aged 18-34,Scottish National Party,SNP,1.7531,,278.0,199.846889416
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Age,Aged 35-54,age:aged 35-54,Scottish National Party,SNP,2.2961,,343.0,291.9649192734
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Age,Aged 55+,age:aged 55+,Scottish National Party,SNP,2.719,,408.0,424.2176993886
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Income,"Less than £30,000","income:less than £30,000",Scottish National Party,SNP,3.6987,,292.0,328.0423127112
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Income,"£30,000 - £59,999","income:£30,000 - £59,999",Scottish National Party,SNP,1.731,,345.0,313.8301760425
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Income,"£60,000 or higher","income:£60,000 or higher",Scottish National Party,SNP,1.312,,364.0,242.8027543588
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Region,East England,region:east england,Scottish National Party,SNP,0.0,,67.0,84.43053041635
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Region,East Midlands,region:east midlands,Scottish National Party,SNP,0.0,,52.0,63.37388353323
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Region,London,region:london,Scottish National Party,SNP,0.0,,342.0,135.6514626789
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Region,North East,region:north east,Scottish National Party,SNP,0.0,,33.0,42.17514779388
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Region,North West,region:north west,Scottish National Party,SNP,0.0,,105.0,119.6815039071
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Region,South East,region:south east,Scottish National Party,SNP,0.0,,120.0,146.2184045334
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Region,South West,region:south west,Scottish National Party,SNP,0.0,,70.0,82.90839591492
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Region,West Midlands,region:west midlands,Scottish National Party,SNP,0.0,,72.0,70.19831973886
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Region,Yorkshire and the Humber,region:yorkshire and the humber,Scottish National Party,SNP,0.0,,58.0,64.57228329405
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Region,Scotland,region:scotland,Scottish National Party,SNP,30.7133,,72.0,70.78921872854
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Region,Wales,region:wales,Scottish National Party,SNP,0.0,,38.0,36.03035753874
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Party (unlabelled),Labour Party,party_unlabelled:labour party,Scottish National Party,SNP,0.0,,375.0,267.0905777561
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Party (unlabelled),Conservative Party,party_unlabelled:conservative party,Scottish National Party,SNP,0.0,,213.0,206.3130871532
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Party (unlabelled),Reform UK,party_unlabelled:reform uk,Scottish National Party,SNP,0.0,,212.0,190.053422204
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Party (unlabelled),Liberal Democrats,party_unlabelled:liberal democrats,Scottish National Party,SNP,0.0,,66.0,81.8597079287
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Party (unlabelled),Green Party,party_unlabelled:green party,Scottish National Party,SNP,0.0,,99.0,106.9753997075
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Party (unlabelled),Other party or independent,party_unlabelled:other party or independent,Scottish National Party,SNP,34.1114,,64.0,63.73731332858
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Total,Total,total,Other party or independent,OTH,4.5845,,1029.0,916.029508078
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Gender,Male,sex:male,Other party or independent,OTH,4.3742,,509.0,489.2010840598
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Gender,Female,sex:female,Other party or independent,OTH,4.8255,,520.0,426.8284240182
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Age,Aged 18-34,age:aged 18-34,Other party or independent,OTH,3.3625,,278.0,199.846889416
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Age,Aged 35-54,age:aged 35-54,Other party or independent,OTH,5.7884,,343.0,291.9649192734
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Age,Aged 55+,age:aged 55+,Other party or independent,OTH,4.3317,,408.0,424.2176993886
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Income,"Less than £30,000","income:less than £30,000",Other party or independent,OTH,4.355,,292.0,328.0423127112
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Income,"£30,000 - £59,999","income:£30,000 - £59,999",Other party or independent,OTH,6.3522,,345.0,313.8301760425
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Income,"£60,000 or higher","income:£60,000 or higher",Other party or independent,OTH,3.2019,,364.0,242.8027543588
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Region,East England,region:east england,Other party or independent,OTH,0.9354,,67.0,84.43053041635
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Region,East Midlands,region:east midlands,Other party or independent,OTH,4.7616,,52.0,63.37388353323
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Region,London,region:london,Other party or independent,OTH,3.3558,,342.0,135.6514626789
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Region,North East,region:north east,Other party or independent,OTH,0.0,,33.0,42.17514779388
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Region,North West,region:north west,Other party or independent,OTH,2.3946,,105.0,119.6815039071
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Region,South East,region:south east,Other party or independent,OTH,4.0676,,120.0,146.2184045334
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Region,South West,region:south west,Other party or independent,OTH,2.704,,70.0,82.90839591492
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Region,West Midlands,region:west midlands,Other party or independent,OTH,11.4634,,72.0,70.19831973886
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Region,Yorkshire and the Humber,region:yorkshire and the humber,Other party or independent,OTH,7.6165,,58.0,64.57228329405
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Region,Scotland,region:scotland,Other party or independent,OTH,0.0,,72.0,70.78921872854
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Region,Wales,region:wales,Other party or independent,OTH,26.6873,,38.0,36.03035753874
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Party (unlabelled),Labour Party,party_unlabelled:labour party,Other party or independent,OTH,0.0,,375.0,267.0905777561
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Party (unlabelled),Conservative Party,party_unlabelled:conservative party,Other party or independent,OTH,0.0,,213.0,206.3130871532
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Party (unlabelled),Reform UK,party_unlabelled:reform uk,Other party or independent,OTH,0.0,,212.0,190.053422204
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Party (unlabelled),Liberal Democrats,party_unlabelled:liberal democrats,Other party or independent,OTH,0.0,,66.0,81.8597079287
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Party (unlabelled),Green Party,party_unlabelled:green party,Other party or independent,OTH,0.0,,99.0,106.9753997075
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,Party (unlabelled),Other party or independent,party_unlabelled:other party or independent,Other party or independent,OTH,65.8886,,64.0,63.73731332858

@@ -1,77 +1,87 @@
 {
- "as_of": "2026-12-09",
+ "as_of": "2026-12-10",
  "lookback_days": 7,
  "parties": {
   "LAB": {
-   "n_polls": 3,
+   "n_polls": 4,
    "up": 2,
-   "down": 1,
+   "down": 2,
    "same": 0,
-   "mean_change": 0.07,
+   "mean_change": -0.609,
    "p": 1.0,
    "flag": false,
    "firms": [
+    "freshwater",
     "moreincommon",
+    "survation",
     "yougov"
    ],
    "flag_on": false,
    "sentence": null
   },
   "CON": {
-   "n_polls": 3,
+   "n_polls": 4,
    "up": 1,
    "down": 2,
-   "same": 0,
-   "mean_change": -0.367,
+   "same": 1,
+   "mean_change": -0.434,
    "p": 1.0,
    "flag": false,
    "firms": [
+    "freshwater",
     "moreincommon",
+    "survation",
     "yougov"
    ],
    "flag_on": false,
    "sentence": null
   },
   "REF": {
-   "n_polls": 3,
+   "n_polls": 4,
    "up": 0,
    "down": 3,
-   "same": 0,
-   "mean_change": -1.323,
+   "same": 1,
+   "mean_change": -0.895,
    "p": 0.25,
    "flag": false,
    "firms": [
+    "freshwater",
     "moreincommon",
+    "survation",
     "yougov"
    ],
    "flag_on": false,
    "sentence": null
   },
   "LD": {
-   "n_polls": 3,
+   "n_polls": 4,
    "up": 1,
-   "down": 0,
-   "same": 2,
-   "mean_change": 0.737,
+   "down": 2,
+   "same": 1,
+   "mean_change": -0.082,
    "p": 1.0,
    "flag": false,
    "firms": [
+    "freshwater",
     "moreincommon",
+    "survation",
     "yougov"
    ],
    "flag_on": false,
    "sentence": null
   },
   "GRN": {
-   "n_polls": 3,
-   "up": 1,
+   "n_polls": 4,
+   "up": 3,
    "down": 0,
-   "same": 2,
-   "mean_change": 0.55,
-   "p": 1.0,
+   "same": 1,
+   "mean_change": 0.867,
+   "p": 0.25,
    "flag": false,
    "firms": [
+    "freshwater",
     "moreincommon",
+    "survation",
     "yougov"
    ],
    "flag_on": false,
