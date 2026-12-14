@@ -15083,3 +15083,103 @@ freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,4,Liberal Democrats,LD
 freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,5,Green Party,GRN
 freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,6,Scottish National Party,SNP
 freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,7,Other party or independent,OTH
+opinium-2026-12-11,V003,1,Labour,LAB
+opinium-2026-12-11,V003,2,Reform UK,REF
+opinium-2026-12-11,V003,3,Conservative,CON
+opinium-2026-12-11,V003,4,Green,GRN
+opinium-2026-12-11,V003,5,Liberal Democrat,LD
+opinium-2026-12-11,V003,6,Scottish National Party (SNP),SNP
+opinium-2026-12-11,V003,7,Plaid Cymru,PC
+opinium-2026-12-11,V003,8,Some other party / an independent candidate,OTH
+opinium-2026-12-11,V003,9,Don't know,DK
+opinium-2026-12-11,V003,10,I would not vote,WNV
+opinium-2026-12-11,V003B,1,Restore Britain,RB
+opinium-2026-12-11,V003B,2,UK Independence Party,OTH
+opinium-2026-12-11,V003B,3,The Yorkshire Party,OTH
+opinium-2026-12-11,V003B,4,Social Democratic Party,OTH
+opinium-2026-12-11,V003B,5,Trade Unionist and Socialist Coalition,OTH
+opinium-2026-12-11,V003B,6,Heritage Party,OTH
+opinium-2026-12-11,V003B,7,Workers Party of Britain,OTH
+opinium-2026-12-11,V003B,8,Alba Party,OTH
+opinium-2026-12-11,V003B,9,Rejoin EU,OTH
+opinium-2026-12-11,V003B,10,Liberal,OTH
+opinium-2026-12-11,V003B,11,An independent candidate,OTH
+opinium-2026-12-11,V003B,12,Other (please specify),OTH
+opinium-2026-12-11,V003B,13,Don't know,DK
+opinium-2026-12-11,HeadlineVI,1,Lab,LAB
+opinium-2026-12-11,HeadlineVI,2,Reform,REF
+opinium-2026-12-11,HeadlineVI,3,Con,CON
+opinium-2026-12-11,HeadlineVI,4,Green,GRN
+opinium-2026-12-11,HeadlineVI,5,Lib Dem,LD
+opinium-2026-12-11,HeadlineVI,6,SNP,SNP
+opinium-2026-12-11,HeadlineVI,7,Plaid Cymru,PC
+opinium-2026-12-11,HeadlineVI,8,Other,OTH
+trajectory-2026-12-10,TABLE1,1,Conservative,CON
+trajectory-2026-12-10,TABLE1,2,Labour,LAB
+trajectory-2026-12-10,TABLE1,3,Liberal Democrat,LD
+trajectory-2026-12-10,TABLE1,4,Reform UK,REF
+trajectory-2026-12-10,TABLE1,5,Green,GRN
+trajectory-2026-12-10,TABLE1,6,Scottish National Party (SNP),SNP
+trajectory-2026-12-10,TABLE1,7,Plaid Cymru (PC),PC
+trajectory-2026-12-10,TABLE1,8,Restore Britain,RB
+trajectory-2026-12-10,TABLE1,9,Your Party,YP
+trajectory-2026-12-10,TABLE1,10,Some other party,OTH
+trajectory-2026-12-10,TABLE1,11,Would not vote,WNV
+trajectory-2026-12-10,TABLE1,12,Don't Know,DK
+trajectory-2026-12-10,TABLE1,13,Refuse,REFUSED
+ipsos-2026-12-10,V1AB/V2_ALL,1,Conservative,CON
+ipsos-2026-12-10,V1AB/V2_ALL,2,Labour,LAB
+ipsos-2026-12-10,V1AB/V2_ALL,3,Reform UK,REF
+ipsos-2026-12-10,V1AB/V2_ALL,4,Liberal Democrats (Lib,LD
+ipsos-2026-12-10,V1AB/V2_ALL,5,Scottish National Party,SNP
+ipsos-2026-12-10,V1AB/V2_ALL,6,Plaid Cymru,PC
+ipsos-2026-12-10,V1AB/V2_ALL,7,Green Party,GRN
+ipsos-2026-12-10,V1AB/V2_ALL,8,Alba Party,OTH
+ipsos-2026-12-10,V1AB/V2_ALL,9,Independent candidate,OTH
+ipsos-2026-12-10,V1AB/V2_ALL,10,Restore Britain,RB
+ipsos-2026-12-10,V1AB/V2_ALL,11,Other,OTH
+ipsos-2026-12-10,V1AB/V2_ALL,12,Would not vote,WNV
+ipsos-2026-12-10,V1AB/V2_ALL,13,Undecided,DK
+ipsos-2026-12-10,V1AB/V2_ALL,14,Prefer not to say,REFUSED
+ipsos-2026-12-10,V1AB/V2_LIKELY,1,Conservative,CON
+ipsos-2026-12-10,V1AB/V2_LIKELY,2,Labour,LAB
+ipsos-2026-12-10,V1AB/V2_LIKELY,3,Reform UK,REF
+ipsos-2026-12-10,V1AB/V2_LIKELY,4,Liberal Democrats (Lib,LD
+ipsos-2026-12-10,V1AB/V2_LIKELY,5,Scottish National Party,SNP
+ipsos-2026-12-10,V1AB/V2_LIKELY,6,Plaid Cymru,PC
+ipsos-2026-12-10,V1AB/V2_LIKELY,7,Green Party,GRN
+ipsos-2026-12-10,V1AB/V2_LIKELY,8,Alba Party,OTH
+ipsos-2026-12-10,V1AB/V2_LIKELY,9,Independent candidate,OTH
+ipsos-2026-12-10,V1AB/V2_LIKELY,10,Restore Britain,RB
+ipsos-2026-12-10,V1AB/V2_LIKELY,11,Other,OTH
+ipsos-2026-12-10,V1AB/V2_LIKELY,12,Would not vote,WNV
+ipsos-2026-12-10,V1AB/V2_LIKELY,13,Undecided,DK
+ipsos-2026-12-10,V1AB/V2_LIKELY,14,Prefer not to say,REFUSED
+ipsos-2026-12-10,V1AB,1,Conservative,CON
+ipsos-2026-12-10,V1AB,2,Labour,LAB
+ipsos-2026-12-10,V1AB,3,Liberal Democrats (Lib,LD
+ipsos-2026-12-10,V1AB,4,Scottish National Party,SNP
+ipsos-2026-12-10,V1AB,5,Plaid Cymru,PC
+ipsos-2026-12-10,V1AB,6,Green Party,GRN
+ipsos-2026-12-10,V1AB,7,Reform UK,REF
+ipsos-2026-12-10,V1AB,8,Alba Party,OTH
+ipsos-2026-12-10,V1AB,9,Independent candidate,OTH
+ipsos-2026-12-10,V1AB,10,Restore Britain,RB
+ipsos-2026-12-10,V1AB,11,Other,OTH
+ipsos-2026-12-10,V1AB,12,Undecided,DK
+ipsos-2026-12-10,V1AB,13,Would not vote,WNV
+ipsos-2026-12-10,V1AB,14,Prefer not to say,REFUSED
+ipsos-2026-12-10,V2,1,Conservative,CON
+ipsos-2026-12-10,V2,2,Labour,LAB
+ipsos-2026-12-10,V2,3,Liberal Democrats (Lib,LD
+ipsos-2026-12-10,V2,4,Scottish National Party,SNP
+ipsos-2026-12-10,V2,5,Plaid Cymru,PC
+ipsos-2026-12-10,V2,6,Green Party,GRN
+ipsos-2026-12-10,V2,7,Reform UK,REF
+ipsos-2026-12-10,V2,8,Alba Party,OTH
+ipsos-2026-12-10,V2,9,Independent candidate,OTH
+ipsos-2026-12-10,V2,10,Restore Britain,RB
+ipsos-2026-12-10,V2,11,Other,OTH
+ipsos-2026-12-10,V2,12,Undecided,DK
+ipsos-2026-12-10,V2,13,Would not vote,WNV
+ipsos-2026-12-10,V2,14,Prefer not to say,REFUSED

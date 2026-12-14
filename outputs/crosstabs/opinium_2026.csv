@@ -22068,3 +22068,1057 @@ opinium-2026-11-20,HeadlineVI,vi_headline_derived,Region,Scotland,region:scotlan
 opinium-2026-11-20,HeadlineVI,vi_headline_derived,Region,Northern Ireland,region:northern ireland,Other,OTH,0.0,0.0,0.0,0.0
 opinium-2026-11-20,HeadlineVI,vi_headline_derived,Disability,Disabled,disability:disabled,Other,OTH,4.7403,17.0,359.0,349.0
 opinium-2026-11-20,HeadlineVI,vi_headline_derived,Disability,Not disabled,disability:not disabled,Other,OTH,4.7464,53.0,1149.0,1124.0
+opinium-2026-12-11,V003,vi_first,Total,Total,total,Labour,LAB,24.4491,440.0,1805.0,1799.0
+opinium-2026-12-11,V003,vi_first,Headline VI,Con,current_vi:CON,Labour,LAB,0.0,0.0,305.0,311.0
+opinium-2026-12-11,V003,vi_first,Headline VI,Lab,current_vi:LAB,Labour,LAB,100.0,440.0,458.0,440.0
+opinium-2026-12-11,V003,vi_first,Headline VI,Lib Dem,current_vi:LD,Labour,LAB,0.0,0.0,119.0,144.0
+opinium-2026-12-11,V003,vi_first,Headline VI,Reform,current_vi:REF,Labour,LAB,0.0,0.0,348.0,337.0
+opinium-2026-12-11,V003,vi_first,Headline VI,Green,current_vi:GRN,Labour,LAB,0.0,0.0,171.0,159.0
+opinium-2026-12-11,V003,vi_first,2024 vote,Con,ge2024:CON,Labour,LAB,5.1617,17.0,321.0,335.0
+opinium-2026-12-11,V003,vi_first,2024 vote,Lab,ge2024:LAB,Labour,LAB,61.7773,293.0,512.0,474.0
+opinium-2026-12-11,V003,vi_first,2024 vote,Lib Dem,ge2024:LD,Labour,LAB,11.6579,20.0,143.0,173.0
+opinium-2026-12-11,V003,vi_first,2024 vote,Reform,ge2024:REF,Labour,LAB,2.6572,5.0,219.0,202.0
+opinium-2026-12-11,V003,vi_first,2024 vote,Green,ge2024:GRN,Labour,LAB,11.2029,11.0,110.0,96.0
+opinium-2026-12-11,V003,vi_first,2019 vote,Con,ge2019:CON,Labour,LAB,7.2989,40.0,544.0,552.0
+opinium-2026-12-11,V003,vi_first,2019 vote,Lab,ge2019:LAB,Labour,LAB,58.1144,251.0,445.0,432.0
+opinium-2026-12-11,V003,vi_first,2019 vote,Lib Dem,ge2019:LD,Labour,LAB,15.9657,21.0,116.0,131.0
+opinium-2026-12-11,V003,vi_first,EU Referendum vote,Remain,euref:remain,Labour,LAB,32.2387,215.0,640.0,667.0
+opinium-2026-12-11,V003,vi_first,EU Referendum vote,Leave,euref:leave,Labour,LAB,14.3889,96.0,661.0,670.0
+opinium-2026-12-11,V003,vi_first,Gender,Male,sex:male,Labour,LAB,26.11,230.0,818.0,881.0
+opinium-2026-12-11,V003,vi_first,Gender,Female,sex:female,Labour,LAB,22.9095,209.0,982.0,913.0
+opinium-2026-12-11,V003,vi_first,Age,18-34,age:18-34,Labour,LAB,32.3217,158.0,478.0,488.0
+opinium-2026-12-11,V003,vi_first,Age,35-49,age:35-49,Labour,LAB,25.7457,108.0,409.0,418.0
+opinium-2026-12-11,V003,vi_first,Age,50-64,age:50-64,Labour,LAB,24.1507,110.0,450.0,455.0
+opinium-2026-12-11,V003,vi_first,Age,65+,age:65+,Labour,LAB,14.7309,64.0,468.0,437.0
+opinium-2026-12-11,V003,vi_first,Region,Scotland,region:scotland,Labour,LAB,17.267,27.0,192.0,155.0
+opinium-2026-12-11,V003,vi_first,Region,Northern Ireland,region:northern ireland,Labour,LAB,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003,vi_first,Region,North East,region:north east,Labour,LAB,23.1278,18.0,89.0,79.0
+opinium-2026-12-11,V003,vi_first,Region,North West,region:north west,Labour,LAB,30.7579,64.0,225.0,209.0
+opinium-2026-12-11,V003,vi_first,Region,Yorkshire and Humberside,region:yorkshire and humberside,Labour,LAB,30.7245,47.0,162.0,152.0
+opinium-2026-12-11,V003,vi_first,Region,East Midlands,region:east midlands,Labour,LAB,21.2117,27.0,159.0,128.0
+opinium-2026-12-11,V003,vi_first,Region,West Midlands,region:west midlands,Labour,LAB,28.7958,46.0,165.0,160.0
+opinium-2026-12-11,V003,vi_first,Region,Wales,region:wales,Labour,LAB,20.5905,17.0,74.0,84.0
+opinium-2026-12-11,V003,vi_first,Region,East of England,region:east of england,Labour,LAB,21.4407,34.0,147.0,160.0
+opinium-2026-12-11,V003,vi_first,Region,London,region:london,Labour,LAB,32.956,79.0,179.0,241.0
+opinium-2026-12-11,V003,vi_first,Region,South East,region:south east,Labour,LAB,17.4165,47.0,260.0,270.0
+opinium-2026-12-11,V003,vi_first,Region,South West,region:south west,Labour,LAB,20.2095,32.0,153.0,160.0
+opinium-2026-12-11,V003,vi_first,Total,Total,total,Reform UK,REF,18.743,337.0,1805.0,1799.0
+opinium-2026-12-11,V003,vi_first,Headline VI,Con,current_vi:CON,Reform UK,REF,0.0,0.0,305.0,311.0
+opinium-2026-12-11,V003,vi_first,Headline VI,Lab,current_vi:LAB,Reform UK,REF,0.0,0.0,458.0,440.0
+opinium-2026-12-11,V003,vi_first,Headline VI,Lib Dem,current_vi:LD,Reform UK,REF,0.0,0.0,119.0,144.0
+opinium-2026-12-11,V003,vi_first,Headline VI,Reform,current_vi:REF,Reform UK,REF,100.0,337.0,348.0,337.0
+opinium-2026-12-11,V003,vi_first,Headline VI,Green,current_vi:GRN,Reform UK,REF,0.0,0.0,171.0,159.0
+opinium-2026-12-11,V003,vi_first,2024 vote,Con,ge2024:CON,Reform UK,REF,18.1685,61.0,321.0,335.0
+opinium-2026-12-11,V003,vi_first,2024 vote,Lab,ge2024:LAB,Reform UK,REF,9.4702,45.0,512.0,474.0
+opinium-2026-12-11,V003,vi_first,2024 vote,Lib Dem,ge2024:LD,Reform UK,REF,2.9127,5.0,143.0,173.0
+opinium-2026-12-11,V003,vi_first,2024 vote,Reform,ge2024:REF,Reform UK,REF,71.7679,145.0,219.0,202.0
+opinium-2026-12-11,V003,vi_first,2024 vote,Green,ge2024:GRN,Reform UK,REF,10.3099,10.0,110.0,96.0
+opinium-2026-12-11,V003,vi_first,2019 vote,Con,ge2019:CON,Reform UK,REF,27.8412,154.0,544.0,552.0
+opinium-2026-12-11,V003,vi_first,2019 vote,Lab,ge2019:LAB,Reform UK,REF,9.7543,42.0,445.0,432.0
+opinium-2026-12-11,V003,vi_first,2019 vote,Lib Dem,ge2019:LD,Reform UK,REF,3.904,5.0,116.0,131.0
+opinium-2026-12-11,V003,vi_first,EU Referendum vote,Remain,euref:remain,Reform UK,REF,7.3668,49.0,640.0,667.0
+opinium-2026-12-11,V003,vi_first,EU Referendum vote,Leave,euref:leave,Reform UK,REF,31.1219,209.0,661.0,670.0
+opinium-2026-12-11,V003,vi_first,Gender,Male,sex:male,Reform UK,REF,23.3048,205.0,818.0,881.0
+opinium-2026-12-11,V003,vi_first,Gender,Female,sex:female,Reform UK,REF,14.2881,130.0,982.0,913.0
+opinium-2026-12-11,V003,vi_first,Age,18-34,age:18-34,Reform UK,REF,18.4581,90.0,478.0,488.0
+opinium-2026-12-11,V003,vi_first,Age,35-49,age:35-49,Reform UK,REF,19.4479,81.0,409.0,418.0
+opinium-2026-12-11,V003,vi_first,Age,50-64,age:50-64,Reform UK,REF,14.8961,68.0,450.0,455.0
+opinium-2026-12-11,V003,vi_first,Age,65+,age:65+,Reform UK,REF,22.3869,98.0,468.0,437.0
+opinium-2026-12-11,V003,vi_first,Region,Scotland,region:scotland,Reform UK,REF,14.3099,22.0,192.0,155.0
+opinium-2026-12-11,V003,vi_first,Region,Northern Ireland,region:northern ireland,Reform UK,REF,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003,vi_first,Region,North East,region:north east,Reform UK,REF,27.9665,22.0,89.0,79.0
+opinium-2026-12-11,V003,vi_first,Region,North West,region:north west,Reform UK,REF,18.6343,39.0,225.0,209.0
+opinium-2026-12-11,V003,vi_first,Region,Yorkshire and Humberside,region:yorkshire and humberside,Reform UK,REF,20.5854,31.0,162.0,152.0
+opinium-2026-12-11,V003,vi_first,Region,East Midlands,region:east midlands,Reform UK,REF,23.6642,30.0,159.0,128.0
+opinium-2026-12-11,V003,vi_first,Region,West Midlands,region:west midlands,Reform UK,REF,23.034,37.0,165.0,160.0
+opinium-2026-12-11,V003,vi_first,Region,Wales,region:wales,Reform UK,REF,23.2157,19.0,74.0,84.0
+opinium-2026-12-11,V003,vi_first,Region,East of England,region:east of england,Reform UK,REF,21.0778,34.0,147.0,160.0
+opinium-2026-12-11,V003,vi_first,Region,London,region:london,Reform UK,REF,13.881,33.0,179.0,241.0
+opinium-2026-12-11,V003,vi_first,Region,South East,region:south east,Reform UK,REF,17.4905,47.0,260.0,270.0
+opinium-2026-12-11,V003,vi_first,Region,South West,region:south west,Reform UK,REF,13.3997,21.0,153.0,160.0
+opinium-2026-12-11,V003,vi_first,Total,Total,total,Conservative,CON,17.2849,311.0,1805.0,1799.0
+opinium-2026-12-11,V003,vi_first,Headline VI,Con,current_vi:CON,Conservative,CON,100.0,311.0,305.0,311.0
+opinium-2026-12-11,V003,vi_first,Headline VI,Lab,current_vi:LAB,Conservative,CON,0.0,0.0,458.0,440.0
+opinium-2026-12-11,V003,vi_first,Headline VI,Lib Dem,current_vi:LD,Conservative,CON,0.0,0.0,119.0,144.0
+opinium-2026-12-11,V003,vi_first,Headline VI,Reform,current_vi:REF,Conservative,CON,0.0,0.0,348.0,337.0
+opinium-2026-12-11,V003,vi_first,Headline VI,Green,current_vi:GRN,Conservative,CON,0.0,0.0,171.0,159.0
+opinium-2026-12-11,V003,vi_first,2024 vote,Con,ge2024:CON,Conservative,CON,64.0355,214.0,321.0,335.0
+opinium-2026-12-11,V003,vi_first,2024 vote,Lab,ge2024:LAB,Conservative,CON,3.9747,19.0,512.0,474.0
+opinium-2026-12-11,V003,vi_first,2024 vote,Lib Dem,ge2024:LD,Conservative,CON,9.2189,16.0,143.0,173.0
+opinium-2026-12-11,V003,vi_first,2024 vote,Reform,ge2024:REF,Conservative,CON,7.6998,16.0,219.0,202.0
+opinium-2026-12-11,V003,vi_first,2024 vote,Green,ge2024:GRN,Conservative,CON,1.6961,2.0,110.0,96.0
+opinium-2026-12-11,V003,vi_first,2019 vote,Con,ge2019:CON,Conservative,CON,44.1007,244.0,544.0,552.0
+opinium-2026-12-11,V003,vi_first,2019 vote,Lab,ge2019:LAB,Conservative,CON,2.5413,11.0,445.0,432.0
+opinium-2026-12-11,V003,vi_first,2019 vote,Lib Dem,ge2019:LD,Conservative,CON,4.3642,6.0,116.0,131.0
+opinium-2026-12-11,V003,vi_first,EU Referendum vote,Remain,euref:remain,Conservative,CON,15.3484,102.0,640.0,667.0
+opinium-2026-12-11,V003,vi_first,EU Referendum vote,Leave,euref:leave,Conservative,CON,25.2082,169.0,661.0,670.0
+opinium-2026-12-11,V003,vi_first,Gender,Male,sex:male,Conservative,CON,16.166,142.0,818.0,881.0
+opinium-2026-12-11,V003,vi_first,Gender,Female,sex:female,Conservative,CON,18.3203,167.0,982.0,913.0
+opinium-2026-12-11,V003,vi_first,Age,18-34,age:18-34,Conservative,CON,8.738,43.0,478.0,488.0
+opinium-2026-12-11,V003,vi_first,Age,35-49,age:35-49,Conservative,CON,13.0643,55.0,409.0,418.0
+opinium-2026-12-11,V003,vi_first,Age,50-64,age:50-64,Conservative,CON,20.4125,93.0,450.0,455.0
+opinium-2026-12-11,V003,vi_first,Age,65+,age:65+,Conservative,CON,27.6091,121.0,468.0,437.0
+opinium-2026-12-11,V003,vi_first,Region,Scotland,region:scotland,Conservative,CON,11.7251,18.0,192.0,155.0
+opinium-2026-12-11,V003,vi_first,Region,Northern Ireland,region:northern ireland,Conservative,CON,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003,vi_first,Region,North East,region:north east,Conservative,CON,19.0595,15.0,89.0,79.0
+opinium-2026-12-11,V003,vi_first,Region,North West,region:north west,Conservative,CON,12.7231,27.0,225.0,209.0
+opinium-2026-12-11,V003,vi_first,Region,Yorkshire and Humberside,region:yorkshire and humberside,Conservative,CON,13.2113,20.0,162.0,152.0
+opinium-2026-12-11,V003,vi_first,Region,East Midlands,region:east midlands,Conservative,CON,15.2426,20.0,159.0,128.0
+opinium-2026-12-11,V003,vi_first,Region,West Midlands,region:west midlands,Conservative,CON,17.4921,28.0,165.0,160.0
+opinium-2026-12-11,V003,vi_first,Region,Wales,region:wales,Conservative,CON,9.3215,8.0,74.0,84.0
+opinium-2026-12-11,V003,vi_first,Region,East of England,region:east of england,Conservative,CON,19.8598,32.0,147.0,160.0
+opinium-2026-12-11,V003,vi_first,Region,London,region:london,Conservative,CON,19.3399,47.0,179.0,241.0
+opinium-2026-12-11,V003,vi_first,Region,South East,region:south east,Conservative,CON,23.8928,65.0,260.0,270.0
+opinium-2026-12-11,V003,vi_first,Region,South West,region:south west,Conservative,CON,20.3792,33.0,153.0,160.0
+opinium-2026-12-11,V003,vi_first,Total,Total,total,Green,GRN,8.8242,159.0,1805.0,1799.0
+opinium-2026-12-11,V003,vi_first,Headline VI,Con,current_vi:CON,Green,GRN,0.0,0.0,305.0,311.0
+opinium-2026-12-11,V003,vi_first,Headline VI,Lab,current_vi:LAB,Green,GRN,0.0,0.0,458.0,440.0
+opinium-2026-12-11,V003,vi_first,Headline VI,Lib Dem,current_vi:LD,Green,GRN,0.0,0.0,119.0,144.0
+opinium-2026-12-11,V003,vi_first,Headline VI,Reform,current_vi:REF,Green,GRN,0.0,0.0,348.0,337.0
+opinium-2026-12-11,V003,vi_first,Headline VI,Green,current_vi:GRN,Green,GRN,100.0,159.0,171.0,159.0
+opinium-2026-12-11,V003,vi_first,2024 vote,Con,ge2024:CON,Green,GRN,0.6198,2.0,321.0,335.0
+opinium-2026-12-11,V003,vi_first,2024 vote,Lab,ge2024:LAB,Green,GRN,6.8882,33.0,512.0,474.0
+opinium-2026-12-11,V003,vi_first,2024 vote,Lib Dem,ge2024:LD,Green,GRN,1.9931,3.0,143.0,173.0
+opinium-2026-12-11,V003,vi_first,2024 vote,Reform,ge2024:REF,Green,GRN,0.7778,2.0,219.0,202.0
+opinium-2026-12-11,V003,vi_first,2024 vote,Green,ge2024:GRN,Green,GRN,58.3964,56.0,110.0,96.0
+opinium-2026-12-11,V003,vi_first,2019 vote,Con,ge2019:CON,Green,GRN,1.3192,7.0,544.0,552.0
+opinium-2026-12-11,V003,vi_first,2019 vote,Lab,ge2019:LAB,Green,GRN,11.4244,49.0,445.0,432.0
+opinium-2026-12-11,V003,vi_first,2019 vote,Lib Dem,ge2019:LD,Green,GRN,3.5212,5.0,116.0,131.0
+opinium-2026-12-11,V003,vi_first,EU Referendum vote,Remain,euref:remain,Green,GRN,8.7815,59.0,640.0,667.0
+opinium-2026-12-11,V003,vi_first,EU Referendum vote,Leave,euref:leave,Green,GRN,3.0992,21.0,661.0,670.0
+opinium-2026-12-11,V003,vi_first,Gender,Male,sex:male,Green,GRN,7.3166,64.0,818.0,881.0
+opinium-2026-12-11,V003,vi_first,Gender,Female,sex:female,Green,GRN,10.2909,94.0,982.0,913.0
+opinium-2026-12-11,V003,vi_first,Age,18-34,age:18-34,Green,GRN,17.5886,86.0,478.0,488.0
+opinium-2026-12-11,V003,vi_first,Age,35-49,age:35-49,Green,GRN,9.6162,40.0,409.0,418.0
+opinium-2026-12-11,V003,vi_first,Age,50-64,age:50-64,Green,GRN,4.2949,20.0,450.0,455.0
+opinium-2026-12-11,V003,vi_first,Age,65+,age:65+,Green,GRN,2.9918,13.0,468.0,437.0
+opinium-2026-12-11,V003,vi_first,Region,Scotland,region:scotland,Green,GRN,6.6424,10.0,192.0,155.0
+opinium-2026-12-11,V003,vi_first,Region,Northern Ireland,region:northern ireland,Green,GRN,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003,vi_first,Region,North East,region:north east,Green,GRN,11.2538,9.0,89.0,79.0
+opinium-2026-12-11,V003,vi_first,Region,North West,region:north west,Green,GRN,9.9053,21.0,225.0,209.0
+opinium-2026-12-11,V003,vi_first,Region,Yorkshire and Humberside,region:yorkshire and humberside,Green,GRN,8.6283,13.0,162.0,152.0
+opinium-2026-12-11,V003,vi_first,Region,East Midlands,region:east midlands,Green,GRN,11.9784,15.0,159.0,128.0
+opinium-2026-12-11,V003,vi_first,Region,West Midlands,region:west midlands,Green,GRN,7.7707,12.0,165.0,160.0
+opinium-2026-12-11,V003,vi_first,Region,Wales,region:wales,Green,GRN,9.4319,8.0,74.0,84.0
+opinium-2026-12-11,V003,vi_first,Region,East of England,region:east of england,Green,GRN,6.4323,10.0,147.0,160.0
+opinium-2026-12-11,V003,vi_first,Region,London,region:london,Green,GRN,8.0936,19.0,179.0,241.0
+opinium-2026-12-11,V003,vi_first,Region,South East,region:south east,Green,GRN,8.5865,23.0,260.0,270.0
+opinium-2026-12-11,V003,vi_first,Region,South West,region:south west,Green,GRN,10.6053,17.0,153.0,160.0
+opinium-2026-12-11,V003,vi_first,Total,Total,total,Liberal Democrat,LD,7.9878,144.0,1805.0,1799.0
+opinium-2026-12-11,V003,vi_first,Headline VI,Con,current_vi:CON,Liberal Democrat,LD,0.0,0.0,305.0,311.0
+opinium-2026-12-11,V003,vi_first,Headline VI,Lab,current_vi:LAB,Liberal Democrat,LD,0.0,0.0,458.0,440.0
+opinium-2026-12-11,V003,vi_first,Headline VI,Lib Dem,current_vi:LD,Liberal Democrat,LD,100.0,144.0,119.0,144.0
+opinium-2026-12-11,V003,vi_first,Headline VI,Reform,current_vi:REF,Liberal Democrat,LD,0.0,0.0,348.0,337.0
+opinium-2026-12-11,V003,vi_first,Headline VI,Green,current_vi:GRN,Liberal Democrat,LD,0.0,0.0,171.0,159.0
+opinium-2026-12-11,V003,vi_first,2024 vote,Con,ge2024:CON,Liberal Democrat,LD,0.4294,1.0,321.0,335.0
+opinium-2026-12-11,V003,vi_first,2024 vote,Lab,ge2024:LAB,Liberal Democrat,LD,3.0045,14.0,512.0,474.0
+opinium-2026-12-11,V003,vi_first,2024 vote,Lib Dem,ge2024:LD,Liberal Democrat,LD,56.8019,99.0,143.0,173.0
+opinium-2026-12-11,V003,vi_first,2024 vote,Reform,ge2024:REF,Liberal Democrat,LD,0.0,0.0,219.0,202.0
+opinium-2026-12-11,V003,vi_first,2024 vote,Green,ge2024:GRN,Liberal Democrat,LD,1.8341,2.0,110.0,96.0
+opinium-2026-12-11,V003,vi_first,2019 vote,Con,ge2019:CON,Liberal Democrat,LD,2.5191,14.0,544.0,552.0
+opinium-2026-12-11,V003,vi_first,2019 vote,Lab,ge2019:LAB,Liberal Democrat,LD,4.2315,18.0,445.0,432.0
+opinium-2026-12-11,V003,vi_first,2019 vote,Lib Dem,ge2019:LD,Liberal Democrat,LD,56.4427,74.0,116.0,131.0
+opinium-2026-12-11,V003,vi_first,EU Referendum vote,Remain,euref:remain,Liberal Democrat,LD,13.9503,93.0,640.0,667.0
+opinium-2026-12-11,V003,vi_first,EU Referendum vote,Leave,euref:leave,Liberal Democrat,LD,4.2964,29.0,661.0,670.0
+opinium-2026-12-11,V003,vi_first,Gender,Male,sex:male,Liberal Democrat,LD,8.3271,73.0,818.0,881.0
+opinium-2026-12-11,V003,vi_first,Gender,Female,sex:female,Liberal Democrat,LD,7.7003,70.0,982.0,913.0
+opinium-2026-12-11,V003,vi_first,Age,18-34,age:18-34,Liberal Democrat,LD,6.1959,30.0,478.0,488.0
+opinium-2026-12-11,V003,vi_first,Age,35-49,age:35-49,Liberal Democrat,LD,8.4471,35.0,409.0,418.0
+opinium-2026-12-11,V003,vi_first,Age,50-64,age:50-64,Liberal Democrat,LD,10.2985,47.0,450.0,455.0
+opinium-2026-12-11,V003,vi_first,Age,65+,age:65+,Liberal Democrat,LD,7.1467,31.0,468.0,437.0
+opinium-2026-12-11,V003,vi_first,Region,Scotland,region:scotland,Liberal Democrat,LD,5.6749,9.0,192.0,155.0
+opinium-2026-12-11,V003,vi_first,Region,Northern Ireland,region:northern ireland,Liberal Democrat,LD,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003,vi_first,Region,North East,region:north east,Liberal Democrat,LD,6.3328,5.0,89.0,79.0
+opinium-2026-12-11,V003,vi_first,Region,North West,region:north west,Liberal Democrat,LD,6.2498,13.0,225.0,209.0
+opinium-2026-12-11,V003,vi_first,Region,Yorkshire and Humberside,region:yorkshire and humberside,Liberal Democrat,LD,8.2219,13.0,162.0,152.0
+opinium-2026-12-11,V003,vi_first,Region,East Midlands,region:east midlands,Liberal Democrat,LD,4.6502,6.0,159.0,128.0
+opinium-2026-12-11,V003,vi_first,Region,West Midlands,region:west midlands,Liberal Democrat,LD,8.2458,13.0,165.0,160.0
+opinium-2026-12-11,V003,vi_first,Region,Wales,region:wales,Liberal Democrat,LD,1.7073,1.0,74.0,84.0
+opinium-2026-12-11,V003,vi_first,Region,East of England,region:east of england,Liberal Democrat,LD,7.6997,12.0,147.0,160.0
+opinium-2026-12-11,V003,vi_first,Region,London,region:london,Liberal Democrat,LD,10.6477,26.0,179.0,241.0
+opinium-2026-12-11,V003,vi_first,Region,South East,region:south east,Liberal Democrat,LD,9.3547,25.0,260.0,270.0
+opinium-2026-12-11,V003,vi_first,Region,South West,region:south west,Liberal Democrat,LD,12.7618,20.0,153.0,160.0
+opinium-2026-12-11,V003,vi_first,Total,Total,total,Scottish National Party (SNP),SNP,2.9076,52.0,1805.0,1799.0
+opinium-2026-12-11,V003,vi_first,Headline VI,Con,current_vi:CON,Scottish National Party (SNP),SNP,0.0,0.0,305.0,311.0
+opinium-2026-12-11,V003,vi_first,Headline VI,Lab,current_vi:LAB,Scottish National Party (SNP),SNP,0.0,0.0,458.0,440.0
+opinium-2026-12-11,V003,vi_first,Headline VI,Lib Dem,current_vi:LD,Scottish National Party (SNP),SNP,0.0,0.0,119.0,144.0
+opinium-2026-12-11,V003,vi_first,Headline VI,Reform,current_vi:REF,Scottish National Party (SNP),SNP,0.0,0.0,348.0,337.0
+opinium-2026-12-11,V003,vi_first,Headline VI,Green,current_vi:GRN,Scottish National Party (SNP),SNP,0.0,0.0,171.0,159.0
+opinium-2026-12-11,V003,vi_first,2024 vote,Con,ge2024:CON,Scottish National Party (SNP),SNP,0.263,1.0,321.0,335.0
+opinium-2026-12-11,V003,vi_first,2024 vote,Lab,ge2024:LAB,Scottish National Party (SNP),SNP,1.8952,9.0,512.0,474.0
+opinium-2026-12-11,V003,vi_first,2024 vote,Lib Dem,ge2024:LD,Scottish National Party (SNP),SNP,0.8743,2.0,143.0,173.0
+opinium-2026-12-11,V003,vi_first,2024 vote,Reform,ge2024:REF,Scottish National Party (SNP),SNP,0.3244,1.0,219.0,202.0
+opinium-2026-12-11,V003,vi_first,2024 vote,Green,ge2024:GRN,Scottish National Party (SNP),SNP,0.0,0.0,110.0,96.0
+opinium-2026-12-11,V003,vi_first,2019 vote,Con,ge2019:CON,Scottish National Party (SNP),SNP,0.0682,0.0,544.0,552.0
+opinium-2026-12-11,V003,vi_first,2019 vote,Lab,ge2019:LAB,Scottish National Party (SNP),SNP,0.8534,4.0,445.0,432.0
+opinium-2026-12-11,V003,vi_first,2019 vote,Lib Dem,ge2019:LD,Scottish National Party (SNP),SNP,0.0,0.0,116.0,131.0
+opinium-2026-12-11,V003,vi_first,EU Referendum vote,Remain,euref:remain,Scottish National Party (SNP),SNP,5.3134,35.0,640.0,667.0
+opinium-2026-12-11,V003,vi_first,EU Referendum vote,Leave,euref:leave,Scottish National Party (SNP),SNP,1.0918,7.0,661.0,670.0
+opinium-2026-12-11,V003,vi_first,Gender,Male,sex:male,Scottish National Party (SNP),SNP,3.1888,28.0,818.0,881.0
+opinium-2026-12-11,V003,vi_first,Gender,Female,sex:female,Scottish National Party (SNP),SNP,2.6508,24.0,982.0,913.0
+opinium-2026-12-11,V003,vi_first,Age,18-34,age:18-34,Scottish National Party (SNP),SNP,2.8388,14.0,478.0,488.0
+opinium-2026-12-11,V003,vi_first,Age,35-49,age:35-49,Scottish National Party (SNP),SNP,3.7164,16.0,409.0,418.0
+opinium-2026-12-11,V003,vi_first,Age,50-64,age:50-64,Scottish National Party (SNP),SNP,2.9512,13.0,450.0,455.0
+opinium-2026-12-11,V003,vi_first,Age,65+,age:65+,Scottish National Party (SNP),SNP,2.1659,9.0,468.0,437.0
+opinium-2026-12-11,V003,vi_first,Region,Scotland,region:scotland,Scottish National Party (SNP),SNP,33.7681,52.0,192.0,155.0
+opinium-2026-12-11,V003,vi_first,Region,Northern Ireland,region:northern ireland,Scottish National Party (SNP),SNP,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003,vi_first,Region,North East,region:north east,Scottish National Party (SNP),SNP,0.0,0.0,89.0,79.0
+opinium-2026-12-11,V003,vi_first,Region,North West,region:north west,Scottish National Party (SNP),SNP,0.0,0.0,225.0,209.0
+opinium-2026-12-11,V003,vi_first,Region,Yorkshire and Humberside,region:yorkshire and humberside,Scottish National Party (SNP),SNP,0.0,0.0,162.0,152.0
+opinium-2026-12-11,V003,vi_first,Region,East Midlands,region:east midlands,Scottish National Party (SNP),SNP,0.0,0.0,159.0,128.0
+opinium-2026-12-11,V003,vi_first,Region,West Midlands,region:west midlands,Scottish National Party (SNP),SNP,0.0,0.0,165.0,160.0
+opinium-2026-12-11,V003,vi_first,Region,Wales,region:wales,Scottish National Party (SNP),SNP,0.0,0.0,74.0,84.0
+opinium-2026-12-11,V003,vi_first,Region,East of England,region:east of england,Scottish National Party (SNP),SNP,0.0,0.0,147.0,160.0
+opinium-2026-12-11,V003,vi_first,Region,London,region:london,Scottish National Party (SNP),SNP,0.0,0.0,179.0,241.0
+opinium-2026-12-11,V003,vi_first,Region,South East,region:south east,Scottish National Party (SNP),SNP,0.0,0.0,260.0,270.0
+opinium-2026-12-11,V003,vi_first,Region,South West,region:south west,Scottish National Party (SNP),SNP,0.0,0.0,153.0,160.0
+opinium-2026-12-11,V003,vi_first,Total,Total,total,Plaid Cymru,PC,0.5699,10.0,1805.0,1799.0
+opinium-2026-12-11,V003,vi_first,Headline VI,Con,current_vi:CON,Plaid Cymru,PC,0.0,0.0,305.0,311.0
+opinium-2026-12-11,V003,vi_first,Headline VI,Lab,current_vi:LAB,Plaid Cymru,PC,0.0,0.0,458.0,440.0
+opinium-2026-12-11,V003,vi_first,Headline VI,Lib Dem,current_vi:LD,Plaid Cymru,PC,0.0,0.0,119.0,144.0
+opinium-2026-12-11,V003,vi_first,Headline VI,Reform,current_vi:REF,Plaid Cymru,PC,0.0,0.0,348.0,337.0
+opinium-2026-12-11,V003,vi_first,Headline VI,Green,current_vi:GRN,Plaid Cymru,PC,0.0,0.0,171.0,159.0
+opinium-2026-12-11,V003,vi_first,2024 vote,Con,ge2024:CON,Plaid Cymru,PC,0.0,0.0,321.0,335.0
+opinium-2026-12-11,V003,vi_first,2024 vote,Lab,ge2024:LAB,Plaid Cymru,PC,0.8649,4.0,512.0,474.0
+opinium-2026-12-11,V003,vi_first,2024 vote,Lib Dem,ge2024:LD,Plaid Cymru,PC,0.0,0.0,143.0,173.0
+opinium-2026-12-11,V003,vi_first,2024 vote,Reform,ge2024:REF,Plaid Cymru,PC,0.0,0.0,219.0,202.0
+opinium-2026-12-11,V003,vi_first,2024 vote,Green,ge2024:GRN,Plaid Cymru,PC,0.0,0.0,110.0,96.0
+opinium-2026-12-11,V003,vi_first,2019 vote,Con,ge2019:CON,Plaid Cymru,PC,0.5844,3.0,544.0,552.0
+opinium-2026-12-11,V003,vi_first,2019 vote,Lab,ge2019:LAB,Plaid Cymru,PC,0.6914,3.0,445.0,432.0
+opinium-2026-12-11,V003,vi_first,2019 vote,Lib Dem,ge2019:LD,Plaid Cymru,PC,0.0,0.0,116.0,131.0
+opinium-2026-12-11,V003,vi_first,EU Referendum vote,Remain,euref:remain,Plaid Cymru,PC,0.6532,4.0,640.0,667.0
+opinium-2026-12-11,V003,vi_first,EU Referendum vote,Leave,euref:leave,Plaid Cymru,PC,0.5705,4.0,661.0,670.0
+opinium-2026-12-11,V003,vi_first,Gender,Male,sex:male,Plaid Cymru,PC,0.4296,4.0,818.0,881.0
+opinium-2026-12-11,V003,vi_first,Gender,Female,sex:female,Plaid Cymru,PC,0.708,6.0,982.0,913.0
+opinium-2026-12-11,V003,vi_first,Age,18-34,age:18-34,Plaid Cymru,PC,0.424,2.0,478.0,488.0
+opinium-2026-12-11,V003,vi_first,Age,35-49,age:35-49,Plaid Cymru,PC,0.1417,1.0,409.0,418.0
+opinium-2026-12-11,V003,vi_first,Age,50-64,age:50-64,Plaid Cymru,PC,0.358,2.0,450.0,455.0
+opinium-2026-12-11,V003,vi_first,Age,65+,age:65+,Plaid Cymru,PC,1.3623,6.0,468.0,437.0
+opinium-2026-12-11,V003,vi_first,Region,Scotland,region:scotland,Plaid Cymru,PC,0.0,0.0,192.0,155.0
+opinium-2026-12-11,V003,vi_first,Region,Northern Ireland,region:northern ireland,Plaid Cymru,PC,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003,vi_first,Region,North East,region:north east,Plaid Cymru,PC,0.0,0.0,89.0,79.0
+opinium-2026-12-11,V003,vi_first,Region,North West,region:north west,Plaid Cymru,PC,0.0,0.0,225.0,209.0
+opinium-2026-12-11,V003,vi_first,Region,Yorkshire and Humberside,region:yorkshire and humberside,Plaid Cymru,PC,0.0,0.0,162.0,152.0
+opinium-2026-12-11,V003,vi_first,Region,East Midlands,region:east midlands,Plaid Cymru,PC,0.0,0.0,159.0,128.0
+opinium-2026-12-11,V003,vi_first,Region,West Midlands,region:west midlands,Plaid Cymru,PC,0.0,0.0,165.0,160.0
+opinium-2026-12-11,V003,vi_first,Region,Wales,region:wales,Plaid Cymru,PC,12.2669,10.0,74.0,84.0
+opinium-2026-12-11,V003,vi_first,Region,East of England,region:east of england,Plaid Cymru,PC,0.0,0.0,147.0,160.0
+opinium-2026-12-11,V003,vi_first,Region,London,region:london,Plaid Cymru,PC,0.0,0.0,179.0,241.0
+opinium-2026-12-11,V003,vi_first,Region,South East,region:south east,Plaid Cymru,PC,0.0,0.0,260.0,270.0
+opinium-2026-12-11,V003,vi_first,Region,South West,region:south west,Plaid Cymru,PC,0.0,0.0,153.0,160.0
+opinium-2026-12-11,V003,vi_first,Total,Total,total,Some other party / an independent candidate,OTH,4.2101,76.0,1805.0,1799.0
+opinium-2026-12-11,V003,vi_first,Headline VI,Con,current_vi:CON,Some other party / an independent candidate,OTH,0.0,0.0,305.0,311.0
+opinium-2026-12-11,V003,vi_first,Headline VI,Lab,current_vi:LAB,Some other party / an independent candidate,OTH,0.0,0.0,458.0,440.0
+opinium-2026-12-11,V003,vi_first,Headline VI,Lib Dem,current_vi:LD,Some other party / an independent candidate,OTH,0.0,0.0,119.0,144.0
+opinium-2026-12-11,V003,vi_first,Headline VI,Reform,current_vi:REF,Some other party / an independent candidate,OTH,0.0,0.0,348.0,337.0
+opinium-2026-12-11,V003,vi_first,Headline VI,Green,current_vi:GRN,Some other party / an independent candidate,OTH,0.0,0.0,171.0,159.0
+opinium-2026-12-11,V003,vi_first,2024 vote,Con,ge2024:CON,Some other party / an independent candidate,OTH,2.0278,7.0,321.0,335.0
+opinium-2026-12-11,V003,vi_first,2024 vote,Lab,ge2024:LAB,Some other party / an independent candidate,OTH,2.4723,12.0,512.0,474.0
+opinium-2026-12-11,V003,vi_first,2024 vote,Lib Dem,ge2024:LD,Some other party / an independent candidate,OTH,0.2717,0.0,143.0,173.0
+opinium-2026-12-11,V003,vi_first,2024 vote,Reform,ge2024:REF,Some other party / an independent candidate,OTH,11.7012,24.0,219.0,202.0
+opinium-2026-12-11,V003,vi_first,2024 vote,Green,ge2024:GRN,Some other party / an independent candidate,OTH,1.9816,2.0,110.0,96.0
+opinium-2026-12-11,V003,vi_first,2019 vote,Con,ge2019:CON,Some other party / an independent candidate,OTH,4.6973,26.0,544.0,552.0
+opinium-2026-12-11,V003,vi_first,2019 vote,Lab,ge2019:LAB,Some other party / an independent candidate,OTH,3.2946,14.0,445.0,432.0
+opinium-2026-12-11,V003,vi_first,2019 vote,Lib Dem,ge2019:LD,Some other party / an independent candidate,OTH,0.0,0.0,116.0,131.0
+opinium-2026-12-11,V003,vi_first,EU Referendum vote,Remain,euref:remain,Some other party / an independent candidate,OTH,2.3722,16.0,640.0,667.0
+opinium-2026-12-11,V003,vi_first,EU Referendum vote,Leave,euref:leave,Some other party / an independent candidate,OTH,6.9346,46.0,661.0,670.0
+opinium-2026-12-11,V003,vi_first,Gender,Male,sex:male,Some other party / an independent candidate,OTH,4.4513,39.0,818.0,881.0
+opinium-2026-12-11,V003,vi_first,Gender,Female,sex:female,Some other party / an independent candidate,OTH,3.8703,35.0,982.0,913.0
+opinium-2026-12-11,V003,vi_first,Age,18-34,age:18-34,Some other party / an independent candidate,OTH,2.3297,11.0,478.0,488.0
+opinium-2026-12-11,V003,vi_first,Age,35-49,age:35-49,Some other party / an independent candidate,OTH,3.8792,16.0,409.0,418.0
+opinium-2026-12-11,V003,vi_first,Age,50-64,age:50-64,Some other party / an independent candidate,OTH,5.8075,26.0,450.0,455.0
+opinium-2026-12-11,V003,vi_first,Age,65+,age:65+,Some other party / an independent candidate,OTH,4.9649,22.0,468.0,437.0
+opinium-2026-12-11,V003,vi_first,Region,Scotland,region:scotland,Some other party / an independent candidate,OTH,2.1623,3.0,192.0,155.0
+opinium-2026-12-11,V003,vi_first,Region,Northern Ireland,region:northern ireland,Some other party / an independent candidate,OTH,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003,vi_first,Region,North East,region:north east,Some other party / an independent candidate,OTH,5.2928,4.0,89.0,79.0
+opinium-2026-12-11,V003,vi_first,Region,North West,region:north west,Some other party / an independent candidate,OTH,3.1012,6.0,225.0,209.0
+opinium-2026-12-11,V003,vi_first,Region,Yorkshire and Humberside,region:yorkshire and humberside,Some other party / an independent candidate,OTH,4.0582,6.0,162.0,152.0
+opinium-2026-12-11,V003,vi_first,Region,East Midlands,region:east midlands,Some other party / an independent candidate,OTH,7.5713,10.0,159.0,128.0
+opinium-2026-12-11,V003,vi_first,Region,West Midlands,region:west midlands,Some other party / an independent candidate,OTH,2.5437,4.0,165.0,160.0
+opinium-2026-12-11,V003,vi_first,Region,Wales,region:wales,Some other party / an independent candidate,OTH,3.1744,3.0,74.0,84.0
+opinium-2026-12-11,V003,vi_first,Region,East of England,region:east of england,Some other party / an independent candidate,OTH,6.3576,10.0,147.0,160.0
+opinium-2026-12-11,V003,vi_first,Region,London,region:london,Some other party / an independent candidate,OTH,3.023,7.0,179.0,241.0
+opinium-2026-12-11,V003,vi_first,Region,South East,region:south east,Some other party / an independent candidate,OTH,5.6955,15.0,260.0,270.0
+opinium-2026-12-11,V003,vi_first,Region,South West,region:south west,Some other party / an independent candidate,OTH,3.8891,6.0,153.0,160.0
+opinium-2026-12-11,V003,vi_first,Total,Total,total,Don't know,DK,12.1647,219.0,1805.0,1799.0
+opinium-2026-12-11,V003,vi_first,Headline VI,Con,current_vi:CON,Don't know,DK,0.0,0.0,305.0,311.0
+opinium-2026-12-11,V003,vi_first,Headline VI,Lab,current_vi:LAB,Don't know,DK,0.0,0.0,458.0,440.0
+opinium-2026-12-11,V003,vi_first,Headline VI,Lib Dem,current_vi:LD,Don't know,DK,0.0,0.0,119.0,144.0
+opinium-2026-12-11,V003,vi_first,Headline VI,Reform,current_vi:REF,Don't know,DK,0.0,0.0,348.0,337.0
+opinium-2026-12-11,V003,vi_first,Headline VI,Green,current_vi:GRN,Don't know,DK,0.0,0.0,171.0,159.0
+opinium-2026-12-11,V003,vi_first,2024 vote,Con,ge2024:CON,Don't know,DK,9.2943,31.0,321.0,335.0
+opinium-2026-12-11,V003,vi_first,2024 vote,Lab,ge2024:LAB,Don't know,DK,7.9623,38.0,512.0,474.0
+opinium-2026-12-11,V003,vi_first,2024 vote,Lib Dem,ge2024:LD,Don't know,DK,16.2696,28.0,143.0,173.0
+opinium-2026-12-11,V003,vi_first,2024 vote,Reform,ge2024:REF,Don't know,DK,5.0717,10.0,219.0,202.0
+opinium-2026-12-11,V003,vi_first,2024 vote,Green,ge2024:GRN,Don't know,DK,13.9562,13.0,110.0,96.0
+opinium-2026-12-11,V003,vi_first,2019 vote,Con,ge2019:CON,Don't know,DK,10.5073,58.0,544.0,552.0
+opinium-2026-12-11,V003,vi_first,2019 vote,Lab,ge2019:LAB,Don't know,DK,8.2104,35.0,445.0,432.0
+opinium-2026-12-11,V003,vi_first,2019 vote,Lib Dem,ge2019:LD,Don't know,DK,15.8022,21.0,116.0,131.0
+opinium-2026-12-11,V003,vi_first,EU Referendum vote,Remain,euref:remain,Don't know,DK,12.175,81.0,640.0,667.0
+opinium-2026-12-11,V003,vi_first,EU Referendum vote,Leave,euref:leave,Don't know,DK,11.137,75.0,661.0,670.0
+opinium-2026-12-11,V003,vi_first,Gender,Male,sex:male,Don't know,DK,8.6762,76.0,818.0,881.0
+opinium-2026-12-11,V003,vi_first,Gender,Female,sex:female,Don't know,DK,15.5893,142.0,982.0,913.0
+opinium-2026-12-11,V003,vi_first,Age,18-34,age:18-34,Don't know,DK,9.4059,46.0,478.0,488.0
+opinium-2026-12-11,V003,vi_first,Age,35-49,age:35-49,Don't know,DK,11.2817,47.0,409.0,418.0
+opinium-2026-12-11,V003,vi_first,Age,50-64,age:50-64,Don't know,DK,13.6462,62.0,450.0,455.0
+opinium-2026-12-11,V003,vi_first,Age,65+,age:65+,Don't know,DK,14.5484,64.0,468.0,437.0
+opinium-2026-12-11,V003,vi_first,Region,Scotland,region:scotland,Don't know,DK,7.7211,12.0,192.0,155.0
+opinium-2026-12-11,V003,vi_first,Region,Northern Ireland,region:northern ireland,Don't know,DK,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003,vi_first,Region,North East,region:north east,Don't know,DK,4.3559,3.0,89.0,79.0
+opinium-2026-12-11,V003,vi_first,Region,North West,region:north west,Don't know,DK,13.7254,29.0,225.0,209.0
+opinium-2026-12-11,V003,vi_first,Region,Yorkshire and Humberside,region:yorkshire and humberside,Don't know,DK,10.495,16.0,162.0,152.0
+opinium-2026-12-11,V003,vi_first,Region,East Midlands,region:east midlands,Don't know,DK,13.2444,17.0,159.0,128.0
+opinium-2026-12-11,V003,vi_first,Region,West Midlands,region:west midlands,Don't know,DK,9.2754,15.0,165.0,160.0
+opinium-2026-12-11,V003,vi_first,Region,Wales,region:wales,Don't know,DK,18.7403,16.0,74.0,84.0
+opinium-2026-12-11,V003,vi_first,Region,East of England,region:east of england,Don't know,DK,16.7594,27.0,147.0,160.0
+opinium-2026-12-11,V003,vi_first,Region,London,region:london,Don't know,DK,8.1916,20.0,179.0,241.0
+opinium-2026-12-11,V003,vi_first,Region,South East,region:south east,Don't know,DK,15.3882,42.0,260.0,270.0
+opinium-2026-12-11,V003,vi_first,Region,South West,region:south west,Don't know,DK,14.3844,23.0,153.0,160.0
+opinium-2026-12-11,V003,vi_first,Total,Total,total,I would not vote,WNV,2.8588,51.0,1805.0,1799.0
+opinium-2026-12-11,V003,vi_first,Headline VI,Con,current_vi:CON,I would not vote,WNV,0.0,0.0,305.0,311.0
+opinium-2026-12-11,V003,vi_first,Headline VI,Lab,current_vi:LAB,I would not vote,WNV,0.0,0.0,458.0,440.0
+opinium-2026-12-11,V003,vi_first,Headline VI,Lib Dem,current_vi:LD,I would not vote,WNV,0.0,0.0,119.0,144.0
+opinium-2026-12-11,V003,vi_first,Headline VI,Reform,current_vi:REF,I would not vote,WNV,0.0,0.0,348.0,337.0
+opinium-2026-12-11,V003,vi_first,Headline VI,Green,current_vi:GRN,I would not vote,WNV,0.0,0.0,171.0,159.0
+opinium-2026-12-11,V003,vi_first,2024 vote,Con,ge2024:CON,I would not vote,WNV,0.0,0.0,321.0,335.0
+opinium-2026-12-11,V003,vi_first,2024 vote,Lab,ge2024:LAB,I would not vote,WNV,1.6904,8.0,512.0,474.0
+opinium-2026-12-11,V003,vi_first,2024 vote,Lib Dem,ge2024:LD,I would not vote,WNV,0.0,0.0,143.0,173.0
+opinium-2026-12-11,V003,vi_first,2024 vote,Reform,ge2024:REF,I would not vote,WNV,0.0,0.0,219.0,202.0
+opinium-2026-12-11,V003,vi_first,2024 vote,Green,ge2024:GRN,I would not vote,WNV,0.6227,1.0,110.0,96.0
+opinium-2026-12-11,V003,vi_first,2019 vote,Con,ge2019:CON,I would not vote,WNV,1.0637,6.0,544.0,552.0
+opinium-2026-12-11,V003,vi_first,2019 vote,Lab,ge2019:LAB,I would not vote,WNV,0.8843,4.0,445.0,432.0
+opinium-2026-12-11,V003,vi_first,2019 vote,Lib Dem,ge2019:LD,I would not vote,WNV,0.0,0.0,116.0,131.0
+opinium-2026-12-11,V003,vi_first,EU Referendum vote,Remain,euref:remain,I would not vote,WNV,1.8005,12.0,640.0,667.0
+opinium-2026-12-11,V003,vi_first,EU Referendum vote,Leave,euref:leave,I would not vote,WNV,2.1515,14.0,661.0,670.0
+opinium-2026-12-11,V003,vi_first,Gender,Male,sex:male,I would not vote,WNV,2.0297,18.0,818.0,881.0
+opinium-2026-12-11,V003,vi_first,Gender,Female,sex:female,I would not vote,WNV,3.6725,34.0,982.0,913.0
+opinium-2026-12-11,V003,vi_first,Age,18-34,age:18-34,I would not vote,WNV,1.6993,8.0,478.0,488.0
+opinium-2026-12-11,V003,vi_first,Age,35-49,age:35-49,I would not vote,WNV,4.6598,19.0,409.0,418.0
+opinium-2026-12-11,V003,vi_first,Age,50-64,age:50-64,I would not vote,WNV,3.1843,14.0,450.0,455.0
+opinium-2026-12-11,V003,vi_first,Age,65+,age:65+,I would not vote,WNV,2.0932,9.0,468.0,437.0
+opinium-2026-12-11,V003,vi_first,Region,Scotland,region:scotland,I would not vote,WNV,0.7292,1.0,192.0,155.0
+opinium-2026-12-11,V003,vi_first,Region,Northern Ireland,region:northern ireland,I would not vote,WNV,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003,vi_first,Region,North East,region:north east,I would not vote,WNV,2.611,2.0,89.0,79.0
+opinium-2026-12-11,V003,vi_first,Region,North West,region:north west,I would not vote,WNV,4.9031,10.0,225.0,209.0
+opinium-2026-12-11,V003,vi_first,Region,Yorkshire and Humberside,region:yorkshire and humberside,I would not vote,WNV,4.0754,6.0,162.0,152.0
+opinium-2026-12-11,V003,vi_first,Region,East Midlands,region:east midlands,I would not vote,WNV,2.4372,3.0,159.0,128.0
+opinium-2026-12-11,V003,vi_first,Region,West Midlands,region:west midlands,I would not vote,WNV,2.8424,5.0,165.0,160.0
+opinium-2026-12-11,V003,vi_first,Region,Wales,region:wales,I would not vote,WNV,1.5515,1.0,74.0,84.0
+opinium-2026-12-11,V003,vi_first,Region,East of England,region:east of england,I would not vote,WNV,0.3727,1.0,147.0,160.0
+opinium-2026-12-11,V003,vi_first,Region,London,region:london,I would not vote,WNV,3.8673,9.0,179.0,241.0
+opinium-2026-12-11,V003,vi_first,Region,South East,region:south east,I would not vote,WNV,2.1754,6.0,260.0,270.0
+opinium-2026-12-11,V003,vi_first,Region,South West,region:south west,I would not vote,WNV,4.371,7.0,153.0,160.0
+opinium-2026-12-11,V003B,vi_second_screen,Total,Total,total,Restore Britain,RB,62.3401,47.0,76.0,76.0
+opinium-2026-12-11,V003B,vi_second_screen,Headline VI,Con,current_vi:CON,Restore Britain,RB,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,Headline VI,Lab,current_vi:LAB,Restore Britain,RB,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,Headline VI,Lib Dem,current_vi:LD,Restore Britain,RB,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,Headline VI,Reform,current_vi:REF,Restore Britain,RB,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,Headline VI,Green,current_vi:GRN,Restore Britain,RB,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,2024 vote,Con,ge2024:CON,Restore Britain,RB,87.7528,6.0,7.0,7.0
+opinium-2026-12-11,V003B,vi_second_screen,2024 vote,Lab,ge2024:LAB,Restore Britain,RB,39.9326,5.0,12.0,12.0
+opinium-2026-12-11,V003B,vi_second_screen,2024 vote,Lib Dem,ge2024:LD,Restore Britain,RB,100.0,0.0,1.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,2024 vote,Reform,ge2024:REF,Restore Britain,RB,80.1063,19.0,23.0,24.0
+opinium-2026-12-11,V003B,vi_second_screen,2024 vote,Green,ge2024:GRN,Restore Britain,RB,0.0,0.0,3.0,2.0
+opinium-2026-12-11,V003B,vi_second_screen,2019 vote,Con,ge2019:CON,Restore Britain,RB,83.5922,22.0,26.0,26.0
+opinium-2026-12-11,V003B,vi_second_screen,2019 vote,Lab,ge2019:LAB,Restore Britain,RB,37.1227,5.0,17.0,14.0
+opinium-2026-12-11,V003B,vi_second_screen,2019 vote,Lib Dem,ge2019:LD,Restore Britain,RB,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,EU Referendum vote,Remain,euref:remain,Restore Britain,RB,42.4487,7.0,17.0,16.0
+opinium-2026-12-11,V003B,vi_second_screen,EU Referendum vote,Leave,euref:leave,Restore Britain,RB,71.4234,33.0,45.0,46.0
+opinium-2026-12-11,V003B,vi_second_screen,Gender,Male,sex:male,Restore Britain,RB,64.6642,25.0,36.0,39.0
+opinium-2026-12-11,V003B,vi_second_screen,Gender,Female,sex:female,Restore Britain,RB,58.5151,21.0,39.0,35.0
+opinium-2026-12-11,V003B,vi_second_screen,Age,18-34,age:18-34,Restore Britain,RB,61.0408,7.0,10.0,11.0
+opinium-2026-12-11,V003B,vi_second_screen,Age,35-49,age:35-49,Restore Britain,RB,61.8724,10.0,17.0,16.0
+opinium-2026-12-11,V003B,vi_second_screen,Age,50-64,age:50-64,Restore Britain,RB,69.9885,18.0,27.0,26.0
+opinium-2026-12-11,V003B,vi_second_screen,Age,65+,age:65+,Restore Britain,RB,54.0685,12.0,22.0,22.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,Scotland,region:scotland,Restore Britain,RB,100.0,3.0,4.0,3.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,Northern Ireland,region:northern ireland,Restore Britain,RB,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,North East,region:north east,Restore Britain,RB,88.4406,4.0,4.0,4.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,North West,region:north west,Restore Britain,RB,65.3209,4.0,8.0,6.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,Yorkshire and Humberside,region:yorkshire and humberside,Restore Britain,RB,36.4175,2.0,7.0,6.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,East Midlands,region:east midlands,Restore Britain,RB,46.1437,4.0,11.0,10.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,West Midlands,region:west midlands,Restore Britain,RB,48.3195,2.0,4.0,4.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,Wales,region:wales,Restore Britain,RB,49.4326,1.0,2.0,3.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,East of England,region:east of england,Restore Britain,RB,93.0731,9.0,10.0,10.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,London,region:london,Restore Britain,RB,43.7266,3.0,6.0,7.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,South East,region:south east,Restore Britain,RB,58.3619,9.0,14.0,15.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,South West,region:south west,Restore Britain,RB,68.4448,4.0,6.0,6.0
+opinium-2026-12-11,V003B,vi_second_screen,Total,Total,total,UK Independence Party,OTH,5.0111,4.0,76.0,76.0
+opinium-2026-12-11,V003B,vi_second_screen,Headline VI,Con,current_vi:CON,UK Independence Party,OTH,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,Headline VI,Lab,current_vi:LAB,UK Independence Party,OTH,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,Headline VI,Lib Dem,current_vi:LD,UK Independence Party,OTH,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,Headline VI,Reform,current_vi:REF,UK Independence Party,OTH,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,Headline VI,Green,current_vi:GRN,UK Independence Party,OTH,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,2024 vote,Con,ge2024:CON,UK Independence Party,OTH,0.0,0.0,7.0,7.0
+opinium-2026-12-11,V003B,vi_second_screen,2024 vote,Lab,ge2024:LAB,UK Independence Party,OTH,0.0,0.0,12.0,12.0
+opinium-2026-12-11,V003B,vi_second_screen,2024 vote,Lib Dem,ge2024:LD,UK Independence Party,OTH,0.0,0.0,1.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,2024 vote,Reform,ge2024:REF,UK Independence Party,OTH,10.6302,3.0,23.0,24.0
+opinium-2026-12-11,V003B,vi_second_screen,2024 vote,Green,ge2024:GRN,UK Independence Party,OTH,0.0,0.0,3.0,2.0
+opinium-2026-12-11,V003B,vi_second_screen,2019 vote,Con,ge2019:CON,UK Independence Party,OTH,6.4256,2.0,26.0,26.0
+opinium-2026-12-11,V003B,vi_second_screen,2019 vote,Lab,ge2019:LAB,UK Independence Party,OTH,9.0128,1.0,17.0,14.0
+opinium-2026-12-11,V003B,vi_second_screen,2019 vote,Lib Dem,ge2019:LD,UK Independence Party,OTH,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,EU Referendum vote,Remain,euref:remain,UK Independence Party,OTH,8.1132,1.0,17.0,16.0
+opinium-2026-12-11,V003B,vi_second_screen,EU Referendum vote,Leave,euref:leave,UK Independence Party,OTH,5.4024,3.0,45.0,46.0
+opinium-2026-12-11,V003B,vi_second_screen,Gender,Male,sex:male,UK Independence Party,OTH,2.155,1.0,36.0,39.0
+opinium-2026-12-11,V003B,vi_second_screen,Gender,Female,sex:female,UK Independence Party,OTH,8.3449,3.0,39.0,35.0
+opinium-2026-12-11,V003B,vi_second_screen,Age,18-34,age:18-34,UK Independence Party,OTH,0.0,0.0,10.0,11.0
+opinium-2026-12-11,V003B,vi_second_screen,Age,35-49,age:35-49,UK Independence Party,OTH,0.0,0.0,17.0,16.0
+opinium-2026-12-11,V003B,vi_second_screen,Age,50-64,age:50-64,UK Independence Party,OTH,4.858,1.0,27.0,26.0
+opinium-2026-12-11,V003B,vi_second_screen,Age,65+,age:65+,UK Independence Party,OTH,11.5651,3.0,22.0,22.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,Scotland,region:scotland,UK Independence Party,OTH,0.0,0.0,4.0,3.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,Northern Ireland,region:northern ireland,UK Independence Party,OTH,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,North East,region:north east,UK Independence Party,OTH,0.0,0.0,4.0,4.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,North West,region:north west,UK Independence Party,OTH,0.0,0.0,8.0,6.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,Yorkshire and Humberside,region:yorkshire and humberside,UK Independence Party,OTH,20.7603,1.0,7.0,6.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,East Midlands,region:east midlands,UK Independence Party,OTH,0.0,0.0,11.0,10.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,West Midlands,region:west midlands,UK Independence Party,OTH,20.7793,1.0,4.0,4.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,Wales,region:wales,UK Independence Party,OTH,0.0,0.0,2.0,3.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,East of England,region:east of england,UK Independence Party,OTH,0.0,0.0,10.0,10.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,London,region:london,UK Independence Party,OTH,22.9121,2.0,6.0,7.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,South East,region:south east,UK Independence Party,OTH,0.0,0.0,14.0,15.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,South West,region:south west,UK Independence Party,OTH,0.0,0.0,6.0,6.0
+opinium-2026-12-11,V003B,vi_second_screen,Total,Total,total,The Yorkshire Party,OTH,1.5004,1.0,76.0,76.0
+opinium-2026-12-11,V003B,vi_second_screen,Headline VI,Con,current_vi:CON,The Yorkshire Party,OTH,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,Headline VI,Lab,current_vi:LAB,The Yorkshire Party,OTH,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,Headline VI,Lib Dem,current_vi:LD,The Yorkshire Party,OTH,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,Headline VI,Reform,current_vi:REF,The Yorkshire Party,OTH,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,Headline VI,Green,current_vi:GRN,The Yorkshire Party,OTH,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,2024 vote,Con,ge2024:CON,The Yorkshire Party,OTH,0.0,0.0,7.0,7.0
+opinium-2026-12-11,V003B,vi_second_screen,2024 vote,Lab,ge2024:LAB,The Yorkshire Party,OTH,9.6869,1.0,12.0,12.0
+opinium-2026-12-11,V003B,vi_second_screen,2024 vote,Lib Dem,ge2024:LD,The Yorkshire Party,OTH,0.0,0.0,1.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,2024 vote,Reform,ge2024:REF,The Yorkshire Party,OTH,0.0,0.0,23.0,24.0
+opinium-2026-12-11,V003B,vi_second_screen,2024 vote,Green,ge2024:GRN,The Yorkshire Party,OTH,0.0,0.0,3.0,2.0
+opinium-2026-12-11,V003B,vi_second_screen,2019 vote,Con,ge2019:CON,The Yorkshire Party,OTH,0.0,0.0,26.0,26.0
+opinium-2026-12-11,V003B,vi_second_screen,2019 vote,Lab,ge2019:LAB,The Yorkshire Party,OTH,7.981,1.0,17.0,14.0
+opinium-2026-12-11,V003B,vi_second_screen,2019 vote,Lib Dem,ge2019:LD,The Yorkshire Party,OTH,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,EU Referendum vote,Remain,euref:remain,The Yorkshire Party,OTH,7.1844,1.0,17.0,16.0
+opinium-2026-12-11,V003B,vi_second_screen,EU Referendum vote,Leave,euref:leave,The Yorkshire Party,OTH,0.0,0.0,45.0,46.0
+opinium-2026-12-11,V003B,vi_second_screen,Gender,Male,sex:male,The Yorkshire Party,OTH,0.0,0.0,36.0,39.0
+opinium-2026-12-11,V003B,vi_second_screen,Gender,Female,sex:female,The Yorkshire Party,OTH,3.2142,1.0,39.0,35.0
+opinium-2026-12-11,V003B,vi_second_screen,Age,18-34,age:18-34,The Yorkshire Party,OTH,0.0,0.0,10.0,11.0
+opinium-2026-12-11,V003B,vi_second_screen,Age,35-49,age:35-49,The Yorkshire Party,OTH,0.0,0.0,17.0,16.0
+opinium-2026-12-11,V003B,vi_second_screen,Age,50-64,age:50-64,The Yorkshire Party,OTH,0.0,0.0,27.0,26.0
+opinium-2026-12-11,V003B,vi_second_screen,Age,65+,age:65+,The Yorkshire Party,OTH,5.2316,1.0,22.0,22.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,Scotland,region:scotland,The Yorkshire Party,OTH,0.0,0.0,4.0,3.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,Northern Ireland,region:northern ireland,The Yorkshire Party,OTH,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,North East,region:north east,The Yorkshire Party,OTH,0.0,0.0,4.0,4.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,North West,region:north west,The Yorkshire Party,OTH,0.0,0.0,8.0,6.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,Yorkshire and Humberside,region:yorkshire and humberside,The Yorkshire Party,OTH,18.3835,1.0,7.0,6.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,East Midlands,region:east midlands,The Yorkshire Party,OTH,0.0,0.0,11.0,10.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,West Midlands,region:west midlands,The Yorkshire Party,OTH,0.0,0.0,4.0,4.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,Wales,region:wales,The Yorkshire Party,OTH,0.0,0.0,2.0,3.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,East of England,region:east of england,The Yorkshire Party,OTH,0.0,0.0,10.0,10.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,London,region:london,The Yorkshire Party,OTH,0.0,0.0,6.0,7.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,South East,region:south east,The Yorkshire Party,OTH,0.0,0.0,14.0,15.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,South West,region:south west,The Yorkshire Party,OTH,0.0,0.0,6.0,6.0
+opinium-2026-12-11,V003B,vi_second_screen,Total,Total,total,Social Democratic Party,OTH,1.3208,1.0,76.0,76.0
+opinium-2026-12-11,V003B,vi_second_screen,Headline VI,Con,current_vi:CON,Social Democratic Party,OTH,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,Headline VI,Lab,current_vi:LAB,Social Democratic Party,OTH,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,Headline VI,Lib Dem,current_vi:LD,Social Democratic Party,OTH,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,Headline VI,Reform,current_vi:REF,Social Democratic Party,OTH,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,Headline VI,Green,current_vi:GRN,Social Democratic Party,OTH,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,2024 vote,Con,ge2024:CON,Social Democratic Party,OTH,0.0,0.0,7.0,7.0
+opinium-2026-12-11,V003B,vi_second_screen,2024 vote,Lab,ge2024:LAB,Social Democratic Party,OTH,0.0,0.0,12.0,12.0
+opinium-2026-12-11,V003B,vi_second_screen,2024 vote,Lib Dem,ge2024:LD,Social Democratic Party,OTH,0.0,0.0,1.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,2024 vote,Reform,ge2024:REF,Social Democratic Party,OTH,4.233,1.0,23.0,24.0
+opinium-2026-12-11,V003B,vi_second_screen,2024 vote,Green,ge2024:GRN,Social Democratic Party,OTH,0.0,0.0,3.0,2.0
+opinium-2026-12-11,V003B,vi_second_screen,2019 vote,Con,ge2019:CON,Social Democratic Party,OTH,0.0,0.0,26.0,26.0
+opinium-2026-12-11,V003B,vi_second_screen,2019 vote,Lab,ge2019:LAB,Social Democratic Party,OTH,7.0254,1.0,17.0,14.0
+opinium-2026-12-11,V003B,vi_second_screen,2019 vote,Lib Dem,ge2019:LD,Social Democratic Party,OTH,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,EU Referendum vote,Remain,euref:remain,Social Democratic Party,OTH,0.0,0.0,17.0,16.0
+opinium-2026-12-11,V003B,vi_second_screen,EU Referendum vote,Leave,euref:leave,Social Democratic Party,OTH,2.1513,1.0,45.0,46.0
+opinium-2026-12-11,V003B,vi_second_screen,Gender,Male,sex:male,Social Democratic Party,OTH,2.551,1.0,36.0,39.0
+opinium-2026-12-11,V003B,vi_second_screen,Gender,Female,sex:female,Social Democratic Party,OTH,0.0,0.0,39.0,35.0
+opinium-2026-12-11,V003B,vi_second_screen,Age,18-34,age:18-34,Social Democratic Party,OTH,0.0,0.0,10.0,11.0
+opinium-2026-12-11,V003B,vi_second_screen,Age,35-49,age:35-49,Social Democratic Party,OTH,0.0,0.0,17.0,16.0
+opinium-2026-12-11,V003B,vi_second_screen,Age,50-64,age:50-64,Social Democratic Party,OTH,3.7868,1.0,27.0,26.0
+opinium-2026-12-11,V003B,vi_second_screen,Age,65+,age:65+,Social Democratic Party,OTH,0.0,0.0,22.0,22.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,Scotland,region:scotland,Social Democratic Party,OTH,0.0,0.0,4.0,3.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,Northern Ireland,region:northern ireland,Social Democratic Party,OTH,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,North East,region:north east,Social Democratic Party,OTH,0.0,0.0,4.0,4.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,North West,region:north west,Social Democratic Party,OTH,0.0,0.0,8.0,6.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,Yorkshire and Humberside,region:yorkshire and humberside,Social Democratic Party,OTH,0.0,0.0,7.0,6.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,East Midlands,region:east midlands,Social Democratic Party,OTH,10.2969,1.0,11.0,10.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,West Midlands,region:west midlands,Social Democratic Party,OTH,0.0,0.0,4.0,4.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,Wales,region:wales,Social Democratic Party,OTH,0.0,0.0,2.0,3.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,East of England,region:east of england,Social Democratic Party,OTH,0.0,0.0,10.0,10.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,London,region:london,Social Democratic Party,OTH,0.0,0.0,6.0,7.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,South East,region:south east,Social Democratic Party,OTH,0.0,0.0,14.0,15.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,South West,region:south west,Social Democratic Party,OTH,0.0,0.0,6.0,6.0
+opinium-2026-12-11,V003B,vi_second_screen,Total,Total,total,Trade Unionist and Socialist Coalition,OTH,0.7615,1.0,76.0,76.0
+opinium-2026-12-11,V003B,vi_second_screen,Headline VI,Con,current_vi:CON,Trade Unionist and Socialist Coalition,OTH,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,Headline VI,Lab,current_vi:LAB,Trade Unionist and Socialist Coalition,OTH,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,Headline VI,Lib Dem,current_vi:LD,Trade Unionist and Socialist Coalition,OTH,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,Headline VI,Reform,current_vi:REF,Trade Unionist and Socialist Coalition,OTH,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,Headline VI,Green,current_vi:GRN,Trade Unionist and Socialist Coalition,OTH,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,2024 vote,Con,ge2024:CON,Trade Unionist and Socialist Coalition,OTH,0.0,0.0,7.0,7.0
+opinium-2026-12-11,V003B,vi_second_screen,2024 vote,Lab,ge2024:LAB,Trade Unionist and Socialist Coalition,OTH,0.0,0.0,12.0,12.0
+opinium-2026-12-11,V003B,vi_second_screen,2024 vote,Lib Dem,ge2024:LD,Trade Unionist and Socialist Coalition,OTH,0.0,0.0,1.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,2024 vote,Reform,ge2024:REF,Trade Unionist and Socialist Coalition,OTH,0.0,0.0,23.0,24.0
+opinium-2026-12-11,V003B,vi_second_screen,2024 vote,Green,ge2024:GRN,Trade Unionist and Socialist Coalition,OTH,0.0,0.0,3.0,2.0
+opinium-2026-12-11,V003B,vi_second_screen,2019 vote,Con,ge2019:CON,Trade Unionist and Socialist Coalition,OTH,0.0,0.0,26.0,26.0
+opinium-2026-12-11,V003B,vi_second_screen,2019 vote,Lab,ge2019:LAB,Trade Unionist and Socialist Coalition,OTH,4.0505,1.0,17.0,14.0
+opinium-2026-12-11,V003B,vi_second_screen,2019 vote,Lib Dem,ge2019:LD,Trade Unionist and Socialist Coalition,OTH,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,EU Referendum vote,Remain,euref:remain,Trade Unionist and Socialist Coalition,OTH,3.6462,1.0,17.0,16.0
+opinium-2026-12-11,V003B,vi_second_screen,EU Referendum vote,Leave,euref:leave,Trade Unionist and Socialist Coalition,OTH,0.0,0.0,45.0,46.0
+opinium-2026-12-11,V003B,vi_second_screen,Gender,Male,sex:male,Trade Unionist and Socialist Coalition,OTH,1.4708,1.0,36.0,39.0
+opinium-2026-12-11,V003B,vi_second_screen,Gender,Female,sex:female,Trade Unionist and Socialist Coalition,OTH,0.0,0.0,39.0,35.0
+opinium-2026-12-11,V003B,vi_second_screen,Age,18-34,age:18-34,Trade Unionist and Socialist Coalition,OTH,0.0,0.0,10.0,11.0
+opinium-2026-12-11,V003B,vi_second_screen,Age,35-49,age:35-49,Trade Unionist and Socialist Coalition,OTH,0.0,0.0,17.0,16.0
+opinium-2026-12-11,V003B,vi_second_screen,Age,50-64,age:50-64,Trade Unionist and Socialist Coalition,OTH,0.0,0.0,27.0,26.0
+opinium-2026-12-11,V003B,vi_second_screen,Age,65+,age:65+,Trade Unionist and Socialist Coalition,OTH,2.6552,1.0,22.0,22.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,Scotland,region:scotland,Trade Unionist and Socialist Coalition,OTH,0.0,0.0,4.0,3.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,Northern Ireland,region:northern ireland,Trade Unionist and Socialist Coalition,OTH,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,North East,region:north east,Trade Unionist and Socialist Coalition,OTH,0.0,0.0,4.0,4.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,North West,region:north west,Trade Unionist and Socialist Coalition,OTH,0.0,0.0,8.0,6.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,Yorkshire and Humberside,region:yorkshire and humberside,Trade Unionist and Socialist Coalition,OTH,0.0,0.0,7.0,6.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,East Midlands,region:east midlands,Trade Unionist and Socialist Coalition,OTH,5.9366,1.0,11.0,10.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,West Midlands,region:west midlands,Trade Unionist and Socialist Coalition,OTH,0.0,0.0,4.0,4.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,Wales,region:wales,Trade Unionist and Socialist Coalition,OTH,0.0,0.0,2.0,3.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,East of England,region:east of england,Trade Unionist and Socialist Coalition,OTH,0.0,0.0,10.0,10.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,London,region:london,Trade Unionist and Socialist Coalition,OTH,0.0,0.0,6.0,7.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,South East,region:south east,Trade Unionist and Socialist Coalition,OTH,0.0,0.0,14.0,15.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,South West,region:south west,Trade Unionist and Socialist Coalition,OTH,0.0,0.0,6.0,6.0
+opinium-2026-12-11,V003B,vi_second_screen,Total,Total,total,Heritage Party,OTH,0.6387,0.0,76.0,76.0
+opinium-2026-12-11,V003B,vi_second_screen,Headline VI,Con,current_vi:CON,Heritage Party,OTH,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,Headline VI,Lab,current_vi:LAB,Heritage Party,OTH,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,Headline VI,Lib Dem,current_vi:LD,Heritage Party,OTH,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,Headline VI,Reform,current_vi:REF,Heritage Party,OTH,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,Headline VI,Green,current_vi:GRN,Heritage Party,OTH,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,2024 vote,Con,ge2024:CON,Heritage Party,OTH,0.0,0.0,7.0,7.0
+opinium-2026-12-11,V003B,vi_second_screen,2024 vote,Lab,ge2024:LAB,Heritage Party,OTH,0.0,0.0,12.0,12.0
+opinium-2026-12-11,V003B,vi_second_screen,2024 vote,Lib Dem,ge2024:LD,Heritage Party,OTH,0.0,0.0,1.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,2024 vote,Reform,ge2024:REF,Heritage Party,OTH,2.0471,0.0,23.0,24.0
+opinium-2026-12-11,V003B,vi_second_screen,2024 vote,Green,ge2024:GRN,Heritage Party,OTH,0.0,0.0,3.0,2.0
+opinium-2026-12-11,V003B,vi_second_screen,2019 vote,Con,ge2019:CON,Heritage Party,OTH,0.0,0.0,26.0,26.0
+opinium-2026-12-11,V003B,vi_second_screen,2019 vote,Lab,ge2019:LAB,Heritage Party,OTH,3.3976,0.0,17.0,14.0
+opinium-2026-12-11,V003B,vi_second_screen,2019 vote,Lib Dem,ge2019:LD,Heritage Party,OTH,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,EU Referendum vote,Remain,euref:remain,Heritage Party,OTH,3.0585,0.0,17.0,16.0
+opinium-2026-12-11,V003B,vi_second_screen,EU Referendum vote,Leave,euref:leave,Heritage Party,OTH,0.0,0.0,45.0,46.0
+opinium-2026-12-11,V003B,vi_second_screen,Gender,Male,sex:male,Heritage Party,OTH,1.2337,0.0,36.0,39.0
+opinium-2026-12-11,V003B,vi_second_screen,Gender,Female,sex:female,Heritage Party,OTH,0.0,0.0,39.0,35.0
+opinium-2026-12-11,V003B,vi_second_screen,Age,18-34,age:18-34,Heritage Party,OTH,0.0,0.0,10.0,11.0
+opinium-2026-12-11,V003B,vi_second_screen,Age,35-49,age:35-49,Heritage Party,OTH,0.0,0.0,17.0,16.0
+opinium-2026-12-11,V003B,vi_second_screen,Age,50-64,age:50-64,Heritage Party,OTH,1.8313,0.0,27.0,26.0
+opinium-2026-12-11,V003B,vi_second_screen,Age,65+,age:65+,Heritage Party,OTH,0.0,0.0,22.0,22.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,Scotland,region:scotland,Heritage Party,OTH,0.0,0.0,4.0,3.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,Northern Ireland,region:northern ireland,Heritage Party,OTH,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,North East,region:north east,Heritage Party,OTH,11.5594,0.0,4.0,4.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,North West,region:north west,Heritage Party,OTH,0.0,0.0,8.0,6.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,Yorkshire and Humberside,region:yorkshire and humberside,Heritage Party,OTH,0.0,0.0,7.0,6.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,East Midlands,region:east midlands,Heritage Party,OTH,0.0,0.0,11.0,10.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,West Midlands,region:west midlands,Heritage Party,OTH,0.0,0.0,4.0,4.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,Wales,region:wales,Heritage Party,OTH,0.0,0.0,2.0,3.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,East of England,region:east of england,Heritage Party,OTH,0.0,0.0,10.0,10.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,London,region:london,Heritage Party,OTH,0.0,0.0,6.0,7.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,South East,region:south east,Heritage Party,OTH,0.0,0.0,14.0,15.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,South West,region:south west,Heritage Party,OTH,0.0,0.0,6.0,6.0
+opinium-2026-12-11,V003B,vi_second_screen,Total,Total,total,Workers Party of Britain,OTH,0.0,0.0,76.0,76.0
+opinium-2026-12-11,V003B,vi_second_screen,Headline VI,Con,current_vi:CON,Workers Party of Britain,OTH,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,Headline VI,Lab,current_vi:LAB,Workers Party of Britain,OTH,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,Headline VI,Lib Dem,current_vi:LD,Workers Party of Britain,OTH,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,Headline VI,Reform,current_vi:REF,Workers Party of Britain,OTH,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,Headline VI,Green,current_vi:GRN,Workers Party of Britain,OTH,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,2024 vote,Con,ge2024:CON,Workers Party of Britain,OTH,0.0,0.0,7.0,7.0
+opinium-2026-12-11,V003B,vi_second_screen,2024 vote,Lab,ge2024:LAB,Workers Party of Britain,OTH,0.0,0.0,12.0,12.0
+opinium-2026-12-11,V003B,vi_second_screen,2024 vote,Lib Dem,ge2024:LD,Workers Party of Britain,OTH,0.0,0.0,1.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,2024 vote,Reform,ge2024:REF,Workers Party of Britain,OTH,0.0,0.0,23.0,24.0
+opinium-2026-12-11,V003B,vi_second_screen,2024 vote,Green,ge2024:GRN,Workers Party of Britain,OTH,0.0,0.0,3.0,2.0
+opinium-2026-12-11,V003B,vi_second_screen,2019 vote,Con,ge2019:CON,Workers Party of Britain,OTH,0.0,0.0,26.0,26.0
+opinium-2026-12-11,V003B,vi_second_screen,2019 vote,Lab,ge2019:LAB,Workers Party of Britain,OTH,0.0,0.0,17.0,14.0
+opinium-2026-12-11,V003B,vi_second_screen,2019 vote,Lib Dem,ge2019:LD,Workers Party of Britain,OTH,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,EU Referendum vote,Remain,euref:remain,Workers Party of Britain,OTH,0.0,0.0,17.0,16.0
+opinium-2026-12-11,V003B,vi_second_screen,EU Referendum vote,Leave,euref:leave,Workers Party of Britain,OTH,0.0,0.0,45.0,46.0
+opinium-2026-12-11,V003B,vi_second_screen,Gender,Male,sex:male,Workers Party of Britain,OTH,0.0,0.0,36.0,39.0
+opinium-2026-12-11,V003B,vi_second_screen,Gender,Female,sex:female,Workers Party of Britain,OTH,0.0,0.0,39.0,35.0
+opinium-2026-12-11,V003B,vi_second_screen,Age,18-34,age:18-34,Workers Party of Britain,OTH,0.0,0.0,10.0,11.0
+opinium-2026-12-11,V003B,vi_second_screen,Age,35-49,age:35-49,Workers Party of Britain,OTH,0.0,0.0,17.0,16.0
+opinium-2026-12-11,V003B,vi_second_screen,Age,50-64,age:50-64,Workers Party of Britain,OTH,0.0,0.0,27.0,26.0
+opinium-2026-12-11,V003B,vi_second_screen,Age,65+,age:65+,Workers Party of Britain,OTH,0.0,0.0,22.0,22.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,Scotland,region:scotland,Workers Party of Britain,OTH,0.0,0.0,4.0,3.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,Northern Ireland,region:northern ireland,Workers Party of Britain,OTH,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,North East,region:north east,Workers Party of Britain,OTH,0.0,0.0,4.0,4.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,North West,region:north west,Workers Party of Britain,OTH,0.0,0.0,8.0,6.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,Yorkshire and Humberside,region:yorkshire and humberside,Workers Party of Britain,OTH,0.0,0.0,7.0,6.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,East Midlands,region:east midlands,Workers Party of Britain,OTH,0.0,0.0,11.0,10.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,West Midlands,region:west midlands,Workers Party of Britain,OTH,0.0,0.0,4.0,4.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,Wales,region:wales,Workers Party of Britain,OTH,0.0,0.0,2.0,3.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,East of England,region:east of england,Workers Party of Britain,OTH,0.0,0.0,10.0,10.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,London,region:london,Workers Party of Britain,OTH,0.0,0.0,6.0,7.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,South East,region:south east,Workers Party of Britain,OTH,0.0,0.0,14.0,15.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,South West,region:south west,Workers Party of Britain,OTH,0.0,0.0,6.0,6.0
+opinium-2026-12-11,V003B,vi_second_screen,Total,Total,total,Alba Party,OTH,0.0,0.0,76.0,76.0
+opinium-2026-12-11,V003B,vi_second_screen,Headline VI,Con,current_vi:CON,Alba Party,OTH,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,Headline VI,Lab,current_vi:LAB,Alba Party,OTH,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,Headline VI,Lib Dem,current_vi:LD,Alba Party,OTH,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,Headline VI,Reform,current_vi:REF,Alba Party,OTH,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,Headline VI,Green,current_vi:GRN,Alba Party,OTH,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,2024 vote,Con,ge2024:CON,Alba Party,OTH,0.0,0.0,7.0,7.0
+opinium-2026-12-11,V003B,vi_second_screen,2024 vote,Lab,ge2024:LAB,Alba Party,OTH,0.0,0.0,12.0,12.0
+opinium-2026-12-11,V003B,vi_second_screen,2024 vote,Lib Dem,ge2024:LD,Alba Party,OTH,0.0,0.0,1.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,2024 vote,Reform,ge2024:REF,Alba Party,OTH,0.0,0.0,23.0,24.0
+opinium-2026-12-11,V003B,vi_second_screen,2024 vote,Green,ge2024:GRN,Alba Party,OTH,0.0,0.0,3.0,2.0
+opinium-2026-12-11,V003B,vi_second_screen,2019 vote,Con,ge2019:CON,Alba Party,OTH,0.0,0.0,26.0,26.0
+opinium-2026-12-11,V003B,vi_second_screen,2019 vote,Lab,ge2019:LAB,Alba Party,OTH,0.0,0.0,17.0,14.0
+opinium-2026-12-11,V003B,vi_second_screen,2019 vote,Lib Dem,ge2019:LD,Alba Party,OTH,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,EU Referendum vote,Remain,euref:remain,Alba Party,OTH,0.0,0.0,17.0,16.0
+opinium-2026-12-11,V003B,vi_second_screen,EU Referendum vote,Leave,euref:leave,Alba Party,OTH,0.0,0.0,45.0,46.0
+opinium-2026-12-11,V003B,vi_second_screen,Gender,Male,sex:male,Alba Party,OTH,0.0,0.0,36.0,39.0
+opinium-2026-12-11,V003B,vi_second_screen,Gender,Female,sex:female,Alba Party,OTH,0.0,0.0,39.0,35.0
+opinium-2026-12-11,V003B,vi_second_screen,Age,18-34,age:18-34,Alba Party,OTH,0.0,0.0,10.0,11.0
+opinium-2026-12-11,V003B,vi_second_screen,Age,35-49,age:35-49,Alba Party,OTH,0.0,0.0,17.0,16.0
+opinium-2026-12-11,V003B,vi_second_screen,Age,50-64,age:50-64,Alba Party,OTH,0.0,0.0,27.0,26.0
+opinium-2026-12-11,V003B,vi_second_screen,Age,65+,age:65+,Alba Party,OTH,0.0,0.0,22.0,22.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,Scotland,region:scotland,Alba Party,OTH,0.0,0.0,4.0,3.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,Northern Ireland,region:northern ireland,Alba Party,OTH,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,North East,region:north east,Alba Party,OTH,0.0,0.0,4.0,4.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,North West,region:north west,Alba Party,OTH,0.0,0.0,8.0,6.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,Yorkshire and Humberside,region:yorkshire and humberside,Alba Party,OTH,0.0,0.0,7.0,6.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,East Midlands,region:east midlands,Alba Party,OTH,0.0,0.0,11.0,10.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,West Midlands,region:west midlands,Alba Party,OTH,0.0,0.0,4.0,4.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,Wales,region:wales,Alba Party,OTH,0.0,0.0,2.0,3.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,East of England,region:east of england,Alba Party,OTH,0.0,0.0,10.0,10.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,London,region:london,Alba Party,OTH,0.0,0.0,6.0,7.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,South East,region:south east,Alba Party,OTH,0.0,0.0,14.0,15.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,South West,region:south west,Alba Party,OTH,0.0,0.0,6.0,6.0
+opinium-2026-12-11,V003B,vi_second_screen,Total,Total,total,Rejoin EU,OTH,0.0,0.0,76.0,76.0
+opinium-2026-12-11,V003B,vi_second_screen,Headline VI,Con,current_vi:CON,Rejoin EU,OTH,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,Headline VI,Lab,current_vi:LAB,Rejoin EU,OTH,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,Headline VI,Lib Dem,current_vi:LD,Rejoin EU,OTH,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,Headline VI,Reform,current_vi:REF,Rejoin EU,OTH,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,Headline VI,Green,current_vi:GRN,Rejoin EU,OTH,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,2024 vote,Con,ge2024:CON,Rejoin EU,OTH,0.0,0.0,7.0,7.0
+opinium-2026-12-11,V003B,vi_second_screen,2024 vote,Lab,ge2024:LAB,Rejoin EU,OTH,0.0,0.0,12.0,12.0
+opinium-2026-12-11,V003B,vi_second_screen,2024 vote,Lib Dem,ge2024:LD,Rejoin EU,OTH,0.0,0.0,1.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,2024 vote,Reform,ge2024:REF,Rejoin EU,OTH,0.0,0.0,23.0,24.0
+opinium-2026-12-11,V003B,vi_second_screen,2024 vote,Green,ge2024:GRN,Rejoin EU,OTH,0.0,0.0,3.0,2.0
+opinium-2026-12-11,V003B,vi_second_screen,2019 vote,Con,ge2019:CON,Rejoin EU,OTH,0.0,0.0,26.0,26.0
+opinium-2026-12-11,V003B,vi_second_screen,2019 vote,Lab,ge2019:LAB,Rejoin EU,OTH,0.0,0.0,17.0,14.0
+opinium-2026-12-11,V003B,vi_second_screen,2019 vote,Lib Dem,ge2019:LD,Rejoin EU,OTH,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,EU Referendum vote,Remain,euref:remain,Rejoin EU,OTH,0.0,0.0,17.0,16.0
+opinium-2026-12-11,V003B,vi_second_screen,EU Referendum vote,Leave,euref:leave,Rejoin EU,OTH,0.0,0.0,45.0,46.0
+opinium-2026-12-11,V003B,vi_second_screen,Gender,Male,sex:male,Rejoin EU,OTH,0.0,0.0,36.0,39.0
+opinium-2026-12-11,V003B,vi_second_screen,Gender,Female,sex:female,Rejoin EU,OTH,0.0,0.0,39.0,35.0
+opinium-2026-12-11,V003B,vi_second_screen,Age,18-34,age:18-34,Rejoin EU,OTH,0.0,0.0,10.0,11.0
+opinium-2026-12-11,V003B,vi_second_screen,Age,35-49,age:35-49,Rejoin EU,OTH,0.0,0.0,17.0,16.0
+opinium-2026-12-11,V003B,vi_second_screen,Age,50-64,age:50-64,Rejoin EU,OTH,0.0,0.0,27.0,26.0
+opinium-2026-12-11,V003B,vi_second_screen,Age,65+,age:65+,Rejoin EU,OTH,0.0,0.0,22.0,22.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,Scotland,region:scotland,Rejoin EU,OTH,0.0,0.0,4.0,3.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,Northern Ireland,region:northern ireland,Rejoin EU,OTH,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,North East,region:north east,Rejoin EU,OTH,0.0,0.0,4.0,4.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,North West,region:north west,Rejoin EU,OTH,0.0,0.0,8.0,6.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,Yorkshire and Humberside,region:yorkshire and humberside,Rejoin EU,OTH,0.0,0.0,7.0,6.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,East Midlands,region:east midlands,Rejoin EU,OTH,0.0,0.0,11.0,10.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,West Midlands,region:west midlands,Rejoin EU,OTH,0.0,0.0,4.0,4.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,Wales,region:wales,Rejoin EU,OTH,0.0,0.0,2.0,3.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,East of England,region:east of england,Rejoin EU,OTH,0.0,0.0,10.0,10.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,London,region:london,Rejoin EU,OTH,0.0,0.0,6.0,7.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,South East,region:south east,Rejoin EU,OTH,0.0,0.0,14.0,15.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,South West,region:south west,Rejoin EU,OTH,0.0,0.0,6.0,6.0
+opinium-2026-12-11,V003B,vi_second_screen,Total,Total,total,Liberal,OTH,0.0,0.0,76.0,76.0
+opinium-2026-12-11,V003B,vi_second_screen,Headline VI,Con,current_vi:CON,Liberal,OTH,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,Headline VI,Lab,current_vi:LAB,Liberal,OTH,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,Headline VI,Lib Dem,current_vi:LD,Liberal,OTH,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,Headline VI,Reform,current_vi:REF,Liberal,OTH,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,Headline VI,Green,current_vi:GRN,Liberal,OTH,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,2024 vote,Con,ge2024:CON,Liberal,OTH,0.0,0.0,7.0,7.0
+opinium-2026-12-11,V003B,vi_second_screen,2024 vote,Lab,ge2024:LAB,Liberal,OTH,0.0,0.0,12.0,12.0
+opinium-2026-12-11,V003B,vi_second_screen,2024 vote,Lib Dem,ge2024:LD,Liberal,OTH,0.0,0.0,1.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,2024 vote,Reform,ge2024:REF,Liberal,OTH,0.0,0.0,23.0,24.0
+opinium-2026-12-11,V003B,vi_second_screen,2024 vote,Green,ge2024:GRN,Liberal,OTH,0.0,0.0,3.0,2.0
+opinium-2026-12-11,V003B,vi_second_screen,2019 vote,Con,ge2019:CON,Liberal,OTH,0.0,0.0,26.0,26.0
+opinium-2026-12-11,V003B,vi_second_screen,2019 vote,Lab,ge2019:LAB,Liberal,OTH,0.0,0.0,17.0,14.0
+opinium-2026-12-11,V003B,vi_second_screen,2019 vote,Lib Dem,ge2019:LD,Liberal,OTH,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,EU Referendum vote,Remain,euref:remain,Liberal,OTH,0.0,0.0,17.0,16.0
+opinium-2026-12-11,V003B,vi_second_screen,EU Referendum vote,Leave,euref:leave,Liberal,OTH,0.0,0.0,45.0,46.0
+opinium-2026-12-11,V003B,vi_second_screen,Gender,Male,sex:male,Liberal,OTH,0.0,0.0,36.0,39.0
+opinium-2026-12-11,V003B,vi_second_screen,Gender,Female,sex:female,Liberal,OTH,0.0,0.0,39.0,35.0
+opinium-2026-12-11,V003B,vi_second_screen,Age,18-34,age:18-34,Liberal,OTH,0.0,0.0,10.0,11.0
+opinium-2026-12-11,V003B,vi_second_screen,Age,35-49,age:35-49,Liberal,OTH,0.0,0.0,17.0,16.0
+opinium-2026-12-11,V003B,vi_second_screen,Age,50-64,age:50-64,Liberal,OTH,0.0,0.0,27.0,26.0
+opinium-2026-12-11,V003B,vi_second_screen,Age,65+,age:65+,Liberal,OTH,0.0,0.0,22.0,22.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,Scotland,region:scotland,Liberal,OTH,0.0,0.0,4.0,3.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,Northern Ireland,region:northern ireland,Liberal,OTH,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,North East,region:north east,Liberal,OTH,0.0,0.0,4.0,4.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,North West,region:north west,Liberal,OTH,0.0,0.0,8.0,6.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,Yorkshire and Humberside,region:yorkshire and humberside,Liberal,OTH,0.0,0.0,7.0,6.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,East Midlands,region:east midlands,Liberal,OTH,0.0,0.0,11.0,10.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,West Midlands,region:west midlands,Liberal,OTH,0.0,0.0,4.0,4.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,Wales,region:wales,Liberal,OTH,0.0,0.0,2.0,3.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,East of England,region:east of england,Liberal,OTH,0.0,0.0,10.0,10.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,London,region:london,Liberal,OTH,0.0,0.0,6.0,7.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,South East,region:south east,Liberal,OTH,0.0,0.0,14.0,15.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,South West,region:south west,Liberal,OTH,0.0,0.0,6.0,6.0
+opinium-2026-12-11,V003B,vi_second_screen,Total,Total,total,An independent candidate,OTH,18.6131,14.0,76.0,76.0
+opinium-2026-12-11,V003B,vi_second_screen,Headline VI,Con,current_vi:CON,An independent candidate,OTH,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,Headline VI,Lab,current_vi:LAB,An independent candidate,OTH,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,Headline VI,Lib Dem,current_vi:LD,An independent candidate,OTH,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,Headline VI,Reform,current_vi:REF,An independent candidate,OTH,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,Headline VI,Green,current_vi:GRN,An independent candidate,OTH,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,2024 vote,Con,ge2024:CON,An independent candidate,OTH,12.2472,1.0,7.0,7.0
+opinium-2026-12-11,V003B,vi_second_screen,2024 vote,Lab,ge2024:LAB,An independent candidate,OTH,32.1015,4.0,12.0,12.0
+opinium-2026-12-11,V003B,vi_second_screen,2024 vote,Lib Dem,ge2024:LD,An independent candidate,OTH,0.0,0.0,1.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,2024 vote,Reform,ge2024:REF,An independent candidate,OTH,2.9834,1.0,23.0,24.0
+opinium-2026-12-11,V003B,vi_second_screen,2024 vote,Green,ge2024:GRN,An independent candidate,OTH,100.0,2.0,3.0,2.0
+opinium-2026-12-11,V003B,vi_second_screen,2019 vote,Con,ge2019:CON,An independent candidate,OTH,9.9821,3.0,26.0,26.0
+opinium-2026-12-11,V003B,vi_second_screen,2019 vote,Lab,ge2019:LAB,An independent candidate,OTH,31.41,4.0,17.0,14.0
+opinium-2026-12-11,V003B,vi_second_screen,2019 vote,Lib Dem,ge2019:LD,An independent candidate,OTH,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,EU Referendum vote,Remain,euref:remain,An independent candidate,OTH,13.5103,2.0,17.0,16.0
+opinium-2026-12-11,V003B,vi_second_screen,EU Referendum vote,Leave,euref:leave,An independent candidate,OTH,17.4098,8.0,45.0,46.0
+opinium-2026-12-11,V003B,vi_second_screen,Gender,Male,sex:male,An independent candidate,OTH,11.7732,5.0,36.0,39.0
+opinium-2026-12-11,V003B,vi_second_screen,Gender,Female,sex:female,An independent candidate,OTH,26.8158,9.0,39.0,35.0
+opinium-2026-12-11,V003B,vi_second_screen,Age,18-34,age:18-34,An independent candidate,OTH,15.7214,2.0,10.0,11.0
+opinium-2026-12-11,V003B,vi_second_screen,Age,35-49,age:35-49,An independent candidate,OTH,38.1276,6.0,17.0,16.0
+opinium-2026-12-11,V003B,vi_second_screen,Age,50-64,age:50-64,An independent candidate,OTH,6.4849,2.0,27.0,26.0
+opinium-2026-12-11,V003B,vi_second_screen,Age,65+,age:65+,An independent candidate,OTH,20.3032,4.0,22.0,22.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,Scotland,region:scotland,An independent candidate,OTH,0.0,0.0,4.0,3.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,Northern Ireland,region:northern ireland,An independent candidate,OTH,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,North East,region:north east,An independent candidate,OTH,0.0,0.0,4.0,4.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,North West,region:north west,An independent candidate,OTH,18.5836,1.0,8.0,6.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,Yorkshire and Humberside,region:yorkshire and humberside,An independent candidate,OTH,24.4387,2.0,7.0,6.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,East Midlands,region:east midlands,An independent candidate,OTH,18.8655,2.0,11.0,10.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,West Midlands,region:west midlands,An independent candidate,OTH,30.9011,1.0,4.0,4.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,Wales,region:wales,An independent candidate,OTH,0.0,0.0,2.0,3.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,East of England,region:east of england,An independent candidate,OTH,6.9269,1.0,10.0,10.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,London,region:london,An independent candidate,OTH,33.3612,2.0,6.0,7.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,South East,region:south east,An independent candidate,OTH,20.7116,3.0,14.0,15.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,South West,region:south west,An independent candidate,OTH,31.5552,2.0,6.0,6.0
+opinium-2026-12-11,V003B,vi_second_screen,Total,Total,total,Other (please specify),OTH,3.8107,3.0,76.0,76.0
+opinium-2026-12-11,V003B,vi_second_screen,Headline VI,Con,current_vi:CON,Other (please specify),OTH,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,Headline VI,Lab,current_vi:LAB,Other (please specify),OTH,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,Headline VI,Lib Dem,current_vi:LD,Other (please specify),OTH,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,Headline VI,Reform,current_vi:REF,Other (please specify),OTH,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,Headline VI,Green,current_vi:GRN,Other (please specify),OTH,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,2024 vote,Con,ge2024:CON,Other (please specify),OTH,0.0,0.0,7.0,7.0
+opinium-2026-12-11,V003B,vi_second_screen,2024 vote,Lab,ge2024:LAB,Other (please specify),OTH,0.0,0.0,12.0,12.0
+opinium-2026-12-11,V003B,vi_second_screen,2024 vote,Lib Dem,ge2024:LD,Other (please specify),OTH,0.0,0.0,1.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,2024 vote,Reform,ge2024:REF,Other (please specify),OTH,0.0,0.0,23.0,24.0
+opinium-2026-12-11,V003B,vi_second_screen,2024 vote,Green,ge2024:GRN,Other (please specify),OTH,0.0,0.0,3.0,2.0
+opinium-2026-12-11,V003B,vi_second_screen,2019 vote,Con,ge2019:CON,Other (please specify),OTH,0.0,0.0,26.0,26.0
+opinium-2026-12-11,V003B,vi_second_screen,2019 vote,Lab,ge2019:LAB,Other (please specify),OTH,0.0,0.0,17.0,14.0
+opinium-2026-12-11,V003B,vi_second_screen,2019 vote,Lib Dem,ge2019:LD,Other (please specify),OTH,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,EU Referendum vote,Remain,euref:remain,Other (please specify),OTH,8.4819,1.0,17.0,16.0
+opinium-2026-12-11,V003B,vi_second_screen,EU Referendum vote,Leave,euref:leave,Other (please specify),OTH,0.0,0.0,45.0,46.0
+opinium-2026-12-11,V003B,vi_second_screen,Gender,Male,sex:male,Other (please specify),OTH,7.3603,3.0,36.0,39.0
+opinium-2026-12-11,V003B,vi_second_screen,Gender,Female,sex:female,Other (please specify),OTH,0.0,0.0,39.0,35.0
+opinium-2026-12-11,V003B,vi_second_screen,Age,18-34,age:18-34,Other (please specify),OTH,13.5742,2.0,10.0,11.0
+opinium-2026-12-11,V003B,vi_second_screen,Age,35-49,age:35-49,Other (please specify),OTH,0.0,0.0,17.0,16.0
+opinium-2026-12-11,V003B,vi_second_screen,Age,50-64,age:50-64,Other (please specify),OTH,0.0,0.0,27.0,26.0
+opinium-2026-12-11,V003B,vi_second_screen,Age,65+,age:65+,Other (please specify),OTH,6.1765,1.0,22.0,22.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,Scotland,region:scotland,Other (please specify),OTH,0.0,0.0,4.0,3.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,Northern Ireland,region:northern ireland,Other (please specify),OTH,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,North East,region:north east,Other (please specify),OTH,0.0,0.0,4.0,4.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,North West,region:north west,Other (please specify),OTH,0.0,0.0,8.0,6.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,Yorkshire and Humberside,region:yorkshire and humberside,Other (please specify),OTH,0.0,0.0,7.0,6.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,East Midlands,region:east midlands,Other (please specify),OTH,0.0,0.0,11.0,10.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,West Midlands,region:west midlands,Other (please specify),OTH,0.0,0.0,4.0,4.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,Wales,region:wales,Other (please specify),OTH,50.5674,1.0,2.0,3.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,East of England,region:east of england,Other (please specify),OTH,0.0,0.0,10.0,10.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,London,region:london,Other (please specify),OTH,0.0,0.0,6.0,7.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,South East,region:south east,Other (please specify),OTH,10.0235,2.0,14.0,15.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,South West,region:south west,Other (please specify),OTH,0.0,0.0,6.0,6.0
+opinium-2026-12-11,V003B,vi_second_screen,Total,Total,total,Don't know,DK,6.0036,5.0,76.0,76.0
+opinium-2026-12-11,V003B,vi_second_screen,Headline VI,Con,current_vi:CON,Don't know,DK,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,Headline VI,Lab,current_vi:LAB,Don't know,DK,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,Headline VI,Lib Dem,current_vi:LD,Don't know,DK,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,Headline VI,Reform,current_vi:REF,Don't know,DK,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,Headline VI,Green,current_vi:GRN,Don't know,DK,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,2024 vote,Con,ge2024:CON,Don't know,DK,0.0,0.0,7.0,7.0
+opinium-2026-12-11,V003B,vi_second_screen,2024 vote,Lab,ge2024:LAB,Don't know,DK,18.279,2.0,12.0,12.0
+opinium-2026-12-11,V003B,vi_second_screen,2024 vote,Lib Dem,ge2024:LD,Don't know,DK,0.0,0.0,1.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,2024 vote,Reform,ge2024:REF,Don't know,DK,0.0,0.0,23.0,24.0
+opinium-2026-12-11,V003B,vi_second_screen,2024 vote,Green,ge2024:GRN,Don't know,DK,0.0,0.0,3.0,2.0
+opinium-2026-12-11,V003B,vi_second_screen,2019 vote,Con,ge2019:CON,Don't know,DK,0.0,0.0,26.0,26.0
+opinium-2026-12-11,V003B,vi_second_screen,2019 vote,Lab,ge2019:LAB,Don't know,DK,0.0,0.0,17.0,14.0
+opinium-2026-12-11,V003B,vi_second_screen,2019 vote,Lib Dem,ge2019:LD,Don't know,DK,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,EU Referendum vote,Remain,euref:remain,Don't know,DK,13.5568,2.0,17.0,16.0
+opinium-2026-12-11,V003B,vi_second_screen,EU Referendum vote,Leave,euref:leave,Don't know,DK,3.6131,2.0,45.0,46.0
+opinium-2026-12-11,V003B,vi_second_screen,Gender,Male,sex:male,Don't know,DK,8.7917,3.0,36.0,39.0
+opinium-2026-12-11,V003B,vi_second_screen,Gender,Female,sex:female,Don't know,DK,3.1101,1.0,39.0,35.0
+opinium-2026-12-11,V003B,vi_second_screen,Age,18-34,age:18-34,Don't know,DK,9.6636,1.0,10.0,11.0
+opinium-2026-12-11,V003B,vi_second_screen,Age,35-49,age:35-49,Don't know,DK,0.0,0.0,17.0,16.0
+opinium-2026-12-11,V003B,vi_second_screen,Age,50-64,age:50-64,Don't know,DK,13.0505,3.0,27.0,26.0
+opinium-2026-12-11,V003B,vi_second_screen,Age,65+,age:65+,Don't know,DK,0.0,0.0,22.0,22.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,Scotland,region:scotland,Don't know,DK,0.0,0.0,4.0,3.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,Northern Ireland,region:northern ireland,Don't know,DK,0.0,0.0,0.0,0.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,North East,region:north east,Don't know,DK,0.0,0.0,4.0,4.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,North West,region:north west,Don't know,DK,16.0955,1.0,8.0,6.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,Yorkshire and Humberside,region:yorkshire and humberside,Don't know,DK,0.0,0.0,7.0,6.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,East Midlands,region:east midlands,Don't know,DK,18.7573,2.0,11.0,10.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,West Midlands,region:west midlands,Don't know,DK,0.0,0.0,4.0,4.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,Wales,region:wales,Don't know,DK,0.0,0.0,2.0,3.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,East of England,region:east of england,Don't know,DK,0.0,0.0,10.0,10.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,London,region:london,Don't know,DK,0.0,0.0,6.0,7.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,South East,region:south east,Don't know,DK,10.903,2.0,14.0,15.0
+opinium-2026-12-11,V003B,vi_second_screen,Region,South West,region:south west,Don't know,DK,0.0,0.0,6.0,6.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Total,Total,total,Lab,LAB,28.7716,440.0,1552.0,1528.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Headline VI,Con,current_vi:CON,Lab,LAB,0.0,0.0,305.0,311.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Headline VI,Lab,current_vi:LAB,Lab,LAB,100.0,440.0,458.0,440.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Headline VI,Lib Dem,current_vi:LD,Lab,LAB,0.0,0.0,119.0,144.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Headline VI,Reform,current_vi:REF,Lab,LAB,0.0,0.0,348.0,337.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Headline VI,Green,current_vi:GRN,Lab,LAB,0.0,0.0,171.0,159.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,2024 vote,Con,ge2024:CON,Lab,LAB,5.6906,17.0,295.0,304.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,2024 vote,Lab,ge2024:LAB,Lab,LAB,68.3776,293.0,463.0,429.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,2024 vote,Lib Dem,ge2024:LD,Lab,LAB,13.9231,20.0,120.0,145.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,2024 vote,Reform,ge2024:REF,Lab,LAB,2.7992,5.0,206.0,192.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,2024 vote,Green,ge2024:GRN,Lab,LAB,13.1149,11.0,95.0,82.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,2019 vote,Con,ge2019:CON,Lab,LAB,8.254,40.0,489.0,488.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,2019 vote,Lab,ge2019:LAB,Lab,LAB,63.9285,251.0,406.0,393.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,2019 vote,Lib Dem,ge2019:LD,Lab,LAB,18.9621,21.0,95.0,110.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,EU Referendum vote,Remain,euref:remain,Lab,LAB,37.4762,215.0,559.0,573.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,EU Referendum vote,Leave,euref:leave,Lab,LAB,16.594,96.0,580.0,581.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Gender,Male,sex:male,Lab,LAB,29.2404,230.0,733.0,786.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Gender,Female,sex:female,Lab,LAB,28.375,209.0,814.0,737.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Age,18-34,age:18-34,Lab,LAB,36.3594,158.0,429.0,434.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Age,35-49,age:35-49,Lab,LAB,30.6283,108.0,352.0,351.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Age,50-64,age:50-64,Lab,LAB,29.0379,110.0,375.0,378.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Age,65+,age:65+,Lab,LAB,17.6717,64.0,396.0,365.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,Scotland,region:scotland,Lab,LAB,18.8608,27.0,178.0,142.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,Northern Ireland,region:northern ireland,Lab,LAB,0.0,0.0,0.0,0.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,North East,region:north east,Lab,LAB,24.8597,18.0,83.0,74.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,North West,region:north west,Lab,LAB,37.7994,64.0,188.0,170.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,Yorkshire and Humberside,region:yorkshire and humberside,Lab,LAB,35.9647,47.0,141.0,130.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,East Midlands,region:east midlands,Lab,LAB,25.1567,27.0,135.0,108.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,West Midlands,region:west midlands,Lab,LAB,32.7663,46.0,144.0,140.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,Wales,region:wales,Lab,LAB,25.8323,17.0,59.0,67.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,East of England,region:east of england,Lab,LAB,25.8733,34.0,122.0,133.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,London,region:london,Lab,LAB,37.4751,79.0,160.0,212.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,South East,region:south east,Lab,LAB,21.1272,47.0,218.0,223.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,South West,region:south west,Lab,LAB,24.8749,32.0,124.0,130.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Total,Total,total,Reform,REF,22.0567,337.0,1552.0,1528.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Headline VI,Con,current_vi:CON,Reform,REF,0.0,0.0,305.0,311.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Headline VI,Lab,current_vi:LAB,Reform,REF,0.0,0.0,458.0,440.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Headline VI,Lib Dem,current_vi:LD,Reform,REF,0.0,0.0,119.0,144.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Headline VI,Reform,current_vi:REF,Reform,REF,100.0,337.0,348.0,337.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Headline VI,Green,current_vi:GRN,Reform,REF,0.0,0.0,171.0,159.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,2024 vote,Con,ge2024:CON,Reform,REF,20.0301,61.0,295.0,304.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,2024 vote,Lab,ge2024:LAB,Reform,REF,10.482,45.0,463.0,429.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,2024 vote,Lib Dem,ge2024:LD,Reform,REF,3.4787,5.0,120.0,145.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,2024 vote,Reform,ge2024:REF,Reform,REF,75.6023,145.0,206.0,192.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,2024 vote,Green,ge2024:GRN,Reform,REF,12.0695,10.0,95.0,82.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,2019 vote,Con,ge2019:CON,Reform,REF,31.4843,154.0,489.0,488.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,2019 vote,Lab,ge2019:LAB,Reform,REF,10.7301,42.0,406.0,393.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,2019 vote,Lib Dem,ge2019:LD,Reform,REF,4.6367,5.0,95.0,110.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,EU Referendum vote,Remain,euref:remain,Reform,REF,8.5636,49.0,559.0,573.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,EU Referendum vote,Leave,euref:leave,Reform,REF,35.8914,209.0,580.0,581.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Gender,Male,sex:male,Reform,REF,26.0989,205.0,733.0,786.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Gender,Female,sex:female,Reform,REF,17.6968,130.0,814.0,737.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Age,18-34,age:18-34,Reform,REF,20.7639,90.0,429.0,434.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Age,35-49,age:35-49,Reform,REF,23.1361,81.0,352.0,351.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Age,50-64,age:50-64,Reform,REF,17.9106,68.0,375.0,378.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Age,65+,age:65+,Reform,REF,26.8562,98.0,396.0,365.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,Scotland,region:scotland,Reform,REF,15.6307,22.0,178.0,142.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,Northern Ireland,region:northern ireland,Reform,REF,0.0,0.0,0.0,0.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,North East,region:north east,Reform,REF,30.0608,22.0,83.0,74.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,North West,region:north west,Reform,REF,22.9002,39.0,188.0,170.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,Yorkshire and Humberside,region:yorkshire and humberside,Reform,REF,24.0963,31.0,141.0,130.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,East Midlands,region:east midlands,Reform,REF,28.0653,30.0,135.0,108.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,West Midlands,region:west midlands,Reform,REF,26.2101,37.0,144.0,140.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,Wales,region:wales,Reform,REF,29.1258,19.0,59.0,67.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,East of England,region:east of england,Reform,REF,25.4355,34.0,122.0,133.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,London,region:london,Reform,REF,15.7844,33.0,160.0,212.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,South East,region:south east,Reform,REF,21.217,47.0,218.0,223.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,South West,region:south west,Reform,REF,16.493,21.0,124.0,130.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Total,Total,total,Con,CON,20.3408,311.0,1552.0,1528.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Headline VI,Con,current_vi:CON,Con,CON,100.0,311.0,305.0,311.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Headline VI,Lab,current_vi:LAB,Con,CON,0.0,0.0,458.0,440.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Headline VI,Lib Dem,current_vi:LD,Con,CON,0.0,0.0,119.0,144.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Headline VI,Reform,current_vi:REF,Con,CON,0.0,0.0,348.0,337.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Headline VI,Green,current_vi:GRN,Con,CON,0.0,0.0,171.0,159.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,2024 vote,Con,ge2024:CON,Con,CON,70.5971,214.0,295.0,304.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,2024 vote,Lab,ge2024:LAB,Con,CON,4.3993,19.0,463.0,429.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,2024 vote,Lib Dem,ge2024:LD,Con,CON,11.0102,16.0,120.0,145.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,2024 vote,Reform,ge2024:REF,Con,CON,8.1112,16.0,206.0,192.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,2024 vote,Green,ge2024:GRN,Con,CON,1.9856,2.0,95.0,82.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,2019 vote,Con,ge2019:CON,Con,CON,49.8713,244.0,489.0,488.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,2019 vote,Lab,ge2019:LAB,Con,CON,2.7956,11.0,406.0,393.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,2019 vote,Lib Dem,ge2019:LD,Con,CON,5.1833,6.0,95.0,110.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,EU Referendum vote,Remain,euref:remain,Con,CON,17.8419,102.0,559.0,573.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,EU Referendum vote,Leave,euref:leave,Con,CON,29.0713,169.0,580.0,581.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Gender,Male,sex:male,Con,CON,18.1042,142.0,733.0,786.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Gender,Female,sex:female,Con,CON,22.691,167.0,814.0,737.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Age,18-34,age:18-34,Con,CON,9.8297,43.0,429.0,434.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Age,35-49,age:35-49,Con,CON,15.5419,55.0,352.0,351.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Age,50-64,age:50-64,Con,CON,24.5433,93.0,375.0,378.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Age,65+,age:65+,Con,CON,33.1209,121.0,396.0,365.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,Scotland,region:scotland,Con,CON,12.8074,18.0,178.0,142.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,Northern Ireland,region:northern ireland,Con,CON,0.0,0.0,0.0,0.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,North East,region:north east,Con,CON,20.4868,15.0,83.0,74.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,North West,region:north west,Con,CON,15.6358,27.0,188.0,170.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,Yorkshire and Humberside,region:yorkshire and humberside,Con,CON,15.4646,20.0,141.0,130.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,East Midlands,region:east midlands,Con,CON,18.0774,20.0,135.0,108.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,West Midlands,region:west midlands,Con,CON,19.9041,28.0,144.0,140.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,Wales,region:wales,Con,CON,11.6946,8.0,59.0,67.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,East of England,region:east of england,Con,CON,23.9656,32.0,122.0,133.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,London,region:london,Con,CON,21.9918,47.0,160.0,212.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,South East,region:south east,Con,CON,28.9833,65.0,218.0,223.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,South West,region:south west,Con,CON,25.0837,33.0,124.0,130.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Total,Total,total,Green,GRN,10.3843,159.0,1552.0,1528.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Headline VI,Con,current_vi:CON,Green,GRN,0.0,0.0,305.0,311.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Headline VI,Lab,current_vi:LAB,Green,GRN,0.0,0.0,458.0,440.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Headline VI,Lib Dem,current_vi:LD,Green,GRN,0.0,0.0,119.0,144.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Headline VI,Reform,current_vi:REF,Green,GRN,0.0,0.0,348.0,337.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Headline VI,Green,current_vi:GRN,Green,GRN,100.0,159.0,171.0,159.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,2024 vote,Con,ge2024:CON,Green,GRN,0.6833,2.0,295.0,304.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,2024 vote,Lab,ge2024:LAB,Green,GRN,7.6241,33.0,463.0,429.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,2024 vote,Lib Dem,ge2024:LD,Green,GRN,2.3803,3.0,120.0,145.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,2024 vote,Reform,ge2024:REF,Green,GRN,0.8193,2.0,206.0,192.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,2024 vote,Green,ge2024:GRN,Green,GRN,68.3631,56.0,95.0,82.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,2019 vote,Con,ge2019:CON,Green,GRN,1.4918,7.0,489.0,488.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,2019 vote,Lab,ge2019:LAB,Green,GRN,12.5673,49.0,406.0,393.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,2019 vote,Lib Dem,ge2019:LD,Green,GRN,4.182,5.0,95.0,110.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,EU Referendum vote,Remain,euref:remain,Green,GRN,10.2081,59.0,559.0,573.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,EU Referendum vote,Leave,euref:leave,Green,GRN,3.5742,21.0,580.0,581.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Gender,Male,sex:male,Green,GRN,8.1938,64.0,733.0,786.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Gender,Female,sex:female,Green,GRN,12.746,94.0,814.0,737.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Age,18-34,age:18-34,Green,GRN,19.7859,86.0,429.0,434.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Age,35-49,age:35-49,Green,GRN,11.4399,40.0,352.0,351.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Age,50-64,age:50-64,Green,GRN,5.164,20.0,375.0,378.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Age,65+,age:65+,Green,GRN,3.5891,13.0,396.0,365.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,Scotland,region:scotland,Green,GRN,7.2555,10.0,178.0,142.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,Northern Ireland,region:northern ireland,Green,GRN,0.0,0.0,0.0,0.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,North East,region:north east,Green,GRN,12.0965,9.0,83.0,74.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,North West,region:north west,Green,GRN,12.1729,21.0,188.0,170.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,Yorkshire and Humberside,region:yorkshire and humberside,Green,GRN,10.0999,13.0,141.0,130.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,East Midlands,region:east midlands,Green,GRN,14.2062,15.0,135.0,108.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,West Midlands,region:west midlands,Green,GRN,8.8422,12.0,144.0,140.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,Wales,region:wales,Green,GRN,11.833,8.0,59.0,67.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,East of England,region:east of england,Green,GRN,7.7621,10.0,122.0,133.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,London,region:london,Green,GRN,9.2034,19.0,160.0,212.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,South East,region:south east,Green,GRN,10.4158,23.0,218.0,223.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,South West,region:south west,Green,GRN,13.0536,17.0,124.0,130.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Total,Total,total,Lib Dem,LD,9.4,144.0,1552.0,1528.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Headline VI,Con,current_vi:CON,Lib Dem,LD,0.0,0.0,305.0,311.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Headline VI,Lab,current_vi:LAB,Lib Dem,LD,0.0,0.0,458.0,440.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Headline VI,Lib Dem,current_vi:LD,Lib Dem,LD,100.0,144.0,119.0,144.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Headline VI,Reform,current_vi:REF,Lib Dem,LD,0.0,0.0,348.0,337.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Headline VI,Green,current_vi:GRN,Lib Dem,LD,0.0,0.0,171.0,159.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,2024 vote,Con,ge2024:CON,Lib Dem,LD,0.4734,1.0,295.0,304.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,2024 vote,Lab,ge2024:LAB,Lib Dem,LD,3.3256,14.0,463.0,429.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,2024 vote,Lib Dem,ge2024:LD,Lib Dem,LD,67.839,99.0,120.0,145.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,2024 vote,Reform,ge2024:REF,Lib Dem,LD,0.0,0.0,206.0,192.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,2024 vote,Green,ge2024:GRN,Lib Dem,LD,2.1471,2.0,95.0,82.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,2019 vote,Con,ge2019:CON,Lib Dem,LD,2.8488,14.0,489.0,488.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,2019 vote,Lab,ge2019:LAB,Lib Dem,LD,4.6549,18.0,406.0,393.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,2019 vote,Lib Dem,ge2019:LD,Lib Dem,LD,67.0359,74.0,95.0,110.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,EU Referendum vote,Remain,euref:remain,Lib Dem,LD,16.2166,93.0,559.0,573.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,EU Referendum vote,Leave,euref:leave,Lib Dem,LD,4.9548,29.0,580.0,581.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Gender,Male,sex:male,Lib Dem,LD,9.3254,73.0,733.0,786.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Gender,Female,sex:female,Lib Dem,LD,9.5374,70.0,814.0,737.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Age,18-34,age:18-34,Lib Dem,LD,6.9699,30.0,429.0,434.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Age,35-49,age:35-49,Lib Dem,LD,10.0491,35.0,352.0,351.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Age,50-64,age:50-64,Lib Dem,LD,12.3826,47.0,375.0,378.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Age,65+,age:65+,Lib Dem,LD,8.5734,31.0,396.0,365.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,Scotland,region:scotland,Lib Dem,LD,6.1987,9.0,178.0,142.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,Northern Ireland,region:northern ireland,Lib Dem,LD,0.0,0.0,0.0,0.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,North East,region:north east,Lib Dem,LD,6.807,5.0,83.0,74.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,North West,region:north west,Lib Dem,LD,7.6806,13.0,188.0,170.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,Yorkshire and Humberside,region:yorkshire and humberside,Lib Dem,LD,9.6241,13.0,141.0,130.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,East Midlands,region:east midlands,Lib Dem,LD,5.515,6.0,135.0,108.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,West Midlands,region:west midlands,Lib Dem,LD,9.3828,13.0,144.0,140.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,Wales,region:wales,Lib Dem,LD,2.142,1.0,59.0,67.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,East of England,region:east of england,Lib Dem,LD,9.2916,12.0,122.0,133.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,London,region:london,Lib Dem,LD,12.1077,26.0,160.0,212.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,South East,region:south east,Lib Dem,LD,11.3477,25.0,218.0,223.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,South West,region:south west,Lib Dem,LD,15.7078,20.0,124.0,130.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Total,Total,total,SNP,SNP,3.4216,52.0,1552.0,1528.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Headline VI,Con,current_vi:CON,SNP,SNP,0.0,0.0,305.0,311.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Headline VI,Lab,current_vi:LAB,SNP,SNP,0.0,0.0,458.0,440.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Headline VI,Lib Dem,current_vi:LD,SNP,SNP,0.0,0.0,119.0,144.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Headline VI,Reform,current_vi:REF,SNP,SNP,0.0,0.0,348.0,337.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Headline VI,Green,current_vi:GRN,SNP,SNP,0.0,0.0,171.0,159.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,2024 vote,Con,ge2024:CON,SNP,SNP,0.2899,1.0,295.0,304.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,2024 vote,Lab,ge2024:LAB,SNP,SNP,2.0977,9.0,463.0,429.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,2024 vote,Lib Dem,ge2024:LD,SNP,SNP,1.0442,2.0,120.0,145.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,2024 vote,Reform,ge2024:REF,SNP,SNP,0.3417,1.0,206.0,192.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,2024 vote,Green,ge2024:GRN,SNP,SNP,0.0,0.0,95.0,82.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,2019 vote,Con,ge2019:CON,SNP,SNP,0.0771,0.0,489.0,488.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,2019 vote,Lab,ge2019:LAB,SNP,SNP,0.9387,4.0,406.0,393.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,2019 vote,Lib Dem,ge2019:LD,SNP,SNP,0.0,0.0,95.0,110.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,EU Referendum vote,Remain,euref:remain,SNP,SNP,6.1766,35.0,559.0,573.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,EU Referendum vote,Leave,euref:leave,SNP,SNP,1.2591,7.0,580.0,581.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Gender,Male,sex:male,SNP,SNP,3.5711,28.0,733.0,786.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Gender,Female,sex:female,SNP,SNP,3.2832,24.0,814.0,737.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Age,18-34,age:18-34,SNP,SNP,3.1934,14.0,429.0,434.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Age,35-49,age:35-49,SNP,SNP,4.4212,16.0,352.0,351.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Age,50-64,age:50-64,SNP,SNP,3.5484,13.0,375.0,378.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Age,65+,age:65+,SNP,SNP,2.5983,9.0,396.0,365.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,Scotland,region:scotland,SNP,SNP,36.885,52.0,178.0,142.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,Northern Ireland,region:northern ireland,SNP,SNP,0.0,0.0,0.0,0.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,North East,region:north east,SNP,SNP,0.0,0.0,83.0,74.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,North West,region:north west,SNP,SNP,0.0,0.0,188.0,170.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,Yorkshire and Humberside,region:yorkshire and humberside,SNP,SNP,0.0,0.0,141.0,130.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,East Midlands,region:east midlands,SNP,SNP,0.0,0.0,135.0,108.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,West Midlands,region:west midlands,SNP,SNP,0.0,0.0,144.0,140.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,Wales,region:wales,SNP,SNP,0.0,0.0,59.0,67.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,East of England,region:east of england,SNP,SNP,0.0,0.0,122.0,133.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,London,region:london,SNP,SNP,0.0,0.0,160.0,212.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,South East,region:south east,SNP,SNP,0.0,0.0,218.0,223.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,South West,region:south west,SNP,SNP,0.0,0.0,124.0,130.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Total,Total,total,Plaid Cymru,PC,0.6707,10.0,1552.0,1528.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Headline VI,Con,current_vi:CON,Plaid Cymru,PC,0.0,0.0,305.0,311.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Headline VI,Lab,current_vi:LAB,Plaid Cymru,PC,0.0,0.0,458.0,440.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Headline VI,Lib Dem,current_vi:LD,Plaid Cymru,PC,0.0,0.0,119.0,144.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Headline VI,Reform,current_vi:REF,Plaid Cymru,PC,0.0,0.0,348.0,337.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Headline VI,Green,current_vi:GRN,Plaid Cymru,PC,0.0,0.0,171.0,159.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,2024 vote,Con,ge2024:CON,Plaid Cymru,PC,0.0,0.0,295.0,304.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,2024 vote,Lab,ge2024:LAB,Plaid Cymru,PC,0.9573,4.0,463.0,429.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,2024 vote,Lib Dem,ge2024:LD,Plaid Cymru,PC,0.0,0.0,120.0,145.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,2024 vote,Reform,ge2024:REF,Plaid Cymru,PC,0.0,0.0,206.0,192.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,2024 vote,Green,ge2024:GRN,Plaid Cymru,PC,0.0,0.0,95.0,82.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,2019 vote,Con,ge2019:CON,Plaid Cymru,PC,0.6609,3.0,489.0,488.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,2019 vote,Lab,ge2019:LAB,Plaid Cymru,PC,0.7606,3.0,406.0,393.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,2019 vote,Lib Dem,ge2019:LD,Plaid Cymru,PC,0.0,0.0,95.0,110.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,EU Referendum vote,Remain,euref:remain,Plaid Cymru,PC,0.7594,4.0,559.0,573.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,EU Referendum vote,Leave,euref:leave,Plaid Cymru,PC,0.658,4.0,580.0,581.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Gender,Male,sex:male,Plaid Cymru,PC,0.4811,4.0,733.0,786.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Gender,Female,sex:female,Plaid Cymru,PC,0.877,6.0,814.0,737.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Age,18-34,age:18-34,Plaid Cymru,PC,0.477,2.0,429.0,434.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Age,35-49,age:35-49,Plaid Cymru,PC,0.1685,1.0,352.0,351.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Age,50-64,age:50-64,Plaid Cymru,PC,0.4305,2.0,375.0,378.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Age,65+,age:65+,Plaid Cymru,PC,1.6343,6.0,396.0,365.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,Scotland,region:scotland,Plaid Cymru,PC,0.0,0.0,178.0,142.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,Northern Ireland,region:northern ireland,Plaid Cymru,PC,0.0,0.0,0.0,0.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,North East,region:north east,Plaid Cymru,PC,0.0,0.0,83.0,74.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,North West,region:north west,Plaid Cymru,PC,0.0,0.0,188.0,170.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,Yorkshire and Humberside,region:yorkshire and humberside,Plaid Cymru,PC,0.0,0.0,141.0,130.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,East Midlands,region:east midlands,Plaid Cymru,PC,0.0,0.0,135.0,108.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,West Midlands,region:west midlands,Plaid Cymru,PC,0.0,0.0,144.0,140.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,Wales,region:wales,Plaid Cymru,PC,15.3897,10.0,59.0,67.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,East of England,region:east of england,Plaid Cymru,PC,0.0,0.0,122.0,133.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,London,region:london,Plaid Cymru,PC,0.0,0.0,160.0,212.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,South East,region:south east,Plaid Cymru,PC,0.0,0.0,218.0,223.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,South West,region:south west,Plaid Cymru,PC,0.0,0.0,124.0,130.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Total,Total,total,Other,OTH,4.9544,76.0,1552.0,1528.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Headline VI,Con,current_vi:CON,Other,OTH,0.0,0.0,305.0,311.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Headline VI,Lab,current_vi:LAB,Other,OTH,0.0,0.0,458.0,440.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Headline VI,Lib Dem,current_vi:LD,Other,OTH,0.0,0.0,119.0,144.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Headline VI,Reform,current_vi:REF,Other,OTH,0.0,0.0,348.0,337.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Headline VI,Green,current_vi:GRN,Other,OTH,0.0,0.0,171.0,159.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,2024 vote,Con,ge2024:CON,Other,OTH,2.2356,7.0,295.0,304.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,2024 vote,Lab,ge2024:LAB,Other,OTH,2.7364,12.0,463.0,429.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,2024 vote,Lib Dem,ge2024:LD,Other,OTH,0.3245,0.0,120.0,145.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,2024 vote,Reform,ge2024:REF,Other,OTH,12.3263,24.0,206.0,192.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,2024 vote,Green,ge2024:GRN,Other,OTH,2.3198,2.0,95.0,82.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,2019 vote,Con,ge2019:CON,Other,OTH,5.312,26.0,489.0,488.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,2019 vote,Lab,ge2019:LAB,Other,OTH,3.6242,14.0,406.0,393.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,2019 vote,Lib Dem,ge2019:LD,Other,OTH,0.0,0.0,95.0,110.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,EU Referendum vote,Remain,euref:remain,Other,OTH,2.7576,16.0,559.0,573.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,EU Referendum vote,Leave,euref:leave,Other,OTH,7.9973,46.0,580.0,581.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Gender,Male,sex:male,Other,OTH,4.985,39.0,733.0,786.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Gender,Female,sex:female,Other,OTH,4.7936,35.0,814.0,737.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Age,18-34,age:18-34,Other,OTH,2.6207,11.0,429.0,434.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Age,35-49,age:35-49,Other,OTH,4.6149,16.0,352.0,351.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Age,50-64,age:50-64,Other,OTH,6.9828,26.0,375.0,378.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Age,65+,age:65+,Other,OTH,5.9561,22.0,396.0,365.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,Scotland,region:scotland,Other,OTH,2.3619,3.0,178.0,142.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,Northern Ireland,region:northern ireland,Other,OTH,0.0,0.0,0.0,0.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,North East,region:north east,Other,OTH,5.6891,4.0,83.0,74.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,North West,region:north west,Other,OTH,3.8111,6.0,188.0,170.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,Yorkshire and Humberside,region:yorkshire and humberside,Other,OTH,4.7504,6.0,141.0,130.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,East Midlands,region:east midlands,Other,OTH,8.9794,10.0,135.0,108.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,West Midlands,region:west midlands,Other,OTH,2.8945,4.0,144.0,140.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,Wales,region:wales,Other,OTH,3.9826,3.0,59.0,67.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,East of England,region:east of england,Other,OTH,7.6719,10.0,122.0,133.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,London,region:london,Other,OTH,3.4375,7.0,160.0,212.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,South East,region:south east,Other,OTH,6.909,15.0,218.0,223.0
+opinium-2026-12-11,HeadlineVI,vi_headline_derived,Region,South West,region:south west,Other,OTH,4.7869,6.0,124.0,130.0
