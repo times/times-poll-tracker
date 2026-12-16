@@ -14926,49 +14926,6 @@ yougov-2026-12-07,YG_OTHER_FOLLOWUP,7,Restore Britain,RB
 yougov-2026-12-07,YG_OTHER_FOLLOWUP,8,Some other party,OTH
 yougov-2026-12-07,YG_OTHER_FOLLOWUP,9,Don't know,DK
 yougov-2026-12-07,YG_OTHER_FOLLOWUP,10,Refused,REFUSED
-moreincommon-2026-12-08,likelihoodtovote,1,0 - Certain not to vote,
-moreincommon-2026-12-08,likelihoodtovote,2,1,
-moreincommon-2026-12-08,likelihoodtovote,3,2,
-moreincommon-2026-12-08,likelihoodtovote,4,3,
-moreincommon-2026-12-08,likelihoodtovote,5,4,
-moreincommon-2026-12-08,likelihoodtovote,6,5,
-moreincommon-2026-12-08,likelihoodtovote,7,6,
-moreincommon-2026-12-08,likelihoodtovote,8,7,
-moreincommon-2026-12-08,likelihoodtovote,9,8,
-moreincommon-2026-12-08,likelihoodtovote,10,9,
-moreincommon-2026-12-08,likelihoodtovote,11,10 - Certain to vote,
-moreincommon-2026-12-08,likelihoodtovote,12,Don't know,DK
-moreincommon-2026-12-08,votingintention,1,Conservative,CON
-moreincommon-2026-12-08,votingintention,2,Labour,LAB
-moreincommon-2026-12-08,votingintention,3,Liberal Democrat,LD
-moreincommon-2026-12-08,votingintention,4,Reform UK,REF
-moreincommon-2026-12-08,votingintention,5,The Green Party,GRN
-moreincommon-2026-12-08,votingintention,6,Scottish National Party (SNP),SNP
-moreincommon-2026-12-08,votingintention,7,Plaid Cymru,PC
-moreincommon-2026-12-08,votingintention,8,Another party/Independent candidate,OTH
-moreincommon-2026-12-08,votingintention,9,I would not vote,WNV
-moreincommon-2026-12-08,votingintention,10,Don't know,DK
-moreincommon-2026-12-08,votingintention,11,Restore Britain,RB
-moreincommon-2026-12-08,votingforced,1,Conservative,CON
-moreincommon-2026-12-08,votingforced,2,Labour,LAB
-moreincommon-2026-12-08,votingforced,3,Liberal Democrat,LD
-moreincommon-2026-12-08,votingforced,4,Reform UK,REF
-moreincommon-2026-12-08,votingforced,5,The Green Party,GRN
-moreincommon-2026-12-08,votingforced,6,Scottish National Party (SNP),SNP
-moreincommon-2026-12-08,votingforced,7,Plaid Cymru,PC
-moreincommon-2026-12-08,votingforced,8,Another party/Independent candidate,OTH
-moreincommon-2026-12-08,votingforced,9,I would not vote,WNV
-moreincommon-2026-12-08,votingforced,10,Don't know,DK
-moreincommon-2026-12-08,votingforced,11,Restore Britain,RB
-moreincommon-2026-12-08,votingintention (headline),1,Conservative,CON
-moreincommon-2026-12-08,votingintention (headline),2,Labour,LAB
-moreincommon-2026-12-08,votingintention (headline),3,Liberal Democrat,LD
-moreincommon-2026-12-08,votingintention (headline),4,Reform UK,REF
-moreincommon-2026-12-08,votingintention (headline),5,Restore Britain,RB
-moreincommon-2026-12-08,votingintention (headline),6,The Green Party,GRN
-moreincommon-2026-12-08,votingintention (headline),7,Scottish National Party (SNP),SNP
-moreincommon-2026-12-08,votingintention (headline),8,Plaid Cymru,PC
-moreincommon-2026-12-08,votingintention (headline),9,Another party/Independent Candidate,OTH
 survation-2026-11-03-b,Table_V1,1,10 - Certain to vote,
 survation-2026-11-03-b,Table_V1,2,9,
 survation-2026-11-03-b,Table_V1,3,8,
@@ -15049,40 +15006,6 @@ survation-2026-12-10,Table_V2,6,Scottish National Party (SNP),SNP
 survation-2026-12-10,Table_V2,7,Restore Britain,RB
 survation-2026-12-10,Table_V2,8,Plaid Cymru,PC
 survation-2026-12-10,Table_V2,9,Other,OTH
-freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,1,0 – Certain I WON’T vote,
-freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,2,1,
-freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,3,2,
-freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,4,3,
-freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,5,4,
-freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,6,5 – About 50/50,
-freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,7,6,
-freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,8,7,
-freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,9,8,
-freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,10,9,
-freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,11,10 – Certain I WILL vote,
-freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,1,Labour Party,LAB
-freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,2,Conservative Party,CON
-freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,3,Reform UK,REF
-freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,4,The Green Party,GRN
-freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,5,Liberal Democrats,LD
-freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,6,Scottish National Party,SNP
-freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,7,Other party or independent,OTH
-freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,8,Unsure / PNTS,DK
-freshwater-2026-12-06,Vote_Intentions_squeezed,1,Labour Party,LAB
-freshwater-2026-12-06,Vote_Intentions_squeezed,2,Conservative Party,CON
-freshwater-2026-12-06,Vote_Intentions_squeezed,3,Reform UK,REF
-freshwater-2026-12-06,Vote_Intentions_squeezed,4,Liberal Democrats,LD
-freshwater-2026-12-06,Vote_Intentions_squeezed,5,Green Party,GRN
-freshwater-2026-12-06,Vote_Intentions_squeezed,6,Scottish National Party,SNP
-freshwater-2026-12-06,Vote_Intentions_squeezed,7,Other party or independent,OTH
-freshwater-2026-12-06,Vote_Intentions_squeezed,8,Unsure / PNTS,DK
-freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,1,Labour Party,LAB
-freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,2,Conservative Party,CON
-freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,3,Reform UK,REF
-freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,4,Liberal Democrats,LD
-freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,5,Green Party,GRN
-freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,6,Scottish National Party,SNP
-freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,7,Other party or independent,OTH
 opinium-2026-12-11,V003,1,Labour,LAB
 opinium-2026-12-11,V003,2,Reform UK,REF
 opinium-2026-12-11,V003,3,Conservative,CON
@@ -15183,3 +15106,112 @@ ipsos-2026-12-10,V2,11,Other,OTH
 ipsos-2026-12-10,V2,12,Undecided,DK
 ipsos-2026-12-10,V2,13,Would not vote,WNV
 ipsos-2026-12-10,V2,14,Prefer not to say,REFUSED
+yougov-2026-12-14,YG_GENERIC,1,Conservative,CON
+yougov-2026-12-14,YG_GENERIC,2,Labour,LAB
+yougov-2026-12-14,YG_GENERIC,3,Liberal Democrat,LD
+yougov-2026-12-14,YG_GENERIC,4,Scottish National Party (SNP),SNP
+yougov-2026-12-14,YG_GENERIC,5,Plaid Cymru,PC
+yougov-2026-12-14,YG_GENERIC,6,Reform UK,REF
+yougov-2026-12-14,YG_GENERIC,7,Green,GRN
+yougov-2026-12-14,YG_GENERIC,8,Some other party,OTH
+yougov-2026-12-14,YG_GENERIC,9,Would not vote,WNV
+yougov-2026-12-14,YG_GENERIC,10,Don't know,DK
+yougov-2026-12-14,YG_GENERIC,11,Refused,REFUSED
+yougov-2026-12-14,YG_CONSTITUENCY,1,Conservative,CON
+yougov-2026-12-14,YG_CONSTITUENCY,2,Labour,LAB
+yougov-2026-12-14,YG_CONSTITUENCY,3,Liberal Democrat,LD
+yougov-2026-12-14,YG_CONSTITUENCY,4,Scottish National Party (SNP),SNP
+yougov-2026-12-14,YG_CONSTITUENCY,5,Plaid Cymru,PC
+yougov-2026-12-14,YG_CONSTITUENCY,6,Reform UK,REF
+yougov-2026-12-14,YG_CONSTITUENCY,7,Green,GRN
+yougov-2026-12-14,YG_CONSTITUENCY,8,Some other party,OTH
+yougov-2026-12-14,YG_CONSTITUENCY,9,Would not vote,WNV
+yougov-2026-12-14,YG_CONSTITUENCY,10,Don't know,DK
+yougov-2026-12-14,YG_CONSTITUENCY,11,Refused,REFUSED
+yougov-2026-12-14,YG_OTHER_FOLLOWUP,1,Workers Party GB,OTH
+yougov-2026-12-14,YG_OTHER_FOLLOWUP,2,Social Democratic Party,OTH
+yougov-2026-12-14,YG_OTHER_FOLLOWUP,3,Trade Unionist and Socialist Coalition,OTH
+yougov-2026-12-14,YG_OTHER_FOLLOWUP,4,Heritage Party,OTH
+yougov-2026-12-14,YG_OTHER_FOLLOWUP,5,UK Independence Party (UKIP),OTH
+yougov-2026-12-14,YG_OTHER_FOLLOWUP,6,Your Party,YP
+yougov-2026-12-14,YG_OTHER_FOLLOWUP,7,Restore Britain,RB
+yougov-2026-12-14,YG_OTHER_FOLLOWUP,8,Some other party,OTH
+yougov-2026-12-14,YG_OTHER_FOLLOWUP,9,Don't know,DK
+yougov-2026-12-14,YG_OTHER_FOLLOWUP,10,Refused,REFUSED
+moreincommon-2026-12-08,likelihoodtovote,1,0 - Certain not to vote,
+moreincommon-2026-12-08,likelihoodtovote,2,1,
+moreincommon-2026-12-08,likelihoodtovote,3,2,
+moreincommon-2026-12-08,likelihoodtovote,4,3,
+moreincommon-2026-12-08,likelihoodtovote,5,4,
+moreincommon-2026-12-08,likelihoodtovote,6,5,
+moreincommon-2026-12-08,likelihoodtovote,7,6,
+moreincommon-2026-12-08,likelihoodtovote,8,7,
+moreincommon-2026-12-08,likelihoodtovote,9,8,
+moreincommon-2026-12-08,likelihoodtovote,10,9,
+moreincommon-2026-12-08,likelihoodtovote,11,10 - Certain to vote,
+moreincommon-2026-12-08,likelihoodtovote,12,Don't know,DK
+moreincommon-2026-12-08,votingintention,1,Conservative,CON
+moreincommon-2026-12-08,votingintention,2,Labour,LAB
+moreincommon-2026-12-08,votingintention,3,Liberal Democrat,LD
+moreincommon-2026-12-08,votingintention,4,Reform UK,REF
+moreincommon-2026-12-08,votingintention,5,The Green Party,GRN
+moreincommon-2026-12-08,votingintention,6,Scottish National Party (SNP),SNP
+moreincommon-2026-12-08,votingintention,7,Plaid Cymru,PC
+moreincommon-2026-12-08,votingintention,8,Another party/Independent candidate,OTH
+moreincommon-2026-12-08,votingintention,9,I would not vote,WNV
+moreincommon-2026-12-08,votingintention,10,Don't know,DK
+moreincommon-2026-12-08,votingintention,11,Restore Britain,RB
+moreincommon-2026-12-08,votingforced,1,Conservative,CON
+moreincommon-2026-12-08,votingforced,2,Labour,LAB
+moreincommon-2026-12-08,votingforced,3,Liberal Democrat,LD
+moreincommon-2026-12-08,votingforced,4,Reform UK,REF
+moreincommon-2026-12-08,votingforced,5,The Green Party,GRN
+moreincommon-2026-12-08,votingforced,6,Scottish National Party (SNP),SNP
+moreincommon-2026-12-08,votingforced,7,Plaid Cymru,PC
+moreincommon-2026-12-08,votingforced,8,Another party/Independent candidate,OTH
+moreincommon-2026-12-08,votingforced,9,I would not vote,WNV
+moreincommon-2026-12-08,votingforced,10,Don't know,DK
+moreincommon-2026-12-08,votingforced,11,Restore Britain,RB
+moreincommon-2026-12-08,votingintention (headline),1,Conservative,CON
+moreincommon-2026-12-08,votingintention (headline),2,Labour,LAB
+moreincommon-2026-12-08,votingintention (headline),3,Liberal Democrat,LD
+moreincommon-2026-12-08,votingintention (headline),4,Reform UK,REF
+moreincommon-2026-12-08,votingintention (headline),5,Restore Britain,RB
+moreincommon-2026-12-08,votingintention (headline),6,The Green Party,GRN
+moreincommon-2026-12-08,votingintention (headline),7,Scottish National Party (SNP),SNP
+moreincommon-2026-12-08,votingintention (headline),8,Plaid Cymru,PC
+moreincommon-2026-12-08,votingintention (headline),9,Another party/Independent Candidate,OTH
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,1,0 – Certain I WON’T vote,
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,2,1,
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,3,2,
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,4,3,
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,5,4,
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,6,5 – About 50/50,
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,7,6,
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,8,7,
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,9,8,
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,10,9,
+freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,11,10 – Certain I WILL vote,
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,1,Labour Party,LAB
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,2,Conservative Party,CON
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,3,Reform UK,REF
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,4,The Green Party,GRN
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,5,Liberal Democrats,LD
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,6,Scottish National Party,SNP
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,7,Other party or independent,OTH
+freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,8,Unsure / PNTS,DK
+freshwater-2026-12-06,Vote_Intentions_squeezed,1,Labour Party,LAB
+freshwater-2026-12-06,Vote_Intentions_squeezed,2,Conservative Party,CON
+freshwater-2026-12-06,Vote_Intentions_squeezed,3,Reform UK,REF
+freshwater-2026-12-06,Vote_Intentions_squeezed,4,Liberal Democrats,LD
+freshwater-2026-12-06,Vote_Intentions_squeezed,5,Green Party,GRN
+freshwater-2026-12-06,Vote_Intentions_squeezed,6,Scottish National Party,SNP
+freshwater-2026-12-06,Vote_Intentions_squeezed,7,Other party or independent,OTH
+freshwater-2026-12-06,Vote_Intentions_squeezed,8,Unsure / PNTS,DK
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,1,Labour Party,LAB
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,2,Conservative Party,CON
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,3,Reform UK,REF
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,4,Liberal Democrats,LD
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,5,Green Party,GRN
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,6,Scottish National Party,SNP
+freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,7,Other party or independent,OTH

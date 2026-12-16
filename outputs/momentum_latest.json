@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-12",
+ "as_of": "2026-12-16",
  "lookback_days": 7,
  "parties": {
   "LAB": {
@@ -44,11 +44,11 @@
   },
   "REF": {
    "n_polls": 7,
-   "up": 1,
-   "down": 3,
+   "up": 2,
+   "down": 2,
    "same": 3,
-   "mean_change": 0.039,
-   "p": 0.625,
+   "mean_change": 0.468,
+   "p": 1.0,
    "flag": false,
    "firms": [
     "freshwater",
@@ -64,11 +64,11 @@
   },
   "LD": {
    "n_polls": 7,
-   "up": 1,
-   "down": 3,
+   "up": 0,
+   "down": 4,
    "same": 3,
-   "mean_change": -0.605,
-   "p": 0.625,
+   "mean_change": -1.034,
+   "p": 0.125,
    "flag": false,
    "firms": [
     "freshwater",
