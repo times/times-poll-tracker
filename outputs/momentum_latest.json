@@ -3,12 +3,12 @@
  "lookback_days": 7,
  "parties": {
   "LAB": {
-   "n_polls": 7,
+   "n_polls": 8,
    "up": 3,
-   "down": 4,
+   "down": 5,
    "same": 0,
-   "mean_change": -0.425,
-   "p": 1.0,
+   "mean_change": -0.469,
+   "p": 0.727,
    "flag": false,
    "firms": [
     "freshwater",
@@ -23,12 +23,12 @@
    "sentence": null
   },
   "CON": {
-   "n_polls": 7,
-   "up": 1,
+   "n_polls": 8,
+   "up": 2,
    "down": 4,
    "same": 2,
-   "mean_change": -1.079,
-   "p": 0.375,
+   "mean_change": -0.821,
+   "p": 0.688,
    "flag": false,
    "firms": [
     "freshwater",
@@ -43,11 +43,11 @@
    "sentence": null
   },
   "REF": {
-   "n_polls": 7,
+   "n_polls": 8,
    "up": 2,
    "down": 2,
-   "same": 3,
-   "mean_change": 0.468,
+   "same": 4,
+   "mean_change": 0.444,
    "p": 1.0,
    "flag": false,
    "firms": [
@@ -63,12 +63,12 @@
    "sentence": null
   },
   "LD": {
-   "n_polls": 7,
+   "n_polls": 8,
    "up": 0,
-   "down": 4,
+   "down": 5,
    "same": 3,
-   "mean_change": -1.034,
-   "p": 0.125,
+   "mean_change": -0.99,
+   "p": 0.062,
    "flag": false,
    "firms": [
     "freshwater",
@@ -83,12 +83,12 @@
    "sentence": null
   },
   "GRN": {
-   "n_polls": 7,
+   "n_polls": 8,
    "up": 5,
-   "down": 0,
+   "down": 1,
    "same": 2,
-   "mean_change": 0.923,
-   "p": 0.062,
+   "mean_change": 0.703,
+   "p": 0.219,
    "flag": false,
    "firms": [
     "freshwater",

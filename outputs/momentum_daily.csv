@@ -4434,8 +4434,8 @@ date,party,n_polls,up,down,mean_change,p,fires,flag_on
 2026-12-15,REF,6,2,1,0.72,1.0,False,False
 2026-12-15,LD,6,0,3,-1.02,0.25,False,False
 2026-12-15,GRN,6,4,0,0.8,0.125,False,False
-2026-12-16,LAB,7,3,4,-0.43,1.0,False,False
-2026-12-16,CON,7,1,4,-1.08,0.375,False,False
-2026-12-16,REF,7,2,2,0.47,1.0,False,False
-2026-12-16,LD,7,0,4,-1.03,0.125,False,False
-2026-12-16,GRN,7,5,0,0.92,0.0625,False,False
+2026-12-16,LAB,8,3,5,-0.47,0.7266,False,False
+2026-12-16,CON,8,2,4,-0.82,0.6875,False,False
+2026-12-16,REF,8,2,2,0.44,1.0,False,False
+2026-12-16,LD,8,0,5,-0.99,0.0625,False,False
+2026-12-16,GRN,8,5,1,0.7,0.2188,False,False

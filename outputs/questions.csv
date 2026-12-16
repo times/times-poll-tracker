@@ -1687,3 +1687,7 @@ freshwater-2026-12-06,In_the_UK_about_one_in_three_people_regi,turnout,"In the U
 freshwater-2026-12-06,and_if_you_were_to_vote_who_would_you_v,vi_first,"…and if you were to vote, who would you vote for?","Filter: Likely to vote (9+10) AND GB Only; Weight: Weight (PV-General Election, Age-Gender, Region, Education, PV-EU Referendum)",2,,
 freshwater-2026-12-06,Vote_Intentions_squeezed,vi_intermediate,,"Filter: Likely to vote (9+10) AND GB Only; Weight: Weight (PV-General Election, Age-Gender, Region, Education, PV-EU Referendum)",3,,
 freshwater-2026-12-06,Vote_Intentions_squeezed_VALID,vi_headline_derived,,"Filter: Likely to vote (9+10) AND GB Only; Weight: Weight (PV-General Election, Age-Gender, Region, Education, PV-EU Referendum)",4,,
+moreincommon-2026-12-15,likelihoodtovote,turnout,"If a general election was called tomorrow, how likely would you be to vote? Please rate from 0 to 10, where 0 means certain not to vote, and 10 means certain to vote.",,1,,GBNatRepWeight
+moreincommon-2026-12-15,votingintention (raw),vi_first,"And, if a general election was called tomorrow, which party would you vote for?",,2,,GBNatRepWeight
+moreincommon-2026-12-15,votingforced,vi_squeeze,"If you were forced to choose, which party would you vote for?",,3,,GBNatRepWeight
+moreincommon-2026-12-15,votingintention (headline),vi_headline_derived,,,4,,GBNatRepWeight
