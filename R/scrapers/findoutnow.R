@@ -4,11 +4,13 @@
 # and commissioned posts are skipped); the post body links the 'Full data tables' xlsx. Since Nov 2026
 # the API answers 401, so if it refuses, the public blog index (newest first) is read instead, and each
 # post page gives its title, publication date ('20th Nov, 2026') and the xlsx link.
+# The blog index can go weeks without being rebuilt, so tables cited on Wikipedia are added to it.
 
 findoutnow <- local({
   PID <- "findoutnow"
   SCRAPER <- "findoutnow@0.1"
   BLOG <- "https://findoutnow.co.uk/blog/"
+  WIKI <- "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election"
   MON <- c(jan = 1, feb = 2, mar = 3, apr = 4, may = 5, jun = 6, jul = 7, aug = 8, sep = 9, oct = 10, nov = 11, dec = 12)
   POSTS <- str_c("https://cms.findoutnow.co.uk/wp-json/wp/v2/posts?search=voting%%20intention&per_page=100",
                  "&page=%d&after=%sT00:00:00&_fields=id,date,slug,title,content")
@@ -19,8 +21,25 @@ findoutnow <- local({
     tryCatch(discover_api(since), error = function(e) {
       if (!str_detect(conditionMessage(e), "401|403")) stop(e)
       cat("  findoutnow: posts API refused (401), reading the public blog instead\n")
-      discover_blog(since)
+      posts <- discover_blog(since)
+      c(posts, discover_cited(since, map_chr(posts, "url")))
     })
+  }
+
+  # weekly tables cited on Wikipedia that the blog doesn't list yet, dated by when the file was last changed
+  discover_cited <- function(since, known) {
+    w <- tryCatch(resp_body_string(http_get(WIKI)), error = function(e) {
+      cat("  findoutnow: could not read Wikipedia's poll list; using the blog alone\n")
+      ""
+    })
+    str_extract_all(w, 'https://cms\\.findoutnow\\.co\\.uk/app/uploads/\\d{4}/\\d{2}/[^"\\s<>/]*VI-Find-Out-Now\\.xlsx')[[1]] %>%
+      unique() %>%
+      discard(~ .x %in% known) %>%
+      keep(~ str_replace(str_match(.x, "/(\\d{4}/\\d{2})/")[, 2], "/", "-") >= str_sub(since, 1, 7)) %>%
+      map(~ list(url = .x, page_url = str_c(WIKI, " (citation)"),
+                 published_at = iso(as.Date(curl::parse_date(httr2::resp_header(http_get(.x), "last-modified")))),
+                 title = basename_url(.x))) %>%
+      discard(~ .x$published_at < since)
   }
 
   # the public blog: each post page gives title, date and xlsx link. The index is newest first, so stop

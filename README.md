@@ -34,7 +34,7 @@ Rscript -e 'install.packages(c("jsonlite", "httr2", "xml2", "pdftools", "digest"
 
 YouGov, More in Common, Find Out Now, Opinium, Survation, BMG, Freshwater Strategy, Trajectory, Ipsos and Deltapoll.
 
-Two fallbacks run automatically. When a YouGov article has no results PDF yet, the headline figures come from YouGov's tracker download, marked headline-only, and the PDF replaces them if it appears later. Find Out Now's posts feed has refused requests since November 2026, so its polls are found from the public blog instead.
+Two fallbacks run automatically. When a YouGov article has no results PDF yet, the headline figures come from YouGov's tracker download, marked headline-only, and the PDF replaces them if it appears later. Find Out Now's posts feed has refused requests since November 2026, so its polls are found from the public blog instead. That blog index can go weeks without being rebuilt, so any weekly tables cited on Wikipedia's poll list but missing from the blog are added too.
 
 A pollster is included if it meets all four conditions:
 1. It publishes full data tables.
