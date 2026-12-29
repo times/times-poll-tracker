@@ -61,7 +61,11 @@ process <- function(mod, meta) {
   if (is.null(d)) { cat(sprintf("  - %s: not a standard VI file, skipped: %s\n", mod$PID, meta$url)); return("skipped") }
   d$poll <- apply_overrides(d$poll)
   if (!isTRUE(d$poll$overridden)) d$poll <- sanity_dates(d$poll, fix_old = mod_flag(mod, "FIX_OLD_DATES", TRUE))
-  if (mod_flag(mod, "PUBLISHED_IS_BOUND", FALSE)) d$poll <- set_field(d$poll, "published_date", NULL)   # only an upper bound
+  # a publication date that is only an upper bound is dropped once it has been used for the year check above;
+  # the setting is TRUE for all of a firm's dates, or a function that picks out the ones to drop
+  bound <- mod_flag(mod, "PUBLISHED_IS_BOUND", FALSE)
+  if (is.function(bound)) bound <- bound(d$poll$published_date)
+  if (isTRUE(bound)) d$poll <- set_field(d$poll, "published_date", NULL)
   pid <- d$poll$poll_id
   d <- set_poll_id(d, pid)
   out <- file.path(EXTRACTED, mod$PID, str_c(pid, ".json"))

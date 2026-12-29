@@ -7,6 +7,9 @@
 
 moreincommon <- local({
   PID <- "moreincommon"
+  # the listing gives no publication date, so discover() uses the 28th of the upload month; those dates are
+  # good enough for the year check, then dropped (the average assumes fieldwork end + 2 days)
+  PUBLISHED_IS_BOUND <- function(date) str_ends(date, "-28")
   SCRAPER <- "moreincommon@0.1"
   FIX_OLD_DATES <- FALSE   # media API dates are upload dates; old polls get re-uploaded
   MEDIA <- str_c("https://www.moreincommon.org.uk/wp-json/wp/v2/media?search=%s&per_page=100&page=%d",
