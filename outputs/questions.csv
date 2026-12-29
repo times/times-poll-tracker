@@ -1691,3 +1691,31 @@ moreincommon-2026-12-15,likelihoodtovote,turnout,"If a general election was call
 moreincommon-2026-12-15,votingintention (raw),vi_first,"And, if a general election was called tomorrow, which party would you vote for?",,2,,GBNatRepWeight
 moreincommon-2026-12-15,votingforced,vi_squeeze,"If you were forced to choose, which party would you vote for?",,3,,GBNatRepWeight
 moreincommon-2026-12-15,votingintention (headline),vi_headline_derived,,,4,,GBNatRepWeight
+yougov-2026-12-21,YG_HEADLINE,vi_headline_derived,HEADLINE VOTING INTENTION Westminster Voting Intention,,1,,
+yougov-2026-12-21,YG_GENERIC,vi_first,"If there were a general election held tomorrow, which party would you vote for?",,2,,
+yougov-2026-12-21,YG_CONSTITUENCY,vi_first,"Now, thinking specifically about your own constituency, if there were a general election held tomorrow and these were the parties standing, which party would you vote for?",,3,,
+yougov-2026-12-21,YG_OTHER_FOLLOWUP,vi_second_screen,And which of these parties would you vote for?,Asked only to those who said 'Some other party'; N=79,4,,
+moreincommon-2026-12-21,likelihoodtovote,turnout,"If a general election was called tomorrow, how likely would you be to vote? Please rate from 0 to 10, where 0 means certain not to vote, and 10 means certain to vote.",,1,,GBNatRepWeight
+moreincommon-2026-12-21,votingintention (raw),vi_first,"And, if a general election was called tomorrow, which party would you vote for?",,2,,GBNatRepWeight
+moreincommon-2026-12-21,votingforced,vi_squeeze,"If you were forced to choose, which party would you vote for?",,3,,GBNatRepWeight
+moreincommon-2026-12-21,votingintention (headline),vi_headline_derived,,,4,,GBNatRepWeight
+findoutnow-2026-12-17,Turnout,turnout,"If a general election was called tomorrow, how likely would you be to vote?",,1,,
+findoutnow-2026-12-17,Voting,vi_first,"Thinking about your own constituency, if a general election were held tomorrow, which party would you vote for?",,2,,
+findoutnow-2026-12-17,Squeeze,vi_squeeze,"If you were forced to choose, how would you vote?",,3,,
+findoutnow-2026-12-17,Headline VI,vi_headline_derived,,"Turnout adjusted, 'Don't know' respondents squeezed",4,,
+findoutnow-2026-12-10,Turnout,turnout,"If a general election was called tomorrow, how likely would you be to vote?",,1,,
+findoutnow-2026-12-10,Voting,vi_first,"Thinking about your own constituency, if a general election were held tomorrow, which party would you vote for?",,2,,
+findoutnow-2026-12-10,Squeeze,vi_squeeze,"If you were forced to choose, how would you vote?",,3,,
+findoutnow-2026-12-10,Headline VI,vi_headline_derived,,"Turnout adjusted, 'Don't know' respondents squeezed",4,,
+findoutnow-2026-12-03,Turnout,turnout,"If a general election was called tomorrow, how likely would you be to vote?",,1,,
+findoutnow-2026-12-03,Voting,vi_first,"Thinking about your own constituency, if a general election were held tomorrow, which party would you vote for?",,2,,
+findoutnow-2026-12-03,Squeeze,vi_squeeze,"If you were forced to choose, how would you vote?",,3,,
+findoutnow-2026-12-03,Headline VI,vi_headline_derived,,"Turnout adjusted, 'Don't know' respondents squeezed",4,,
+findoutnow-2026-11-26,Turnout,turnout,"If a general election was called tomorrow, how likely would you be to vote?",,1,,
+findoutnow-2026-11-26,Voting,vi_first,"Thinking about your own constituency, if a general election were held tomorrow, which party would you vote for?",,2,,
+findoutnow-2026-11-26,Squeeze,vi_squeeze,"If you were forced to choose, how would you vote?",,3,,
+findoutnow-2026-11-26,Headline VI,vi_headline_derived,,"Turnout adjusted, 'Don't know' respondents squeezed",4,,
+survation-2026-12-22,Table_V1,turnout,"If there were to be a general election, on a scale of 0 - 10, where 0 is would not vote and 10 is certain to vote, how likely would you be to vote?",Base: All Respondents,1,,
+survation-2026-12-22,Table_V2_1,vi_first,"If there were a general election tomorrow, and there were candidates from all political parties standing in your constituency, for which party would you vote?",Base: Respondents likely to vote,2,,
+survation-2026-12-22,Table_V2_2,vi_turnout_filtered,"If there were a general election tomorrow, and there were candidates from all political parties standing in your constituency, for which party would you vote?","Base: Respondents likely to vote, factored by likelihood to vote",3,,
+survation-2026-12-22,Table_V2,vi_headline_derived,,"Base: Respondents likely to vote, factored by likelihood to vote, with undecided and refused removed",4,,
