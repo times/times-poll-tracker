@@ -49167,3 +49167,902 @@ findoutnow-2026-11-26,Headline VI,vi_headline_derived,GE 2024,SNP,ge2024:SNP,Oth
 findoutnow-2026-11-26,Headline VI,vi_headline_derived,GE 2024,Plaid Cymru,ge2024:PC,Other,OTH,0.0,,,12.17505406541812
 findoutnow-2026-11-26,Headline VI,vi_headline_derived,GE 2024,Other,ge2024:OTH,Other,OTH,14.7019,,,25.45402749199496
 findoutnow-2026-11-26,Headline VI,vi_headline_derived,GE 2024,Did not vote,ge2024:WNV,Other,OTH,16.8133,,,217.7211197700985
+findoutnow-2026-12-23,Turnout,turnout,Total,All,total,I would definitely vote,,49.6988,,,3017.000000000003
+findoutnow-2026-12-23,Turnout,turnout,Gender,Male,sex:male,I would definitely vote,,55.3121,,,1467.6821658923238
+findoutnow-2026-12-23,Turnout,turnout,Gender,Female,sex:female,I would definitely vote,,44.3812,,,1549.3178341076782
+findoutnow-2026-12-23,Turnout,turnout,Age,18-29,age:18-29,I would definitely vote,,39.034,,,558.9544028378021
+findoutnow-2026-12-23,Turnout,turnout,Age,30-39,age:30-39,I would definitely vote,,45.6239,,,523.5012722227
+findoutnow-2026-12-23,Turnout,turnout,Age,40-54,age:40-54,I would definitely vote,,44.2359,,,749.5041234403926
+findoutnow-2026-12-23,Turnout,turnout,Age,55-64,age:55-64,I would definitely vote,,57.065,,,478.7986108707649
+findoutnow-2026-12-23,Turnout,turnout,Age,65-74,age:65-74,I would definitely vote,,59.623,,,377.9764788866699
+findoutnow-2026-12-23,Turnout,turnout,Age,75+,age:75+,I would definitely vote,,64.6581,,,328.2651117416713
+findoutnow-2026-12-23,Turnout,turnout,Region,East Midlands,region:east midlands,I would definitely vote,,39.9192,,,225.87025067348503
+findoutnow-2026-12-23,Turnout,turnout,Region,East of England,region:east of england,I would definitely vote,,47.3322,,,290.417137061977
+findoutnow-2026-12-23,Turnout,turnout,Region,London,region:london,I would definitely vote,,58.2095,,,407.00233794487315
+findoutnow-2026-12-23,Turnout,turnout,Region,North East,region:north east,I would definitely vote,,43.7006,,,124.62220580818774
+findoutnow-2026-12-23,Turnout,turnout,Region,North West,region:north west,I would definitely vote,,48.9709,,,342.69783944207416
+findoutnow-2026-12-23,Turnout,turnout,Region,Scotland,region:scotland,I would definitely vote,,52.6691,,,256.4159453867024
+findoutnow-2026-12-23,Turnout,turnout,Region,South East,region:south east,I would definitely vote,,50.1912,,,429.13392583785424
+findoutnow-2026-12-23,Turnout,turnout,Region,South West,region:south west,I would definitely vote,,46.7511,,,269.09457679873947
+findoutnow-2026-12-23,Turnout,turnout,Region,Wales,region:wales,I would definitely vote,,54.4732,,,145.17578435723374
+findoutnow-2026-12-23,Turnout,turnout,Region,West Midlands,region:west midlands,I would definitely vote,,49.2135,,,273.62184485319636
+findoutnow-2026-12-23,Turnout,turnout,Region,Yorkshire and the Humber,region:yorkshire and the humber,I would definitely vote,,48.4697,,,252.94815183567613
+findoutnow-2026-12-23,Turnout,turnout,GE 2024,Conservative,ge2024:CON,I would definitely vote,,73.0367,,,432.06068235727696
+findoutnow-2026-12-23,Turnout,turnout,GE 2024,Labour,ge2024:LAB,I would definitely vote,,68.9057,,,617.8243871460578
+findoutnow-2026-12-23,Turnout,turnout,GE 2024,Liberal Democrats,ge2024:LD,I would definitely vote,,68.3786,,,226.1907532927948
+findoutnow-2026-12-23,Turnout,turnout,GE 2024,Reform UK,ge2024:REF,I would definitely vote,,77.9736,,,265.34769089608284
+findoutnow-2026-12-23,Turnout,turnout,GE 2024,Green Party,ge2024:GRN,I would definitely vote,,66.9804,,,125.34982260767217
+findoutnow-2026-12-23,Turnout,turnout,GE 2024,SNP,ge2024:SNP,I would definitely vote,,72.0252,,,47.14290696425907
+findoutnow-2026-12-23,Turnout,turnout,GE 2024,Plaid Cymru,ge2024:PC,I would definitely vote,,78.92,,,12.783655341225352
+findoutnow-2026-12-23,Turnout,turnout,GE 2024,Other,ge2024:OTH,I would definitely vote,,57.1631,,,64.84444774903542
+findoutnow-2026-12-23,Turnout,turnout,GE 2024,Did not vote,ge2024:WNV,I would definitely vote,,18.8905,,,1225.455653645597
+findoutnow-2026-12-23,Turnout,turnout,Total,All,total,I would be very likely to vote,,14.3226,,,3017.000000000003
+findoutnow-2026-12-23,Turnout,turnout,Gender,Male,sex:male,I would be very likely to vote,,14.2171,,,1467.6821658923238
+findoutnow-2026-12-23,Turnout,turnout,Gender,Female,sex:female,I would be very likely to vote,,14.4226,,,1549.3178341076782
+findoutnow-2026-12-23,Turnout,turnout,Age,18-29,age:18-29,I would be very likely to vote,,14.159,,,558.9544028378021
+findoutnow-2026-12-23,Turnout,turnout,Age,30-39,age:30-39,I would be very likely to vote,,15.2484,,,523.5012722227
+findoutnow-2026-12-23,Turnout,turnout,Age,40-54,age:40-54,I would be very likely to vote,,14.9771,,,749.5041234403926
+findoutnow-2026-12-23,Turnout,turnout,Age,55-64,age:55-64,I would be very likely to vote,,12.7183,,,478.7986108707649
+findoutnow-2026-12-23,Turnout,turnout,Age,65-74,age:65-74,I would be very likely to vote,,13.3061,,,377.9764788866699
+findoutnow-2026-12-23,Turnout,turnout,Age,75+,age:75+,I would be very likely to vote,,15.1411,,,328.2651117416713
+findoutnow-2026-12-23,Turnout,turnout,Region,East Midlands,region:east midlands,I would be very likely to vote,,16.998,,,225.87025067348503
+findoutnow-2026-12-23,Turnout,turnout,Region,East of England,region:east of england,I would be very likely to vote,,13.8428,,,290.417137061977
+findoutnow-2026-12-23,Turnout,turnout,Region,London,region:london,I would be very likely to vote,,14.5414,,,407.00233794487315
+findoutnow-2026-12-23,Turnout,turnout,Region,North East,region:north east,I would be very likely to vote,,17.4972,,,124.62220580818774
+findoutnow-2026-12-23,Turnout,turnout,Region,North West,region:north west,I would be very likely to vote,,13.0585,,,342.69783944207416
+findoutnow-2026-12-23,Turnout,turnout,Region,Scotland,region:scotland,I would be very likely to vote,,7.806,,,256.4159453867024
+findoutnow-2026-12-23,Turnout,turnout,Region,South East,region:south east,I would be very likely to vote,,17.5372,,,429.13392583785424
+findoutnow-2026-12-23,Turnout,turnout,Region,South West,region:south west,I would be very likely to vote,,16.3529,,,269.09457679873947
+findoutnow-2026-12-23,Turnout,turnout,Region,Wales,region:wales,I would be very likely to vote,,10.9059,,,145.17578435723374
+findoutnow-2026-12-23,Turnout,turnout,Region,West Midlands,region:west midlands,I would be very likely to vote,,12.9575,,,273.62184485319636
+findoutnow-2026-12-23,Turnout,turnout,Region,Yorkshire and the Humber,region:yorkshire and the humber,I would be very likely to vote,,14.7114,,,252.94815183567613
+findoutnow-2026-12-23,Turnout,turnout,GE 2024,Conservative,ge2024:CON,I would be very likely to vote,,17.0557,,,432.06068235727696
+findoutnow-2026-12-23,Turnout,turnout,GE 2024,Labour,ge2024:LAB,I would be very likely to vote,,15.5221,,,617.8243871460578
+findoutnow-2026-12-23,Turnout,turnout,GE 2024,Liberal Democrats,ge2024:LD,I would be very likely to vote,,13.4565,,,226.1907532927948
+findoutnow-2026-12-23,Turnout,turnout,GE 2024,Reform UK,ge2024:REF,I would be very likely to vote,,7.8039,,,265.34769089608284
+findoutnow-2026-12-23,Turnout,turnout,GE 2024,Green Party,ge2024:GRN,I would be very likely to vote,,19.7501,,,125.34982260767217
+findoutnow-2026-12-23,Turnout,turnout,GE 2024,SNP,ge2024:SNP,I would be very likely to vote,,3.8219,,,47.14290696425907
+findoutnow-2026-12-23,Turnout,turnout,GE 2024,Plaid Cymru,ge2024:PC,I would be very likely to vote,,11.5641,,,12.783655341225352
+findoutnow-2026-12-23,Turnout,turnout,GE 2024,Other,ge2024:OTH,I would be very likely to vote,,7.7567,,,64.84444774903542
+findoutnow-2026-12-23,Turnout,turnout,GE 2024,Did not vote,ge2024:WNV,I would be very likely to vote,,14.5507,,,1225.455653645597
+findoutnow-2026-12-23,Turnout,turnout,Total,All,total,I would be unlikely to vote,,6.3442,,,3017.000000000003
+findoutnow-2026-12-23,Turnout,turnout,Gender,Male,sex:male,I would be unlikely to vote,,5.6901,,,1467.6821658923238
+findoutnow-2026-12-23,Turnout,turnout,Gender,Female,sex:female,I would be unlikely to vote,,6.9638,,,1549.3178341076782
+findoutnow-2026-12-23,Turnout,turnout,Age,18-29,age:18-29,I would be unlikely to vote,,10.5611,,,558.9544028378021
+findoutnow-2026-12-23,Turnout,turnout,Age,30-39,age:30-39,I would be unlikely to vote,,6.6257,,,523.5012722227
+findoutnow-2026-12-23,Turnout,turnout,Age,40-54,age:40-54,I would be unlikely to vote,,6.0894,,,749.5041234403926
+findoutnow-2026-12-23,Turnout,turnout,Age,55-64,age:55-64,I would be unlikely to vote,,6.094,,,478.7986108707649
+findoutnow-2026-12-23,Turnout,turnout,Age,65-74,age:65-74,I would be unlikely to vote,,4.29,,,377.9764788866699
+findoutnow-2026-12-23,Turnout,turnout,Age,75+,age:75+,I would be unlikely to vote,,2.027,,,328.2651117416713
+findoutnow-2026-12-23,Turnout,turnout,Region,East Midlands,region:east midlands,I would be unlikely to vote,,10.1827,,,225.87025067348503
+findoutnow-2026-12-23,Turnout,turnout,Region,East of England,region:east of england,I would be unlikely to vote,,7.3561,,,290.417137061977
+findoutnow-2026-12-23,Turnout,turnout,Region,London,region:london,I would be unlikely to vote,,3.7781,,,407.00233794487315
+findoutnow-2026-12-23,Turnout,turnout,Region,North East,region:north east,I would be unlikely to vote,,6.8743,,,124.62220580818774
+findoutnow-2026-12-23,Turnout,turnout,Region,North West,region:north west,I would be unlikely to vote,,8.5689,,,342.69783944207416
+findoutnow-2026-12-23,Turnout,turnout,Region,Scotland,region:scotland,I would be unlikely to vote,,4.7057,,,256.4159453867024
+findoutnow-2026-12-23,Turnout,turnout,Region,South East,region:south east,I would be unlikely to vote,,5.4057,,,429.13392583785424
+findoutnow-2026-12-23,Turnout,turnout,Region,South West,region:south west,I would be unlikely to vote,,5.6863,,,269.09457679873947
+findoutnow-2026-12-23,Turnout,turnout,Region,Wales,region:wales,I would be unlikely to vote,,6.3942,,,145.17578435723374
+findoutnow-2026-12-23,Turnout,turnout,Region,West Midlands,region:west midlands,I would be unlikely to vote,,6.3207,,,273.62184485319636
+findoutnow-2026-12-23,Turnout,turnout,Region,Yorkshire and the Humber,region:yorkshire and the humber,I would be unlikely to vote,,6.5581,,,252.94815183567613
+findoutnow-2026-12-23,Turnout,turnout,GE 2024,Conservative,ge2024:CON,I would be unlikely to vote,,1.8565,,,432.06068235727696
+findoutnow-2026-12-23,Turnout,turnout,GE 2024,Labour,ge2024:LAB,I would be unlikely to vote,,2.3207,,,617.8243871460578
+findoutnow-2026-12-23,Turnout,turnout,GE 2024,Liberal Democrats,ge2024:LD,I would be unlikely to vote,,4.317,,,226.1907532927948
+findoutnow-2026-12-23,Turnout,turnout,GE 2024,Reform UK,ge2024:REF,I would be unlikely to vote,,4.8173,,,265.34769089608284
+findoutnow-2026-12-23,Turnout,turnout,GE 2024,Green Party,ge2024:GRN,I would be unlikely to vote,,0.8734,,,125.34982260767217
+findoutnow-2026-12-23,Turnout,turnout,GE 2024,SNP,ge2024:SNP,I would be unlikely to vote,,1.3208,,,47.14290696425907
+findoutnow-2026-12-23,Turnout,turnout,GE 2024,Plaid Cymru,ge2024:PC,I would be unlikely to vote,,0.0,,,12.783655341225352
+findoutnow-2026-12-23,Turnout,turnout,GE 2024,Other,ge2024:OTH,I would be unlikely to vote,,5.0215,,,64.84444774903542
+findoutnow-2026-12-23,Turnout,turnout,GE 2024,Did not vote,ge2024:WNV,I would be unlikely to vote,,11.5487,,,1225.455653645597
+findoutnow-2026-12-23,Turnout,turnout,Total,All,total,I would definitely not vote,WNV,9.8903,,,3017.000000000003
+findoutnow-2026-12-23,Turnout,turnout,Gender,Male,sex:male,I would definitely not vote,WNV,9.8448,,,1467.6821658923238
+findoutnow-2026-12-23,Turnout,turnout,Gender,Female,sex:female,I would definitely not vote,WNV,9.9335,,,1549.3178341076782
+findoutnow-2026-12-23,Turnout,turnout,Age,18-29,age:18-29,I would definitely not vote,WNV,9.8474,,,558.9544028378021
+findoutnow-2026-12-23,Turnout,turnout,Age,30-39,age:30-39,I would definitely not vote,WNV,9.9806,,,523.5012722227
+findoutnow-2026-12-23,Turnout,turnout,Age,40-54,age:40-54,I would definitely not vote,WNV,11.8468,,,749.5041234403926
+findoutnow-2026-12-23,Turnout,turnout,Age,55-64,age:55-64,I would definitely not vote,WNV,10.2537,,,478.7986108707649
+findoutnow-2026-12-23,Turnout,turnout,Age,65-74,age:65-74,I would definitely not vote,WNV,10.4634,,,377.9764788866699
+findoutnow-2026-12-23,Turnout,turnout,Age,75+,age:75+,I would definitely not vote,WNV,4.1625,,,328.2651117416713
+findoutnow-2026-12-23,Turnout,turnout,Region,East Midlands,region:east midlands,I would definitely not vote,WNV,13.0574,,,225.87025067348503
+findoutnow-2026-12-23,Turnout,turnout,Region,East of England,region:east of england,I would definitely not vote,WNV,12.3181,,,290.417137061977
+findoutnow-2026-12-23,Turnout,turnout,Region,London,region:london,I would definitely not vote,WNV,6.4019,,,407.00233794487315
+findoutnow-2026-12-23,Turnout,turnout,Region,North East,region:north east,I would definitely not vote,WNV,12.3571,,,124.62220580818774
+findoutnow-2026-12-23,Turnout,turnout,Region,North West,region:north west,I would definitely not vote,WNV,9.8574,,,342.69783944207416
+findoutnow-2026-12-23,Turnout,turnout,Region,Scotland,region:scotland,I would definitely not vote,WNV,13.2528,,,256.4159453867024
+findoutnow-2026-12-23,Turnout,turnout,Region,South East,region:south east,I would definitely not vote,WNV,6.1895,,,429.13392583785424
+findoutnow-2026-12-23,Turnout,turnout,Region,South West,region:south west,I would definitely not vote,WNV,10.6383,,,269.09457679873947
+findoutnow-2026-12-23,Turnout,turnout,Region,Wales,region:wales,I would definitely not vote,WNV,13.9829,,,145.17578435723374
+findoutnow-2026-12-23,Turnout,turnout,Region,West Midlands,region:west midlands,I would definitely not vote,WNV,7.8485,,,273.62184485319636
+findoutnow-2026-12-23,Turnout,turnout,Region,Yorkshire and the Humber,region:yorkshire and the humber,I would definitely not vote,WNV,10.6515,,,252.94815183567613
+findoutnow-2026-12-23,Turnout,turnout,GE 2024,Conservative,ge2024:CON,I would definitely not vote,WNV,1.3665,,,432.06068235727696
+findoutnow-2026-12-23,Turnout,turnout,GE 2024,Labour,ge2024:LAB,I would definitely not vote,WNV,2.3073,,,617.8243871460578
+findoutnow-2026-12-23,Turnout,turnout,GE 2024,Liberal Democrats,ge2024:LD,I would definitely not vote,WNV,0.2807,,,226.1907532927948
+findoutnow-2026-12-23,Turnout,turnout,GE 2024,Reform UK,ge2024:REF,I would definitely not vote,WNV,2.2106,,,265.34769089608284
+findoutnow-2026-12-23,Turnout,turnout,GE 2024,Green Party,ge2024:GRN,I would definitely not vote,WNV,1.6466,,,125.34982260767217
+findoutnow-2026-12-23,Turnout,turnout,GE 2024,SNP,ge2024:SNP,I would definitely not vote,WNV,0.0,,,47.14290696425907
+findoutnow-2026-12-23,Turnout,turnout,GE 2024,Plaid Cymru,ge2024:PC,I would definitely not vote,WNV,0.0,,,12.783655341225352
+findoutnow-2026-12-23,Turnout,turnout,GE 2024,Other,ge2024:OTH,I would definitely not vote,WNV,5.6764,,,64.84444774903542
+findoutnow-2026-12-23,Turnout,turnout,GE 2024,Did not vote,ge2024:WNV,I would definitely not vote,WNV,21.7051,,,1225.455653645597
+findoutnow-2026-12-23,Turnout,turnout,Total,All,total,Don't know,DK,19.7441,,,3017.000000000003
+findoutnow-2026-12-23,Turnout,turnout,Gender,Male,sex:male,Don't know,DK,14.9359,,,1467.6821658923238
+findoutnow-2026-12-23,Turnout,turnout,Gender,Female,sex:female,Don't know,DK,24.2989,,,1549.3178341076782
+findoutnow-2026-12-23,Turnout,turnout,Age,18-29,age:18-29,Don't know,DK,26.3985,,,558.9544028378021
+findoutnow-2026-12-23,Turnout,turnout,Age,30-39,age:30-39,Don't know,DK,22.5213,,,523.5012722227
+findoutnow-2026-12-23,Turnout,turnout,Age,40-54,age:40-54,Don't know,DK,22.8508,,,749.5041234403926
+findoutnow-2026-12-23,Turnout,turnout,Age,55-64,age:55-64,Don't know,DK,13.8691,,,478.7986108707649
+findoutnow-2026-12-23,Turnout,turnout,Age,65-74,age:65-74,Don't know,DK,12.3175,,,377.9764788866699
+findoutnow-2026-12-23,Turnout,turnout,Age,75+,age:75+,Don't know,DK,14.0114,,,328.2651117416713
+findoutnow-2026-12-23,Turnout,turnout,Region,East Midlands,region:east midlands,Don't know,DK,19.8426,,,225.87025067348503
+findoutnow-2026-12-23,Turnout,turnout,Region,East of England,region:east of england,Don't know,DK,19.1507,,,290.417137061977
+findoutnow-2026-12-23,Turnout,turnout,Region,London,region:london,Don't know,DK,17.069,,,407.00233794487315
+findoutnow-2026-12-23,Turnout,turnout,Region,North East,region:north east,Don't know,DK,19.5708,,,124.62220580818774
+findoutnow-2026-12-23,Turnout,turnout,Region,North West,region:north west,Don't know,DK,19.5442,,,342.69783944207416
+findoutnow-2026-12-23,Turnout,turnout,Region,Scotland,region:scotland,Don't know,DK,21.5664,,,256.4159453867024
+findoutnow-2026-12-23,Turnout,turnout,Region,South East,region:south east,Don't know,DK,20.6764,,,429.13392583785424
+findoutnow-2026-12-23,Turnout,turnout,Region,South West,region:south west,Don't know,DK,20.5713,,,269.09457679873947
+findoutnow-2026-12-23,Turnout,turnout,Region,Wales,region:wales,Don't know,DK,14.2439,,,145.17578435723374
+findoutnow-2026-12-23,Turnout,turnout,Region,West Midlands,region:west midlands,Don't know,DK,23.6598,,,273.62184485319636
+findoutnow-2026-12-23,Turnout,turnout,Region,Yorkshire and the Humber,region:yorkshire and the humber,Don't know,DK,19.6094,,,252.94815183567613
+findoutnow-2026-12-23,Turnout,turnout,GE 2024,Conservative,ge2024:CON,Don't know,DK,6.6846,,,432.06068235727696
+findoutnow-2026-12-23,Turnout,turnout,GE 2024,Labour,ge2024:LAB,Don't know,DK,10.9442,,,617.8243871460578
+findoutnow-2026-12-23,Turnout,turnout,GE 2024,Liberal Democrats,ge2024:LD,Don't know,DK,13.5671,,,226.1907532927948
+findoutnow-2026-12-23,Turnout,turnout,GE 2024,Reform UK,ge2024:REF,Don't know,DK,7.1947,,,265.34769089608284
+findoutnow-2026-12-23,Turnout,turnout,GE 2024,Green Party,ge2024:GRN,Don't know,DK,10.7495,,,125.34982260767217
+findoutnow-2026-12-23,Turnout,turnout,GE 2024,SNP,ge2024:SNP,Don't know,DK,22.8321,,,47.14290696425907
+findoutnow-2026-12-23,Turnout,turnout,GE 2024,Plaid Cymru,ge2024:PC,Don't know,DK,9.5159,,,12.783655341225352
+findoutnow-2026-12-23,Turnout,turnout,GE 2024,Other,ge2024:OTH,Don't know,DK,24.3823,,,64.84444774903542
+findoutnow-2026-12-23,Turnout,turnout,GE 2024,Did not vote,ge2024:WNV,Don't know,DK,33.3049,,,1225.455653645597
+findoutnow-2026-12-23,Voting,vi_first,Total,All,total,Conservative,CON,12.5631,,,3017.000000000003
+findoutnow-2026-12-23,Voting,vi_first,Gender,Male,sex:male,Conservative,CON,13.8091,,,1467.6821658923238
+findoutnow-2026-12-23,Voting,vi_first,Gender,Female,sex:female,Conservative,CON,11.3828,,,1549.3178341076782
+findoutnow-2026-12-23,Voting,vi_first,Age,18-29,age:18-29,Conservative,CON,4.9365,,,558.9544028378021
+findoutnow-2026-12-23,Voting,vi_first,Age,30-39,age:30-39,Conservative,CON,8.5138,,,523.5012722227
+findoutnow-2026-12-23,Voting,vi_first,Age,40-54,age:40-54,Conservative,CON,10.7499,,,749.5041234403926
+findoutnow-2026-12-23,Voting,vi_first,Age,55-64,age:55-64,Conservative,CON,12.5863,,,478.7986108707649
+findoutnow-2026-12-23,Voting,vi_first,Age,65-74,age:65-74,Conservative,CON,21.0233,,,377.9764788866699
+findoutnow-2026-12-23,Voting,vi_first,Age,75+,age:75+,Conservative,CON,26.3719,,,328.2651117416713
+findoutnow-2026-12-23,Voting,vi_first,Region,East Midlands,region:east midlands,Conservative,CON,14.1181,,,225.87025067348503
+findoutnow-2026-12-23,Voting,vi_first,Region,East of England,region:east of england,Conservative,CON,13.8511,,,290.417137061977
+findoutnow-2026-12-23,Voting,vi_first,Region,London,region:london,Conservative,CON,10.9116,,,407.00233794487315
+findoutnow-2026-12-23,Voting,vi_first,Region,North East,region:north east,Conservative,CON,9.4536,,,124.62220580818774
+findoutnow-2026-12-23,Voting,vi_first,Region,North West,region:north west,Conservative,CON,8.609,,,342.69783944207416
+findoutnow-2026-12-23,Voting,vi_first,Region,Scotland,region:scotland,Conservative,CON,6.2772,,,256.4159453867024
+findoutnow-2026-12-23,Voting,vi_first,Region,South East,region:south east,Conservative,CON,19.216,,,429.13392583785424
+findoutnow-2026-12-23,Voting,vi_first,Region,South West,region:south west,Conservative,CON,16.3984,,,269.09457679873947
+findoutnow-2026-12-23,Voting,vi_first,Region,Wales,region:wales,Conservative,CON,13.3724,,,145.17578435723374
+findoutnow-2026-12-23,Voting,vi_first,Region,West Midlands,region:west midlands,Conservative,CON,12.5262,,,273.62184485319636
+findoutnow-2026-12-23,Voting,vi_first,Region,Yorkshire and the Humber,region:yorkshire and the humber,Conservative,CON,9.8231,,,252.94815183567613
+findoutnow-2026-12-23,Voting,vi_first,GE 2024,Conservative,ge2024:CON,Conservative,CON,56.0695,,,432.06068235727696
+findoutnow-2026-12-23,Voting,vi_first,GE 2024,Labour,ge2024:LAB,Conservative,CON,2.7808,,,617.8243871460578
+findoutnow-2026-12-23,Voting,vi_first,GE 2024,Liberal Democrats,ge2024:LD,Conservative,CON,8.9098,,,226.1907532927948
+findoutnow-2026-12-23,Voting,vi_first,GE 2024,Reform UK,ge2024:REF,Conservative,CON,5.7297,,,265.34769089608284
+findoutnow-2026-12-23,Voting,vi_first,GE 2024,Green Party,ge2024:GRN,Conservative,CON,1.9658,,,125.34982260767217
+findoutnow-2026-12-23,Voting,vi_first,GE 2024,SNP,ge2024:SNP,Conservative,CON,5.0997,,,47.14290696425907
+findoutnow-2026-12-23,Voting,vi_first,GE 2024,Plaid Cymru,ge2024:PC,Conservative,CON,5.0797,,,12.783655341225352
+findoutnow-2026-12-23,Voting,vi_first,GE 2024,Other,ge2024:OTH,Conservative,CON,6.065,,,64.84444774903542
+findoutnow-2026-12-23,Voting,vi_first,GE 2024,Did not vote,ge2024:WNV,Conservative,CON,6.1029,,,1225.455653645597
+findoutnow-2026-12-23,Voting,vi_first,Total,All,total,Labour,LAB,16.191,,,3017.000000000003
+findoutnow-2026-12-23,Voting,vi_first,Gender,Male,sex:male,Labour,LAB,17.9944,,,1467.6821658923238
+findoutnow-2026-12-23,Voting,vi_first,Gender,Female,sex:female,Labour,LAB,14.4827,,,1549.3178341076782
+findoutnow-2026-12-23,Voting,vi_first,Age,18-29,age:18-29,Labour,LAB,16.5816,,,558.9544028378021
+findoutnow-2026-12-23,Voting,vi_first,Age,30-39,age:30-39,Labour,LAB,20.7237,,,523.5012722227
+findoutnow-2026-12-23,Voting,vi_first,Age,40-54,age:40-54,Labour,LAB,16.0247,,,749.5041234403926
+findoutnow-2026-12-23,Voting,vi_first,Age,55-64,age:55-64,Labour,LAB,17.2446,,,478.7986108707649
+findoutnow-2026-12-23,Voting,vi_first,Age,65-74,age:65-74,Labour,LAB,11.0299,,,377.9764788866699
+findoutnow-2026-12-23,Voting,vi_first,Age,75+,age:75+,Labour,LAB,13.0835,,,328.2651117416713
+findoutnow-2026-12-23,Voting,vi_first,Region,East Midlands,region:east midlands,Labour,LAB,16.1254,,,225.87025067348503
+findoutnow-2026-12-23,Voting,vi_first,Region,East of England,region:east of england,Labour,LAB,11.2412,,,290.417137061977
+findoutnow-2026-12-23,Voting,vi_first,Region,London,region:london,Labour,LAB,23.3859,,,407.00233794487315
+findoutnow-2026-12-23,Voting,vi_first,Region,North East,region:north east,Labour,LAB,21.444,,,124.62220580818774
+findoutnow-2026-12-23,Voting,vi_first,Region,North West,region:north west,Labour,LAB,23.7852,,,342.69783944207416
+findoutnow-2026-12-23,Voting,vi_first,Region,Scotland,region:scotland,Labour,LAB,8.1617,,,256.4159453867024
+findoutnow-2026-12-23,Voting,vi_first,Region,South East,region:south east,Labour,LAB,12.848,,,429.13392583785424
+findoutnow-2026-12-23,Voting,vi_first,Region,South West,region:south west,Labour,LAB,10.4751,,,269.09457679873947
+findoutnow-2026-12-23,Voting,vi_first,Region,Wales,region:wales,Labour,LAB,9.6724,,,145.17578435723374
+findoutnow-2026-12-23,Voting,vi_first,Region,West Midlands,region:west midlands,Labour,LAB,16.8332,,,273.62184485319636
+findoutnow-2026-12-23,Voting,vi_first,Region,Yorkshire and the Humber,region:yorkshire and the humber,Labour,LAB,20.4176,,,252.94815183567613
+findoutnow-2026-12-23,Voting,vi_first,GE 2024,Conservative,ge2024:CON,Labour,LAB,2.2877,,,432.06068235727696
+findoutnow-2026-12-23,Voting,vi_first,GE 2024,Labour,ge2024:LAB,Labour,LAB,53.6222,,,617.8243871460578
+findoutnow-2026-12-23,Voting,vi_first,GE 2024,Liberal Democrats,ge2024:LD,Labour,LAB,13.0569,,,226.1907532927948
+findoutnow-2026-12-23,Voting,vi_first,GE 2024,Reform UK,ge2024:REF,Labour,LAB,2.0638,,,265.34769089608284
+findoutnow-2026-12-23,Voting,vi_first,GE 2024,Green Party,ge2024:GRN,Labour,LAB,10.0408,,,125.34982260767217
+findoutnow-2026-12-23,Voting,vi_first,GE 2024,SNP,ge2024:SNP,Labour,LAB,0.0,,,47.14290696425907
+findoutnow-2026-12-23,Voting,vi_first,GE 2024,Plaid Cymru,ge2024:PC,Labour,LAB,0.0,,,12.783655341225352
+findoutnow-2026-12-23,Voting,vi_first,GE 2024,Other,ge2024:OTH,Labour,LAB,9.7474,,,64.84444774903542
+findoutnow-2026-12-23,Voting,vi_first,GE 2024,Did not vote,ge2024:WNV,Labour,LAB,7.621,,,1225.455653645597
+findoutnow-2026-12-23,Voting,vi_first,Total,All,total,Liberal Democrats,LD,5.3981,,,3017.000000000003
+findoutnow-2026-12-23,Voting,vi_first,Gender,Male,sex:male,Liberal Democrats,LD,5.4679,,,1467.6821658923238
+findoutnow-2026-12-23,Voting,vi_first,Gender,Female,sex:female,Liberal Democrats,LD,5.3319,,,1549.3178341076782
+findoutnow-2026-12-23,Voting,vi_first,Age,18-29,age:18-29,Liberal Democrats,LD,6.0573,,,558.9544028378021
+findoutnow-2026-12-23,Voting,vi_first,Age,30-39,age:30-39,Liberal Democrats,LD,3.0919,,,523.5012722227
+findoutnow-2026-12-23,Voting,vi_first,Age,40-54,age:40-54,Liberal Democrats,LD,5.8167,,,749.5041234403926
+findoutnow-2026-12-23,Voting,vi_first,Age,55-64,age:55-64,Liberal Democrats,LD,6.2434,,,478.7986108707649
+findoutnow-2026-12-23,Voting,vi_first,Age,65-74,age:65-74,Liberal Democrats,LD,5.3717,,,377.9764788866699
+findoutnow-2026-12-23,Voting,vi_first,Age,75+,age:75+,Liberal Democrats,LD,5.7947,,,328.2651117416713
+findoutnow-2026-12-23,Voting,vi_first,Region,East Midlands,region:east midlands,Liberal Democrats,LD,2.8963,,,225.87025067348503
+findoutnow-2026-12-23,Voting,vi_first,Region,East of England,region:east of england,Liberal Democrats,LD,8.8354,,,290.417137061977
+findoutnow-2026-12-23,Voting,vi_first,Region,London,region:london,Liberal Democrats,LD,7.3028,,,407.00233794487315
+findoutnow-2026-12-23,Voting,vi_first,Region,North East,region:north east,Liberal Democrats,LD,5.2686,,,124.62220580818774
+findoutnow-2026-12-23,Voting,vi_first,Region,North West,region:north west,Liberal Democrats,LD,2.695,,,342.69783944207416
+findoutnow-2026-12-23,Voting,vi_first,Region,Scotland,region:scotland,Liberal Democrats,LD,5.4726,,,256.4159453867024
+findoutnow-2026-12-23,Voting,vi_first,Region,South East,region:south east,Liberal Democrats,LD,7.507,,,429.13392583785424
+findoutnow-2026-12-23,Voting,vi_first,Region,South West,region:south west,Liberal Democrats,LD,7.2221,,,269.09457679873947
+findoutnow-2026-12-23,Voting,vi_first,Region,Wales,region:wales,Liberal Democrats,LD,0.0,,,145.17578435723374
+findoutnow-2026-12-23,Voting,vi_first,Region,West Midlands,region:west midlands,Liberal Democrats,LD,3.6239,,,273.62184485319636
+findoutnow-2026-12-23,Voting,vi_first,Region,Yorkshire and the Humber,region:yorkshire and the humber,Liberal Democrats,LD,3.7699,,,252.94815183567613
+findoutnow-2026-12-23,Voting,vi_first,GE 2024,Conservative,ge2024:CON,Liberal Democrats,LD,1.6187,,,432.06068235727696
+findoutnow-2026-12-23,Voting,vi_first,GE 2024,Labour,ge2024:LAB,Liberal Democrats,LD,3.9545,,,617.8243871460578
+findoutnow-2026-12-23,Voting,vi_first,GE 2024,Liberal Democrats,ge2024:LD,Liberal Democrats,LD,37.5541,,,226.1907532927948
+findoutnow-2026-12-23,Voting,vi_first,GE 2024,Reform UK,ge2024:REF,Liberal Democrats,LD,1.3076,,,265.34769089608284
+findoutnow-2026-12-23,Voting,vi_first,GE 2024,Green Party,ge2024:GRN,Liberal Democrats,LD,6.1667,,,125.34982260767217
+findoutnow-2026-12-23,Voting,vi_first,GE 2024,SNP,ge2024:SNP,Liberal Democrats,LD,0.0,,,47.14290696425907
+findoutnow-2026-12-23,Voting,vi_first,GE 2024,Plaid Cymru,ge2024:PC,Liberal Democrats,LD,4.7925,,,12.783655341225352
+findoutnow-2026-12-23,Voting,vi_first,GE 2024,Other,ge2024:OTH,Liberal Democrats,LD,1.688,,,64.84444774903542
+findoutnow-2026-12-23,Voting,vi_first,GE 2024,Did not vote,ge2024:WNV,Liberal Democrats,LD,2.7405,,,1225.455653645597
+findoutnow-2026-12-23,Voting,vi_first,Total,All,total,Reform UK,REF,14.0245,,,3017.000000000003
+findoutnow-2026-12-23,Voting,vi_first,Gender,Male,sex:male,Reform UK,REF,18.3751,,,1467.6821658923238
+findoutnow-2026-12-23,Voting,vi_first,Gender,Female,sex:female,Reform UK,REF,9.9031,,,1549.3178341076782
+findoutnow-2026-12-23,Voting,vi_first,Age,18-29,age:18-29,Reform UK,REF,10.1374,,,558.9544028378021
+findoutnow-2026-12-23,Voting,vi_first,Age,30-39,age:30-39,Reform UK,REF,9.3512,,,523.5012722227
+findoutnow-2026-12-23,Voting,vi_first,Age,40-54,age:40-54,Reform UK,REF,11.0505,,,749.5041234403926
+findoutnow-2026-12-23,Voting,vi_first,Age,55-64,age:55-64,Reform UK,REF,18.2519,,,478.7986108707649
+findoutnow-2026-12-23,Voting,vi_first,Age,65-74,age:65-74,Reform UK,REF,21.163,,,377.9764788866699
+findoutnow-2026-12-23,Voting,vi_first,Age,75+,age:75+,Reform UK,REF,20.5007,,,328.2651117416713
+findoutnow-2026-12-23,Voting,vi_first,Region,East Midlands,region:east midlands,Reform UK,REF,13.3369,,,225.87025067348503
+findoutnow-2026-12-23,Voting,vi_first,Region,East of England,region:east of england,Reform UK,REF,13.5879,,,290.417137061977
+findoutnow-2026-12-23,Voting,vi_first,Region,London,region:london,Reform UK,REF,13.9401,,,407.00233794487315
+findoutnow-2026-12-23,Voting,vi_first,Region,North East,region:north east,Reform UK,REF,15.004,,,124.62220580818774
+findoutnow-2026-12-23,Voting,vi_first,Region,North West,region:north west,Reform UK,REF,13.5172,,,342.69783944207416
+findoutnow-2026-12-23,Voting,vi_first,Region,Scotland,region:scotland,Reform UK,REF,9.9099,,,256.4159453867024
+findoutnow-2026-12-23,Voting,vi_first,Region,South East,region:south east,Reform UK,REF,13.84,,,429.13392583785424
+findoutnow-2026-12-23,Voting,vi_first,Region,South West,region:south west,Reform UK,REF,15.1804,,,269.09457679873947
+findoutnow-2026-12-23,Voting,vi_first,Region,Wales,region:wales,Reform UK,REF,11.5863,,,145.17578435723374
+findoutnow-2026-12-23,Voting,vi_first,Region,West Midlands,region:west midlands,Reform UK,REF,19.642,,,273.62184485319636
+findoutnow-2026-12-23,Voting,vi_first,Region,Yorkshire and the Humber,region:yorkshire and the humber,Reform UK,REF,14.0573,,,252.94815183567613
+findoutnow-2026-12-23,Voting,vi_first,GE 2024,Conservative,ge2024:CON,Reform UK,REF,17.8336,,,432.06068235727696
+findoutnow-2026-12-23,Voting,vi_first,GE 2024,Labour,ge2024:LAB,Reform UK,REF,4.1037,,,617.8243871460578
+findoutnow-2026-12-23,Voting,vi_first,GE 2024,Liberal Democrats,ge2024:LD,Reform UK,REF,3.1799,,,226.1907532927948
+findoutnow-2026-12-23,Voting,vi_first,GE 2024,Reform UK,ge2024:REF,Reform UK,REF,65.827,,,265.34769089608284
+findoutnow-2026-12-23,Voting,vi_first,GE 2024,Green Party,ge2024:GRN,Reform UK,REF,1.1137,,,125.34982260767217
+findoutnow-2026-12-23,Voting,vi_first,GE 2024,SNP,ge2024:SNP,Reform UK,REF,1.0293,,,47.14290696425907
+findoutnow-2026-12-23,Voting,vi_first,GE 2024,Plaid Cymru,ge2024:PC,Reform UK,REF,3.9587,,,12.783655341225352
+findoutnow-2026-12-23,Voting,vi_first,GE 2024,Other,ge2024:OTH,Reform UK,REF,6.2417,,,64.84444774903542
+findoutnow-2026-12-23,Voting,vi_first,GE 2024,Did not vote,ge2024:WNV,Reform UK,REF,10.8055,,,1225.455653645597
+findoutnow-2026-12-23,Voting,vi_first,Total,All,total,Green Party,GRN,7.05,,,3017.000000000003
+findoutnow-2026-12-23,Voting,vi_first,Gender,Male,sex:male,Green Party,GRN,6.2792,,,1467.6821658923238
+findoutnow-2026-12-23,Voting,vi_first,Gender,Female,sex:female,Green Party,GRN,7.7802,,,1549.3178341076782
+findoutnow-2026-12-23,Voting,vi_first,Age,18-29,age:18-29,Green Party,GRN,14.0096,,,558.9544028378021
+findoutnow-2026-12-23,Voting,vi_first,Age,30-39,age:30-39,Green Party,GRN,11.1485,,,523.5012722227
+findoutnow-2026-12-23,Voting,vi_first,Age,40-54,age:40-54,Green Party,GRN,5.9013,,,749.5041234403926
+findoutnow-2026-12-23,Voting,vi_first,Age,55-64,age:55-64,Green Party,GRN,3.9631,,,478.7986108707649
+findoutnow-2026-12-23,Voting,vi_first,Age,65-74,age:65-74,Green Party,GRN,0.9321,,,377.9764788866699
+findoutnow-2026-12-23,Voting,vi_first,Age,75+,age:75+,Green Party,GRN,2.8332,,,328.2651117416713
+findoutnow-2026-12-23,Voting,vi_first,Region,East Midlands,region:east midlands,Green Party,GRN,6.2302,,,225.87025067348503
+findoutnow-2026-12-23,Voting,vi_first,Region,East of England,region:east of england,Green Party,GRN,5.5462,,,290.417137061977
+findoutnow-2026-12-23,Voting,vi_first,Region,London,region:london,Green Party,GRN,12.8116,,,407.00233794487315
+findoutnow-2026-12-23,Voting,vi_first,Region,North East,region:north east,Green Party,GRN,6.5659,,,124.62220580818774
+findoutnow-2026-12-23,Voting,vi_first,Region,North West,region:north west,Green Party,GRN,6.5428,,,342.69783944207416
+findoutnow-2026-12-23,Voting,vi_first,Region,Scotland,region:scotland,Green Party,GRN,5.69,,,256.4159453867024
+findoutnow-2026-12-23,Voting,vi_first,Region,South East,region:south east,Green Party,GRN,7.9328,,,429.13392583785424
+findoutnow-2026-12-23,Voting,vi_first,Region,South West,region:south west,Green Party,GRN,5.6386,,,269.09457679873947
+findoutnow-2026-12-23,Voting,vi_first,Region,Wales,region:wales,Green Party,GRN,3.3453,,,145.17578435723374
+findoutnow-2026-12-23,Voting,vi_first,Region,West Midlands,region:west midlands,Green Party,GRN,7.4737,,,273.62184485319636
+findoutnow-2026-12-23,Voting,vi_first,Region,Yorkshire and the Humber,region:yorkshire and the humber,Green Party,GRN,4.2143,,,252.94815183567613
+findoutnow-2026-12-23,Voting,vi_first,GE 2024,Conservative,ge2024:CON,Green Party,GRN,0.7889,,,432.06068235727696
+findoutnow-2026-12-23,Voting,vi_first,GE 2024,Labour,ge2024:LAB,Green Party,GRN,8.6494,,,617.8243871460578
+findoutnow-2026-12-23,Voting,vi_first,GE 2024,Liberal Democrats,ge2024:LD,Green Party,GRN,5.7534,,,226.1907532927948
+findoutnow-2026-12-23,Voting,vi_first,GE 2024,Reform UK,ge2024:REF,Green Party,GRN,1.1977,,,265.34769089608284
+findoutnow-2026-12-23,Voting,vi_first,GE 2024,Green Party,ge2024:GRN,Green Party,GRN,53.2549,,,125.34982260767217
+findoutnow-2026-12-23,Voting,vi_first,GE 2024,SNP,ge2024:SNP,Green Party,GRN,6.598,,,47.14290696425907
+findoutnow-2026-12-23,Voting,vi_first,GE 2024,Plaid Cymru,ge2024:PC,Green Party,GRN,8.2977,,,12.783655341225352
+findoutnow-2026-12-23,Voting,vi_first,GE 2024,Other,ge2024:OTH,Green Party,GRN,11.8953,,,64.84444774903542
+findoutnow-2026-12-23,Voting,vi_first,GE 2024,Did not vote,ge2024:WNV,Green Party,GRN,4.9795,,,1225.455653645597
+findoutnow-2026-12-23,Voting,vi_first,Total,All,total,Scottish National Party (SNP),SNP,1.8751,,,3017.000000000003
+findoutnow-2026-12-23,Voting,vi_first,Gender,Male,sex:male,Scottish National Party (SNP),SNP,1.7735,,,1467.6821658923238
+findoutnow-2026-12-23,Voting,vi_first,Gender,Female,sex:female,Scottish National Party (SNP),SNP,1.9714,,,1549.3178341076782
+findoutnow-2026-12-23,Voting,vi_first,Age,18-29,age:18-29,Scottish National Party (SNP),SNP,1.8657,,,558.9544028378021
+findoutnow-2026-12-23,Voting,vi_first,Age,30-39,age:30-39,Scottish National Party (SNP),SNP,1.8677,,,523.5012722227
+findoutnow-2026-12-23,Voting,vi_first,Age,40-54,age:40-54,Scottish National Party (SNP),SNP,1.7439,,,749.5041234403926
+findoutnow-2026-12-23,Voting,vi_first,Age,55-64,age:55-64,Scottish National Party (SNP),SNP,2.6643,,,478.7986108707649
+findoutnow-2026-12-23,Voting,vi_first,Age,65-74,age:65-74,Scottish National Party (SNP),SNP,1.2751,,,377.9764788866699
+findoutnow-2026-12-23,Voting,vi_first,Age,75+,age:75+,Scottish National Party (SNP),SNP,1.7426,,,328.2651117416713
+findoutnow-2026-12-23,Voting,vi_first,Region,East Midlands,region:east midlands,Scottish National Party (SNP),SNP,0.0,,,225.87025067348503
+findoutnow-2026-12-23,Voting,vi_first,Region,East of England,region:east of england,Scottish National Party (SNP),SNP,0.3454,,,290.417137061977
+findoutnow-2026-12-23,Voting,vi_first,Region,London,region:london,Scottish National Party (SNP),SNP,0.0,,,407.00233794487315
+findoutnow-2026-12-23,Voting,vi_first,Region,North East,region:north east,Scottish National Party (SNP),SNP,0.0,,,124.62220580818774
+findoutnow-2026-12-23,Voting,vi_first,Region,North West,region:north west,Scottish National Party (SNP),SNP,0.0,,,342.69783944207416
+findoutnow-2026-12-23,Voting,vi_first,Region,Scotland,region:scotland,Scottish National Party (SNP),SNP,20.0672,,,256.4159453867024
+findoutnow-2026-12-23,Voting,vi_first,Region,South East,region:south east,Scottish National Party (SNP),SNP,0.0,,,429.13392583785424
+findoutnow-2026-12-23,Voting,vi_first,Region,South West,region:south west,Scottish National Party (SNP),SNP,0.3146,,,269.09457679873947
+findoutnow-2026-12-23,Voting,vi_first,Region,Wales,region:wales,Scottish National Party (SNP),SNP,0.0,,,145.17578435723374
+findoutnow-2026-12-23,Voting,vi_first,Region,West Midlands,region:west midlands,Scottish National Party (SNP),SNP,0.0,,,273.62184485319636
+findoutnow-2026-12-23,Voting,vi_first,Region,Yorkshire and the Humber,region:yorkshire and the humber,Scottish National Party (SNP),SNP,1.2918,,,252.94815183567613
+findoutnow-2026-12-23,Voting,vi_first,GE 2024,Conservative,ge2024:CON,Scottish National Party (SNP),SNP,0.0,,,432.06068235727696
+findoutnow-2026-12-23,Voting,vi_first,GE 2024,Labour,ge2024:LAB,Scottish National Party (SNP),SNP,0.8401,,,617.8243871460578
+findoutnow-2026-12-23,Voting,vi_first,GE 2024,Liberal Democrats,ge2024:LD,Scottish National Party (SNP),SNP,0.8963,,,226.1907532927948
+findoutnow-2026-12-23,Voting,vi_first,GE 2024,Reform UK,ge2024:REF,Scottish National Party (SNP),SNP,0.0,,,265.34769089608284
+findoutnow-2026-12-23,Voting,vi_first,GE 2024,Green Party,ge2024:GRN,Scottish National Party (SNP),SNP,0.0,,,125.34982260767217
+findoutnow-2026-12-23,Voting,vi_first,GE 2024,SNP,ge2024:SNP,Scottish National Party (SNP),SNP,59.5051,,,47.14290696425907
+findoutnow-2026-12-23,Voting,vi_first,GE 2024,Plaid Cymru,ge2024:PC,Scottish National Party (SNP),SNP,0.0,,,12.783655341225352
+findoutnow-2026-12-23,Voting,vi_first,GE 2024,Other,ge2024:OTH,Scottish National Party (SNP),SNP,0.0,,,64.84444774903542
+findoutnow-2026-12-23,Voting,vi_first,GE 2024,Did not vote,ge2024:WNV,Scottish National Party (SNP),SNP,1.7384,,,1225.455653645597
+findoutnow-2026-12-23,Voting,vi_first,Total,All,total,Plaid Cymru,PC,1.2498,,,3017.000000000003
+findoutnow-2026-12-23,Voting,vi_first,Gender,Male,sex:male,Plaid Cymru,PC,1.6834,,,1467.6821658923238
+findoutnow-2026-12-23,Voting,vi_first,Gender,Female,sex:female,Plaid Cymru,PC,0.839,,,1549.3178341076782
+findoutnow-2026-12-23,Voting,vi_first,Age,18-29,age:18-29,Plaid Cymru,PC,1.4954,,,558.9544028378021
+findoutnow-2026-12-23,Voting,vi_first,Age,30-39,age:30-39,Plaid Cymru,PC,1.4454,,,523.5012722227
+findoutnow-2026-12-23,Voting,vi_first,Age,40-54,age:40-54,Plaid Cymru,PC,0.9814,,,749.5041234403926
+findoutnow-2026-12-23,Voting,vi_first,Age,55-64,age:55-64,Plaid Cymru,PC,1.3533,,,478.7986108707649
+findoutnow-2026-12-23,Voting,vi_first,Age,65-74,age:65-74,Plaid Cymru,PC,1.7417,,,377.9764788866699
+findoutnow-2026-12-23,Voting,vi_first,Age,75+,age:75+,Plaid Cymru,PC,0.4153,,,328.2651117416713
+findoutnow-2026-12-23,Voting,vi_first,Region,East Midlands,region:east midlands,Plaid Cymru,PC,0.0,,,225.87025067348503
+findoutnow-2026-12-23,Voting,vi_first,Region,East of England,region:east of england,Plaid Cymru,PC,0.0,,,290.417137061977
+findoutnow-2026-12-23,Voting,vi_first,Region,London,region:london,Plaid Cymru,PC,0.0,,,407.00233794487315
+findoutnow-2026-12-23,Voting,vi_first,Region,North East,region:north east,Plaid Cymru,PC,0.0,,,124.62220580818774
+findoutnow-2026-12-23,Voting,vi_first,Region,North West,region:north west,Plaid Cymru,PC,0.0,,,342.69783944207416
+findoutnow-2026-12-23,Voting,vi_first,Region,Scotland,region:scotland,Plaid Cymru,PC,0.0,,,256.4159453867024
+findoutnow-2026-12-23,Voting,vi_first,Region,South East,region:south east,Plaid Cymru,PC,0.2322,,,429.13392583785424
+findoutnow-2026-12-23,Voting,vi_first,Region,South West,region:south west,Plaid Cymru,PC,0.0,,,269.09457679873947
+findoutnow-2026-12-23,Voting,vi_first,Region,Wales,region:wales,Plaid Cymru,PC,24.3246,,,145.17578435723374
+findoutnow-2026-12-23,Voting,vi_first,Region,West Midlands,region:west midlands,Plaid Cymru,PC,0.5104,,,273.62184485319636
+findoutnow-2026-12-23,Voting,vi_first,Region,Yorkshire and the Humber,region:yorkshire and the humber,Plaid Cymru,PC,0.0,,,252.94815183567613
+findoutnow-2026-12-23,Voting,vi_first,GE 2024,Conservative,ge2024:CON,Plaid Cymru,PC,0.5539,,,432.06068235727696
+findoutnow-2026-12-23,Voting,vi_first,GE 2024,Labour,ge2024:LAB,Plaid Cymru,PC,2.1903,,,617.8243871460578
+findoutnow-2026-12-23,Voting,vi_first,GE 2024,Liberal Democrats,ge2024:LD,Plaid Cymru,PC,0.0,,,226.1907532927948
+findoutnow-2026-12-23,Voting,vi_first,GE 2024,Reform UK,ge2024:REF,Plaid Cymru,PC,0.987,,,265.34769089608284
+findoutnow-2026-12-23,Voting,vi_first,GE 2024,Green Party,ge2024:GRN,Plaid Cymru,PC,2.6245,,,125.34982260767217
+findoutnow-2026-12-23,Voting,vi_first,GE 2024,SNP,ge2024:SNP,Plaid Cymru,PC,0.0,,,47.14290696425907
+findoutnow-2026-12-23,Voting,vi_first,GE 2024,Plaid Cymru,ge2024:PC,Plaid Cymru,PC,65.8298,,,12.783655341225352
+findoutnow-2026-12-23,Voting,vi_first,GE 2024,Other,ge2024:OTH,Plaid Cymru,PC,1.4396,,,64.84444774903542
+findoutnow-2026-12-23,Voting,vi_first,GE 2024,Did not vote,ge2024:WNV,Plaid Cymru,PC,0.5323,,,1225.455653645597
+findoutnow-2026-12-23,Voting,vi_first,Total,All,total,Other,OTH,5.9522,,,3017.000000000003
+findoutnow-2026-12-23,Voting,vi_first,Gender,Male,sex:male,Other,OTH,7.457,,,1467.6821658923238
+findoutnow-2026-12-23,Voting,vi_first,Gender,Female,sex:female,Other,OTH,4.5267,,,1549.3178341076782
+findoutnow-2026-12-23,Voting,vi_first,Age,18-29,age:18-29,Other,OTH,7.1709,,,558.9544028378021
+findoutnow-2026-12-23,Voting,vi_first,Age,30-39,age:30-39,Other,OTH,5.4452,,,523.5012722227
+findoutnow-2026-12-23,Voting,vi_first,Age,40-54,age:40-54,Other,OTH,6.2938,,,749.5041234403926
+findoutnow-2026-12-23,Voting,vi_first,Age,55-64,age:55-64,Other,OTH,6.8085,,,478.7986108707649
+findoutnow-2026-12-23,Voting,vi_first,Age,65-74,age:65-74,Other,OTH,6.1171,,,377.9764788866699
+findoutnow-2026-12-23,Voting,vi_first,Age,75+,age:75+,Other,OTH,2.4666,,,328.2651117416713
+findoutnow-2026-12-23,Voting,vi_first,Region,East Midlands,region:east midlands,Other,OTH,6.0656,,,225.87025067348503
+findoutnow-2026-12-23,Voting,vi_first,Region,East of England,region:east of england,Other,OTH,6.6103,,,290.417137061977
+findoutnow-2026-12-23,Voting,vi_first,Region,London,region:london,Other,OTH,5.8822,,,407.00233794487315
+findoutnow-2026-12-23,Voting,vi_first,Region,North East,region:north east,Other,OTH,4.0513,,,124.62220580818774
+findoutnow-2026-12-23,Voting,vi_first,Region,North West,region:north west,Other,OTH,5.2367,,,342.69783944207416
+findoutnow-2026-12-23,Voting,vi_first,Region,Scotland,region:scotland,Other,OTH,6.3466,,,256.4159453867024
+findoutnow-2026-12-23,Voting,vi_first,Region,South East,region:south east,Other,OTH,3.0787,,,429.13392583785424
+findoutnow-2026-12-23,Voting,vi_first,Region,South West,region:south west,Other,OTH,4.2779,,,269.09457679873947
+findoutnow-2026-12-23,Voting,vi_first,Region,Wales,region:wales,Other,OTH,7.7482,,,145.17578435723374
+findoutnow-2026-12-23,Voting,vi_first,Region,West Midlands,region:west midlands,Other,OTH,7.9053,,,273.62184485319636
+findoutnow-2026-12-23,Voting,vi_first,Region,Yorkshire and the Humber,region:yorkshire and the humber,Other,OTH,10.2264,,,252.94815183567613
+findoutnow-2026-12-23,Voting,vi_first,GE 2024,Conservative,ge2024:CON,Other,OTH,2.9862,,,432.06068235727696
+findoutnow-2026-12-23,Voting,vi_first,GE 2024,Labour,ge2024:LAB,Other,OTH,2.3286,,,617.8243871460578
+findoutnow-2026-12-23,Voting,vi_first,GE 2024,Liberal Democrats,ge2024:LD,Other,OTH,2.5724,,,226.1907532927948
+findoutnow-2026-12-23,Voting,vi_first,GE 2024,Reform UK,ge2024:REF,Other,OTH,11.7824,,,265.34769089608284
+findoutnow-2026-12-23,Voting,vi_first,GE 2024,Green Party,ge2024:GRN,Other,OTH,3.0235,,,125.34982260767217
+findoutnow-2026-12-23,Voting,vi_first,GE 2024,SNP,ge2024:SNP,Other,OTH,2.5654,,,47.14290696425907
+findoutnow-2026-12-23,Voting,vi_first,GE 2024,Plaid Cymru,ge2024:PC,Other,OTH,0.0,,,12.783655341225352
+findoutnow-2026-12-23,Voting,vi_first,GE 2024,Other,ge2024:OTH,Other,OTH,17.3504,,,64.84444774903542
+findoutnow-2026-12-23,Voting,vi_first,GE 2024,Did not vote,ge2024:WNV,Other,OTH,8.075,,,1225.455653645597
+findoutnow-2026-12-23,Voting,vi_first,Total,All,total,Don't know,DK,35.6961,,,3017.000000000003
+findoutnow-2026-12-23,Voting,vi_first,Gender,Male,sex:male,Don't know,DK,27.1603,,,1467.6821658923238
+findoutnow-2026-12-23,Voting,vi_first,Gender,Female,sex:female,Don't know,DK,43.7822,,,1549.3178341076782
+findoutnow-2026-12-23,Voting,vi_first,Age,18-29,age:18-29,Don't know,DK,37.7455,,,558.9544028378021
+findoutnow-2026-12-23,Voting,vi_first,Age,30-39,age:30-39,Don't know,DK,38.4127,,,523.5012722227
+findoutnow-2026-12-23,Voting,vi_first,Age,40-54,age:40-54,Don't know,DK,41.4378,,,749.5041234403926
+findoutnow-2026-12-23,Voting,vi_first,Age,55-64,age:55-64,Don't know,DK,30.8845,,,478.7986108707649
+findoutnow-2026-12-23,Voting,vi_first,Age,65-74,age:65-74,Don't know,DK,31.3462,,,377.9764788866699
+findoutnow-2026-12-23,Voting,vi_first,Age,75+,age:75+,Don't know,DK,26.7915,,,328.2651117416713
+findoutnow-2026-12-23,Voting,vi_first,Region,East Midlands,region:east midlands,Don't know,DK,41.2276,,,225.87025067348503
+findoutnow-2026-12-23,Voting,vi_first,Region,East of England,region:east of england,Don't know,DK,39.9824,,,290.417137061977
+findoutnow-2026-12-23,Voting,vi_first,Region,London,region:london,Don't know,DK,25.7658,,,407.00233794487315
+findoutnow-2026-12-23,Voting,vi_first,Region,North East,region:north east,Don't know,DK,38.2126,,,124.62220580818774
+findoutnow-2026-12-23,Voting,vi_first,Region,North West,region:north west,Don't know,DK,39.6139,,,342.69783944207416
+findoutnow-2026-12-23,Voting,vi_first,Region,Scotland,region:scotland,Don't know,DK,38.0747,,,256.4159453867024
+findoutnow-2026-12-23,Voting,vi_first,Region,South East,region:south east,Don't know,DK,35.3453,,,429.13392583785424
+findoutnow-2026-12-23,Voting,vi_first,Region,South West,region:south west,Don't know,DK,40.493,,,269.09457679873947
+findoutnow-2026-12-23,Voting,vi_first,Region,Wales,region:wales,Don't know,DK,29.9508,,,145.17578435723374
+findoutnow-2026-12-23,Voting,vi_first,Region,West Midlands,region:west midlands,Don't know,DK,31.4852,,,273.62184485319636
+findoutnow-2026-12-23,Voting,vi_first,Region,Yorkshire and the Humber,region:yorkshire and the humber,Don't know,DK,36.1996,,,252.94815183567613
+findoutnow-2026-12-23,Voting,vi_first,GE 2024,Conservative,ge2024:CON,Don't know,DK,17.8615,,,432.06068235727696
+findoutnow-2026-12-23,Voting,vi_first,GE 2024,Labour,ge2024:LAB,Don't know,DK,21.5305,,,617.8243871460578
+findoutnow-2026-12-23,Voting,vi_first,GE 2024,Liberal Democrats,ge2024:LD,Don't know,DK,28.0772,,,226.1907532927948
+findoutnow-2026-12-23,Voting,vi_first,GE 2024,Reform UK,ge2024:REF,Don't know,DK,11.1048,,,265.34769089608284
+findoutnow-2026-12-23,Voting,vi_first,GE 2024,Green Party,ge2024:GRN,Don't know,DK,21.81,,,125.34982260767217
+findoutnow-2026-12-23,Voting,vi_first,GE 2024,SNP,ge2024:SNP,Don't know,DK,25.2026,,,47.14290696425907
+findoutnow-2026-12-23,Voting,vi_first,GE 2024,Plaid Cymru,ge2024:PC,Don't know,DK,12.0416,,,12.783655341225352
+findoutnow-2026-12-23,Voting,vi_first,GE 2024,Other,ge2024:OTH,Don't know,DK,45.5726,,,64.84444774903542
+findoutnow-2026-12-23,Voting,vi_first,GE 2024,Did not vote,ge2024:WNV,Don't know,DK,57.4051,,,1225.455653645597
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Total,All,total,Conservative,CON,3.8528,,,1076.9520073049498
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Gender,Male,sex:male,Conservative,CON,2.9244,,,398.6273224855783
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Gender,Female,sex:female,Conservative,CON,4.3984,,,678.3246848193698
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Age,18-29,age:18-29,Conservative,CON,0.8296,,,210.9803938039581
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Age,30-39,age:30-39,Conservative,CON,3.5086,,,201.09077619055313
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Age,40-54,age:40-54,Conservative,CON,3.8796,,,310.5778788721009
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Age,55-64,age:55-64,Conservative,CON,4.0129,,,147.87465911490727
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Age,65-74,age:65-74,Conservative,CON,6.4512,,,118.48121681967287
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Age,75+,age:75+,Conservative,CON,8.028,,,87.94708250375557
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,East Midlands,region:east midlands,Conservative,CON,7.4243,,,93.12083261841033
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,East of England,region:east of england,Conservative,CON,4.1581,,,116.11576108091742
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,London,region:london,Conservative,CON,5.6472,,,104.86754216397749
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,North East,region:north east,Conservative,CON,1.804,,,47.62142043226534
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,North West,region:north west,Conservative,CON,3.3166,,,135.75594417309364
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,Scotland,region:scotland,Conservative,CON,1.2784,,,97.6296040502381
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,South East,region:south east,Conservative,CON,1.7079,,,151.67853909401882
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,South West,region:south west,Conservative,CON,5.1308,,,108.9643765441164
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,Wales,region:wales,Conservative,CON,4.108,,,43.481265678270276
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,West Midlands,region:west midlands,Conservative,CON,7.3294,,,86.15046159071956
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,Yorkshire and the Humber,region:yorkshire and the humber,Conservative,CON,1.0239,,,91.56625987892002
+findoutnow-2026-12-23,Squeeze,vi_squeeze,GE 2024,Conservative,ge2024:CON,Conservative,CON,16.6282,,,77.17272833435844
+findoutnow-2026-12-23,Squeeze,vi_squeeze,GE 2024,Labour,ge2024:LAB,Conservative,CON,3.5915,,,133.0205496005891
+findoutnow-2026-12-23,Squeeze,vi_squeeze,GE 2024,Liberal Democrats,ge2024:LD,Conservative,CON,4.6192,,,63.508092901563245
+findoutnow-2026-12-23,Squeeze,vi_squeeze,GE 2024,Reform UK,ge2024:REF,Conservative,CON,9.1775,,,29.466213853042873
+findoutnow-2026-12-23,Squeeze,vi_squeeze,GE 2024,Green Party,ge2024:GRN,Conservative,CON,4.3209,,,27.338857422278814
+findoutnow-2026-12-23,Squeeze,vi_squeeze,GE 2024,SNP,ge2024:SNP,Conservative,CON,0.0,,,11.881221620276024
+findoutnow-2026-12-23,Squeeze,vi_squeeze,GE 2024,Plaid Cymru,ge2024:PC,Conservative,CON,0.0,,,1.5393528343761682
+findoutnow-2026-12-23,Squeeze,vi_squeeze,GE 2024,Other,ge2024:OTH,Conservative,CON,2.4019,,,29.551313757871544
+findoutnow-2026-12-23,Squeeze,vi_squeeze,GE 2024,Did not vote,ge2024:WNV,Conservative,CON,2.3248,,,703.4736769805921
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Total,All,total,Labour,LAB,6.6625,,,1076.9520073049498
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Gender,Male,sex:male,Labour,LAB,6.2889,,,398.6273224855783
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Gender,Female,sex:female,Labour,LAB,6.882,,,678.3246848193698
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Age,18-29,age:18-29,Labour,LAB,5.0988,,,210.9803938039581
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Age,30-39,age:30-39,Labour,LAB,8.1861,,,201.09077619055313
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Age,40-54,age:40-54,Labour,LAB,6.7549,,,310.5778788721009
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Age,55-64,age:55-64,Labour,LAB,5.4721,,,147.87465911490727
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Age,65-74,age:65-74,Labour,LAB,10.1203,,,118.48121681967287
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Age,75+,age:75+,Labour,LAB,3.9464,,,87.94708250375557
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,East Midlands,region:east midlands,Labour,LAB,3.0773,,,93.12083261841033
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,East of England,region:east of england,Labour,LAB,9.8549,,,116.11576108091742
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,London,region:london,Labour,LAB,11.4902,,,104.86754216397749
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,North East,region:north east,Labour,LAB,4.1004,,,47.62142043226534
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,North West,region:north west,Labour,LAB,8.9238,,,135.75594417309364
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,Scotland,region:scotland,Labour,LAB,5.2302,,,97.6296040502381
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,South East,region:south east,Labour,LAB,6.7592,,,151.67853909401882
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,South West,region:south west,Labour,LAB,6.9667,,,108.9643765441164
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,Wales,region:wales,Labour,LAB,2.146,,,43.481265678270276
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,West Midlands,region:west midlands,Labour,LAB,4.3168,,,86.15046159071956
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,Yorkshire and the Humber,region:yorkshire and the humber,Labour,LAB,4.0674,,,91.56625987892002
+findoutnow-2026-12-23,Squeeze,vi_squeeze,GE 2024,Conservative,ge2024:CON,Labour,LAB,10.3885,,,77.17272833435844
+findoutnow-2026-12-23,Squeeze,vi_squeeze,GE 2024,Labour,ge2024:LAB,Labour,LAB,15.0099,,,133.0205496005891
+findoutnow-2026-12-23,Squeeze,vi_squeeze,GE 2024,Liberal Democrats,ge2024:LD,Labour,LAB,3.7519,,,63.508092901563245
+findoutnow-2026-12-23,Squeeze,vi_squeeze,GE 2024,Reform UK,ge2024:REF,Labour,LAB,11.7504,,,29.466213853042873
+findoutnow-2026-12-23,Squeeze,vi_squeeze,GE 2024,Green Party,ge2024:GRN,Labour,LAB,8.5831,,,27.338857422278814
+findoutnow-2026-12-23,Squeeze,vi_squeeze,GE 2024,SNP,ge2024:SNP,Labour,LAB,0.0,,,11.881221620276024
+findoutnow-2026-12-23,Squeeze,vi_squeeze,GE 2024,Plaid Cymru,ge2024:PC,Labour,LAB,0.0,,,1.5393528343761682
+findoutnow-2026-12-23,Squeeze,vi_squeeze,GE 2024,Other,ge2024:OTH,Labour,LAB,12.7387,,,29.551313757871544
+findoutnow-2026-12-23,Squeeze,vi_squeeze,GE 2024,Did not vote,ge2024:WNV,Labour,LAB,4.5221,,,703.4736769805921
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Total,All,total,Liberal Democrats,LD,3.067,,,1076.9520073049498
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Gender,Male,sex:male,Liberal Democrats,LD,1.0326,,,398.6273224855783
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Gender,Female,sex:female,Liberal Democrats,LD,4.2626,,,678.3246848193698
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Age,18-29,age:18-29,Liberal Democrats,LD,1.8488,,,210.9803938039581
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Age,30-39,age:30-39,Liberal Democrats,LD,1.4269,,,201.09077619055313
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Age,40-54,age:40-54,Liberal Democrats,LD,2.4166,,,310.5778788721009
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Age,55-64,age:55-64,Liberal Democrats,LD,4.9491,,,147.87465911490727
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Age,65-74,age:65-74,Liberal Democrats,LD,3.9372,,,118.48121681967287
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Age,75+,age:75+,Liberal Democrats,LD,7.6996,,,87.94708250375557
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,East Midlands,region:east midlands,Liberal Democrats,LD,2.905,,,93.12083261841033
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,East of England,region:east of england,Liberal Democrats,LD,3.1677,,,116.11576108091742
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,London,region:london,Liberal Democrats,LD,3.3394,,,104.86754216397749
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,North East,region:north east,Liberal Democrats,LD,8.7089,,,47.62142043226534
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,North West,region:north west,Liberal Democrats,LD,2.0886,,,135.75594417309364
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,Scotland,region:scotland,Liberal Democrats,LD,0.8693,,,97.6296040502381
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,South East,region:south east,Liberal Democrats,LD,5.3656,,,151.67853909401882
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,South West,region:south west,Liberal Democrats,LD,1.5314,,,108.9643765441164
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,Wales,region:wales,Liberal Democrats,LD,4.1334,,,43.481265678270276
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,West Midlands,region:west midlands,Liberal Democrats,LD,0.9798,,,86.15046159071956
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,Yorkshire and the Humber,region:yorkshire and the humber,Liberal Democrats,LD,3.1288,,,91.56625987892002
+findoutnow-2026-12-23,Squeeze,vi_squeeze,GE 2024,Conservative,ge2024:CON,Liberal Democrats,LD,3.755,,,77.17272833435844
+findoutnow-2026-12-23,Squeeze,vi_squeeze,GE 2024,Labour,ge2024:LAB,Liberal Democrats,LD,4.1902,,,133.0205496005891
+findoutnow-2026-12-23,Squeeze,vi_squeeze,GE 2024,Liberal Democrats,ge2024:LD,Liberal Democrats,LD,25.12,,,63.508092901563245
+findoutnow-2026-12-23,Squeeze,vi_squeeze,GE 2024,Reform UK,ge2024:REF,Liberal Democrats,LD,0.0,,,29.466213853042873
+findoutnow-2026-12-23,Squeeze,vi_squeeze,GE 2024,Green Party,ge2024:GRN,Liberal Democrats,LD,7.4992,,,27.338857422278814
+findoutnow-2026-12-23,Squeeze,vi_squeeze,GE 2024,SNP,ge2024:SNP,Liberal Democrats,LD,0.0,,,11.881221620276024
+findoutnow-2026-12-23,Squeeze,vi_squeeze,GE 2024,Plaid Cymru,ge2024:PC,Liberal Democrats,LD,0.0,,,1.5393528343761682
+findoutnow-2026-12-23,Squeeze,vi_squeeze,GE 2024,Other,ge2024:OTH,Liberal Democrats,LD,2.3563,,,29.551313757871544
+findoutnow-2026-12-23,Squeeze,vi_squeeze,GE 2024,Did not vote,ge2024:WNV,Liberal Democrats,LD,0.8328,,,703.4736769805921
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Total,All,total,Reform UK,REF,3.0418,,,1076.9520073049498
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Gender,Male,sex:male,Reform UK,REF,3.2189,,,398.6273224855783
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Gender,Female,sex:female,Reform UK,REF,2.9377,,,678.3246848193698
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Age,18-29,age:18-29,Reform UK,REF,0.0,,,210.9803938039581
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Age,30-39,age:30-39,Reform UK,REF,2.9552,,,201.09077619055313
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Age,40-54,age:40-54,Reform UK,REF,3.1758,,,310.5778788721009
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Age,55-64,age:55-64,Reform UK,REF,5.738,,,147.87465911490727
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Age,65-74,age:65-74,Reform UK,REF,6.6217,,,118.48121681967287
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Age,75+,age:75+,Reform UK,REF,0.7075,,,87.94708250375557
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,East Midlands,region:east midlands,Reform UK,REF,4.7456,,,93.12083261841033
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,East of England,region:east of england,Reform UK,REF,0.7091,,,116.11576108091742
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,London,region:london,Reform UK,REF,2.7415,,,104.86754216397749
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,North East,region:north east,Reform UK,REF,3.9531,,,47.62142043226534
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,North West,region:north west,Reform UK,REF,3.5435,,,135.75594417309364
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,Scotland,region:scotland,Reform UK,REF,2.0564,,,97.6296040502381
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,South East,region:south east,Reform UK,REF,1.8393,,,151.67853909401882
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,South West,region:south west,Reform UK,REF,6.0073,,,108.9643765441164
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,Wales,region:wales,Reform UK,REF,0.0,,,43.481265678270276
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,West Midlands,region:west midlands,Reform UK,REF,0.9073,,,86.15046159071956
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,Yorkshire and the Humber,region:yorkshire and the humber,Reform UK,REF,6.3594,,,91.56625987892002
+findoutnow-2026-12-23,Squeeze,vi_squeeze,GE 2024,Conservative,ge2024:CON,Reform UK,REF,0.9678,,,77.17272833435844
+findoutnow-2026-12-23,Squeeze,vi_squeeze,GE 2024,Labour,ge2024:LAB,Reform UK,REF,0.6932,,,133.0205496005891
+findoutnow-2026-12-23,Squeeze,vi_squeeze,GE 2024,Liberal Democrats,ge2024:LD,Reform UK,REF,1.3598,,,63.508092901563245
+findoutnow-2026-12-23,Squeeze,vi_squeeze,GE 2024,Reform UK,ge2024:REF,Reform UK,REF,17.1441,,,29.466213853042873
+findoutnow-2026-12-23,Squeeze,vi_squeeze,GE 2024,Green Party,ge2024:GRN,Reform UK,REF,0.0,,,27.338857422278814
+findoutnow-2026-12-23,Squeeze,vi_squeeze,GE 2024,SNP,ge2024:SNP,Reform UK,REF,0.0,,,11.881221620276024
+findoutnow-2026-12-23,Squeeze,vi_squeeze,GE 2024,Plaid Cymru,ge2024:PC,Reform UK,REF,0.0,,,1.5393528343761682
+findoutnow-2026-12-23,Squeeze,vi_squeeze,GE 2024,Other,ge2024:OTH,Reform UK,REF,8.0683,,,29.551313757871544
+findoutnow-2026-12-23,Squeeze,vi_squeeze,GE 2024,Did not vote,ge2024:WNV,Reform UK,REF,3.2397,,,703.4736769805921
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Total,All,total,Green Party,GRN,2.179,,,1076.9520073049498
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Gender,Male,sex:male,Green Party,GRN,1.7203,,,398.6273224855783
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Gender,Female,sex:female,Green Party,GRN,2.4485,,,678.3246848193698
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Age,18-29,age:18-29,Green Party,GRN,4.0303,,,210.9803938039581
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Age,30-39,age:30-39,Green Party,GRN,2.9035,,,201.09077619055313
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Age,40-54,age:40-54,Green Party,GRN,1.4166,,,310.5778788721009
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Age,55-64,age:55-64,Green Party,GRN,1.3498,,,147.87465911490727
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Age,65-74,age:65-74,Green Party,GRN,1.083,,,118.48121681967287
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Age,75+,age:75+,Green Party,GRN,1.6441,,,87.94708250375557
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,East Midlands,region:east midlands,Green Party,GRN,1.1786,,,93.12083261841033
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,East of England,region:east of england,Green Party,GRN,0.0,,,116.11576108091742
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,London,region:london,Green Party,GRN,5.6147,,,104.86754216397749
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,North East,region:north east,Green Party,GRN,0.0,,,47.62142043226534
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,North West,region:north west,Green Party,GRN,1.8236,,,135.75594417309364
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,Scotland,region:scotland,Green Party,GRN,0.0,,,97.6296040502381
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,South East,region:south east,Green Party,GRN,6.0956,,,151.67853909401882
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,South West,region:south west,Green Party,GRN,1.2179,,,108.9643765441164
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,Wales,region:wales,Green Party,GRN,0.0,,,43.481265678270276
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,West Midlands,region:west midlands,Green Party,GRN,1.9486,,,86.15046159071956
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,Yorkshire and the Humber,region:yorkshire and the humber,Green Party,GRN,1.9155,,,91.56625987892002
+findoutnow-2026-12-23,Squeeze,vi_squeeze,GE 2024,Conservative,ge2024:CON,Green Party,GRN,1.0701,,,77.17272833435844
+findoutnow-2026-12-23,Squeeze,vi_squeeze,GE 2024,Labour,ge2024:LAB,Green Party,GRN,2.3058,,,133.0205496005891
+findoutnow-2026-12-23,Squeeze,vi_squeeze,GE 2024,Liberal Democrats,ge2024:LD,Green Party,GRN,3.3124,,,63.508092901563245
+findoutnow-2026-12-23,Squeeze,vi_squeeze,GE 2024,Reform UK,ge2024:REF,Green Party,GRN,4.0237,,,29.466213853042873
+findoutnow-2026-12-23,Squeeze,vi_squeeze,GE 2024,Green Party,ge2024:GRN,Green Party,GRN,24.795,,,27.338857422278814
+findoutnow-2026-12-23,Squeeze,vi_squeeze,GE 2024,SNP,ge2024:SNP,Green Party,GRN,0.0,,,11.881221620276024
+findoutnow-2026-12-23,Squeeze,vi_squeeze,GE 2024,Plaid Cymru,ge2024:PC,Green Party,GRN,0.0,,,1.5393528343761682
+findoutnow-2026-12-23,Squeeze,vi_squeeze,GE 2024,Other,ge2024:OTH,Green Party,GRN,0.0,,,29.551313757871544
+findoutnow-2026-12-23,Squeeze,vi_squeeze,GE 2024,Did not vote,ge2024:WNV,Green Party,GRN,1.3512,,,703.4736769805921
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Total,All,total,Scottish National Party (SNP),SNP,0.8336,,,1076.9520073049498
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Gender,Male,sex:male,Scottish National Party (SNP),SNP,0.6621,,,398.6273224855783
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Gender,Female,sex:female,Scottish National Party (SNP),SNP,0.9344,,,678.3246848193698
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Age,18-29,age:18-29,Scottish National Party (SNP),SNP,0.0,,,210.9803938039581
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Age,30-39,age:30-39,Scottish National Party (SNP),SNP,0.0,,,201.09077619055313
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Age,40-54,age:40-54,Scottish National Party (SNP),SNP,1.8299,,,310.5778788721009
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Age,55-64,age:55-64,Scottish National Party (SNP),SNP,0.0,,,147.87465911490727
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Age,65-74,age:65-74,Scottish National Party (SNP),SNP,2.7803,,,118.48121681967287
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Age,75+,age:75+,Scottish National Party (SNP),SNP,0.0,,,87.94708250375557
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,East Midlands,region:east midlands,Scottish National Party (SNP),SNP,0.9704,,,93.12083261841033
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,East of England,region:east of england,Scottish National Party (SNP),SNP,0.0,,,116.11576108091742
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,London,region:london,Scottish National Party (SNP),SNP,0.0,,,104.86754216397749
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,North East,region:north east,Scottish National Party (SNP),SNP,0.0,,,47.62142043226534
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,North West,region:north west,Scottish National Party (SNP),SNP,0.0,,,135.75594417309364
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,Scotland,region:scotland,Scottish National Party (SNP),SNP,7.3095,,,97.6296040502381
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,South East,region:south east,Scottish National Party (SNP),SNP,0.0,,,151.67853909401882
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,South West,region:south west,Scottish National Party (SNP),SNP,0.0,,,108.9643765441164
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,Wales,region:wales,Scottish National Party (SNP),SNP,0.0,,,43.481265678270276
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,West Midlands,region:west midlands,Scottish National Party (SNP),SNP,0.0,,,86.15046159071956
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,Yorkshire and the Humber,region:yorkshire and the humber,Scottish National Party (SNP),SNP,1.0239,,,91.56625987892002
+findoutnow-2026-12-23,Squeeze,vi_squeeze,GE 2024,Conservative,ge2024:CON,Scottish National Party (SNP),SNP,0.0,,,77.17272833435844
+findoutnow-2026-12-23,Squeeze,vi_squeeze,GE 2024,Labour,ge2024:LAB,Scottish National Party (SNP),SNP,2.026,,,133.0205496005891
+findoutnow-2026-12-23,Squeeze,vi_squeeze,GE 2024,Liberal Democrats,ge2024:LD,Scottish National Party (SNP),SNP,0.0,,,63.508092901563245
+findoutnow-2026-12-23,Squeeze,vi_squeeze,GE 2024,Reform UK,ge2024:REF,Scottish National Party (SNP),SNP,0.0,,,29.466213853042873
+findoutnow-2026-12-23,Squeeze,vi_squeeze,GE 2024,Green Party,ge2024:GRN,Scottish National Party (SNP),SNP,0.0,,,27.338857422278814
+findoutnow-2026-12-23,Squeeze,vi_squeeze,GE 2024,SNP,ge2024:SNP,Scottish National Party (SNP),SNP,16.3711,,,11.881221620276024
+findoutnow-2026-12-23,Squeeze,vi_squeeze,GE 2024,Plaid Cymru,ge2024:PC,Scottish National Party (SNP),SNP,0.0,,,1.5393528343761682
+findoutnow-2026-12-23,Squeeze,vi_squeeze,GE 2024,Other,ge2024:OTH,Scottish National Party (SNP),SNP,0.0,,,29.551313757871544
+findoutnow-2026-12-23,Squeeze,vi_squeeze,GE 2024,Did not vote,ge2024:WNV,Scottish National Party (SNP),SNP,0.6166,,,703.4736769805921
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Total,All,total,Plaid Cymru,PC,0.3908,,,1076.9520073049498
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Gender,Male,sex:male,Plaid Cymru,PC,0.5471,,,398.6273224855783
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Gender,Female,sex:female,Plaid Cymru,PC,0.299,,,678.3246848193698
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Age,18-29,age:18-29,Plaid Cymru,PC,0.0,,,210.9803938039581
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Age,30-39,age:30-39,Plaid Cymru,PC,0.3869,,,201.09077619055313
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Age,40-54,age:40-54,Plaid Cymru,PC,0.8378,,,310.5778788721009
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Age,55-64,age:55-64,Plaid Cymru,PC,0.5606,,,147.87465911490727
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Age,65-74,age:65-74,Plaid Cymru,PC,0.0,,,118.48121681967287
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Age,75+,age:75+,Plaid Cymru,PC,0.0,,,87.94708250375557
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,East Midlands,region:east midlands,Plaid Cymru,PC,0.0,,,93.12083261841033
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,East of England,region:east of england,Plaid Cymru,PC,0.6701,,,116.11576108091742
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,London,region:london,Plaid Cymru,PC,0.0,,,104.86754216397749
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,North East,region:north east,Plaid Cymru,PC,2.8388,,,47.62142043226534
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,North West,region:north west,Plaid Cymru,PC,0.0,,,135.75594417309364
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,Scotland,region:scotland,Plaid Cymru,PC,0.0,,,97.6296040502381
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,South East,region:south east,Plaid Cymru,PC,0.8243,,,151.67853909401882
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,South West,region:south west,Plaid Cymru,PC,0.0,,,108.9643765441164
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,Wales,region:wales,Plaid Cymru,PC,1.9064,,,43.481265678270276
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,West Midlands,region:west midlands,Plaid Cymru,PC,0.0,,,86.15046159071956
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,Yorkshire and the Humber,region:yorkshire and the humber,Plaid Cymru,PC,0.0,,,91.56625987892002
+findoutnow-2026-12-23,Squeeze,vi_squeeze,GE 2024,Conservative,ge2024:CON,Plaid Cymru,PC,0.0,,,77.17272833435844
+findoutnow-2026-12-23,Squeeze,vi_squeeze,GE 2024,Labour,ge2024:LAB,Plaid Cymru,PC,0.0,,,133.0205496005891
+findoutnow-2026-12-23,Squeeze,vi_squeeze,GE 2024,Liberal Democrats,ge2024:LD,Plaid Cymru,PC,0.0,,,63.508092901563245
+findoutnow-2026-12-23,Squeeze,vi_squeeze,GE 2024,Reform UK,ge2024:REF,Plaid Cymru,PC,0.0,,,29.466213853042873
+findoutnow-2026-12-23,Squeeze,vi_squeeze,GE 2024,Green Party,ge2024:GRN,Plaid Cymru,PC,4.5731,,,27.338857422278814
+findoutnow-2026-12-23,Squeeze,vi_squeeze,GE 2024,SNP,ge2024:SNP,Plaid Cymru,PC,11.3782,,,11.881221620276024
+findoutnow-2026-12-23,Squeeze,vi_squeeze,GE 2024,Plaid Cymru,ge2024:PC,Plaid Cymru,PC,53.8499,,,1.5393528343761682
+findoutnow-2026-12-23,Squeeze,vi_squeeze,GE 2024,Other,ge2024:OTH,Plaid Cymru,PC,0.0,,,29.551313757871544
+findoutnow-2026-12-23,Squeeze,vi_squeeze,GE 2024,Did not vote,ge2024:WNV,Plaid Cymru,PC,0.1106,,,703.4736769805921
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Total,All,total,Other,OTH,2.2992,,,1076.9520073049498
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Gender,Male,sex:male,Other,OTH,2.2943,,,398.6273224855783
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Gender,Female,sex:female,Other,OTH,2.302,,,678.3246848193698
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Age,18-29,age:18-29,Other,OTH,0.0,,,210.9803938039581
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Age,30-39,age:30-39,Other,OTH,2.7813,,,201.09077619055313
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Age,40-54,age:40-54,Other,OTH,3.7361,,,310.5778788721009
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Age,55-64,age:55-64,Other,OTH,1.4308,,,147.87465911490727
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Age,65-74,age:65-74,Other,OTH,2.4949,,,118.48121681967287
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Age,75+,age:75+,Other,OTH,2.8342,,,87.94708250375557
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,East Midlands,region:east midlands,Other,OTH,3.6512,,,93.12083261841033
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,East of England,region:east of england,Other,OTH,2.0251,,,116.11576108091742
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,London,region:london,Other,OTH,0.7157,,,104.86754216397749
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,North East,region:north east,Other,OTH,4.6211,,,47.62142043226534
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,North West,region:north west,Other,OTH,0.751,,,135.75594417309364
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,Scotland,region:scotland,Other,OTH,1.102,,,97.6296040502381
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,South East,region:south east,Other,OTH,1.3357,,,151.67853909401882
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,South West,region:south west,Other,OTH,1.4632,,,108.9643765441164
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,Wales,region:wales,Other,OTH,8.0314,,,43.481265678270276
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,West Midlands,region:west midlands,Other,OTH,2.9948,,,86.15046159071956
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,Yorkshire and the Humber,region:yorkshire and the humber,Other,OTH,4.6637,,,91.56625987892002
+findoutnow-2026-12-23,Squeeze,vi_squeeze,GE 2024,Conservative,ge2024:CON,Other,OTH,4.1044,,,77.17272833435844
+findoutnow-2026-12-23,Squeeze,vi_squeeze,GE 2024,Labour,ge2024:LAB,Other,OTH,1.405,,,133.0205496005891
+findoutnow-2026-12-23,Squeeze,vi_squeeze,GE 2024,Liberal Democrats,ge2024:LD,Other,OTH,1.532,,,63.508092901563245
+findoutnow-2026-12-23,Squeeze,vi_squeeze,GE 2024,Reform UK,ge2024:REF,Other,OTH,5.4959,,,29.466213853042873
+findoutnow-2026-12-23,Squeeze,vi_squeeze,GE 2024,Green Party,ge2024:GRN,Other,OTH,0.0,,,27.338857422278814
+findoutnow-2026-12-23,Squeeze,vi_squeeze,GE 2024,SNP,ge2024:SNP,Other,OTH,0.0,,,11.881221620276024
+findoutnow-2026-12-23,Squeeze,vi_squeeze,GE 2024,Plaid Cymru,ge2024:PC,Other,OTH,0.0,,,1.5393528343761682
+findoutnow-2026-12-23,Squeeze,vi_squeeze,GE 2024,Other,ge2024:OTH,Other,OTH,5.3436,,,29.551313757871544
+findoutnow-2026-12-23,Squeeze,vi_squeeze,GE 2024,Did not vote,ge2024:WNV,Other,OTH,2.2109,,,703.4736769805921
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Total,All,total,Don't know,DK,77.6734,,,1076.9520073049498
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Gender,Male,sex:male,Don't know,DK,81.3115,,,398.6273224855783
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Gender,Female,sex:female,Don't know,DK,75.5353,,,678.3246848193698
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Age,18-29,age:18-29,Don't know,DK,88.1926,,,210.9803938039581
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Age,30-39,age:30-39,Don't know,DK,77.8514,,,201.09077619055313
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Age,40-54,age:40-54,Don't know,DK,75.9527,,,310.5778788721009
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Age,55-64,age:55-64,Don't know,DK,76.4866,,,147.87465911490727
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Age,65-74,age:65-74,Don't know,DK,66.5113,,,118.48121681967287
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Age,75+,age:75+,Don't know,DK,75.1403,,,87.94708250375557
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,East Midlands,region:east midlands,Don't know,DK,76.0477,,,93.12083261841033
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,East of England,region:east of england,Don't know,DK,79.415,,,116.11576108091742
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,London,region:london,Don't know,DK,70.4514,,,104.86754216397749
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,North East,region:north east,Don't know,DK,73.9737,,,47.62142043226534
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,North West,region:north west,Don't know,DK,79.5529,,,135.75594417309364
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,Scotland,region:scotland,Don't know,DK,82.1542,,,97.6296040502381
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,South East,region:south east,Don't know,DK,76.0724,,,151.67853909401882
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,South West,region:south west,Don't know,DK,77.6827,,,108.9643765441164
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,Wales,region:wales,Don't know,DK,79.6748,,,43.481265678270276
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,West Midlands,region:west midlands,Don't know,DK,81.5233,,,86.15046159071956
+findoutnow-2026-12-23,Squeeze,vi_squeeze,Region,Yorkshire and the Humber,region:yorkshire and the humber,Don't know,DK,77.8175,,,91.56625987892002
+findoutnow-2026-12-23,Squeeze,vi_squeeze,GE 2024,Conservative,ge2024:CON,Don't know,DK,63.0861,,,77.17272833435844
+findoutnow-2026-12-23,Squeeze,vi_squeeze,GE 2024,Labour,ge2024:LAB,Don't know,DK,70.7784,,,133.0205496005891
+findoutnow-2026-12-23,Squeeze,vi_squeeze,GE 2024,Liberal Democrats,ge2024:LD,Don't know,DK,60.3047,,,63.508092901563245
+findoutnow-2026-12-23,Squeeze,vi_squeeze,GE 2024,Reform UK,ge2024:REF,Don't know,DK,52.4083,,,29.466213853042873
+findoutnow-2026-12-23,Squeeze,vi_squeeze,GE 2024,Green Party,ge2024:GRN,Don't know,DK,50.2287,,,27.338857422278814
+findoutnow-2026-12-23,Squeeze,vi_squeeze,GE 2024,SNP,ge2024:SNP,Don't know,DK,72.2507,,,11.881221620276024
+findoutnow-2026-12-23,Squeeze,vi_squeeze,GE 2024,Plaid Cymru,ge2024:PC,Don't know,DK,46.1501,,,1.5393528343761682
+findoutnow-2026-12-23,Squeeze,vi_squeeze,GE 2024,Other,ge2024:OTH,Don't know,DK,69.0912,,,29.551313757871544
+findoutnow-2026-12-23,Squeeze,vi_squeeze,GE 2024,Did not vote,ge2024:WNV,Don't know,DK,84.7913,,,703.4736769805921
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Total,All,total,Conservative,CON,20.5491,,,1636.487269987098
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Gender,Male,sex:male,Conservative,CON,19.6207,,,879.5854487318934
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Gender,Female,sex:female,Conservative,CON,21.6281,,,756.9018212552058
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Age,18-29,age:18-29,Conservative,CON,7.8941,,,237.48149428532037
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Age,30-39,age:30-39,Conservative,CON,12.4665,,,277.38186821982947
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Age,40-54,age:40-54,Conservative,CON,17.9255,,,360.21756130629456
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Age,55-64,age:55-64,Conservative,CON,19.4557,,,289.30420179544257
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Age,65-74,age:65-74,Conservative,CON,30.8844,,,242.89117785345485
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Age,75+,age:75+,Conservative,CON,37.9933,,,229.21096652675675
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,East Midlands,region:east midlands,Conservative,CON,24.8578,,,95.71796846707501
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,East of England,region:east of england,Conservative,CON,24.2952,,,145.35942570881937
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,London,region:london,Conservative,CON,16.3774,,,264.1871437799667
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,North East,region:north east,Conservative,CON,16.207,,,65.93626792356436
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,North West,region:north west,Conservative,CON,14.5901,,,180.0549134392144
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,Scotland,region:scotland,Conservative,CON,11.9332,,,134.88174725543175
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,South East,region:south east,Conservative,CON,29.1892,,,240.57518943268596
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,South West,region:south west,Conservative,CON,29.6274,,,136.5244732853994
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,Wales,region:wales,Conservative,CON,20.6495,,,83.03512970462295
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,West Midlands,region:west midlands,Conservative,CON,19.6042,,,151.64026884318048
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,Yorkshire and the Humber,region:yorkshire and the humber,Conservative,CON,16.8219,,,138.57474214713804
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,GE 2024,Conservative,ge2024:CON,Conservative,CON,67.5896,,,360.5626304384481
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,GE 2024,Labour,ge2024:LAB,Conservative,CON,3.8201,,,487.20916487410835
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,GE 2024,Liberal Democrats,ge2024:LD,Conservative,CON,10.6085,,,171.65618514852486
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,GE 2024,Reform UK,ge2024:REF,Conservative,CON,5.8635,,,224.75456247773596
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,GE 2024,Green Party,ge2024:GRN,Conservative,CON,3.6046,,,101.1324907511079
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,GE 2024,SNP,ge2024:SNP,Conservative,CON,2.9319,,,33.74881625930973
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,GE 2024,Plaid Cymru,ge2024:PC,Conservative,CON,5.6139,,,11.567178445625746
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,GE 2024,Other,ge2024:OTH,Conservative,CON,12.0995,,,38.37016238714298
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,GE 2024,Did not vote,ge2024:WNV,Conservative,CON,15.7378,,,207.48607920509446
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Total,All,total,Labour,LAB,26.7676,,,1636.487269987098
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Gender,Male,sex:male,Labour,LAB,26.6678,,,879.5854487318934
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Gender,Female,sex:female,Labour,LAB,26.8836,,,756.9018212552058
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Age,18-29,age:18-29,Labour,LAB,29.8807,,,237.48149428532037
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Age,30-39,age:30-39,Labour,LAB,37.7715,,,277.38186821982947
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Age,40-54,age:40-54,Labour,LAB,30.9025,,,360.21756130629456
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Age,55-64,age:55-64,Labour,LAB,24.9082,,,289.30420179544257
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Age,65-74,age:65-74,Labour,LAB,16.9921,,,242.89117785345485
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Age,75+,age:75+,Labour,LAB,16.4332,,,229.21096652675675
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,East Midlands,region:east midlands,Labour,LAB,28.9258,,,95.71796846707501
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,East of England,region:east of england,Labour,LAB,22.861,,,145.35942570881937
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,London,region:london,Labour,LAB,32.0792,,,264.1871437799667
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,North East,region:north east,Labour,LAB,36.9521,,,65.93626792356436
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,North West,region:north west,Labour,LAB,40.8941,,,180.0549134392144
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,Scotland,region:scotland,Labour,LAB,15.3878,,,134.88174725543175
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,South East,region:south east,Labour,LAB,20.4901,,,240.57518943268596
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,South West,region:south west,Labour,LAB,17.8745,,,136.5244732853994
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,Wales,region:wales,Labour,LAB,14.9121,,,83.03512970462295
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,West Midlands,region:west midlands,Labour,LAB,28.2573,,,151.64026884318048
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,Yorkshire and the Humber,region:yorkshire and the humber,Labour,LAB,32.2575,,,138.57474214713804
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,GE 2024,Conservative,ge2024:CON,Labour,LAB,3.9786,,,360.5626304384481
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,GE 2024,Labour,ge2024:LAB,Labour,LAB,68.7247,,,487.20916487410835
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,GE 2024,Liberal Democrats,ge2024:LD,Labour,LAB,16.5671,,,171.65618514852486
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,GE 2024,Reform UK,ge2024:REF,Labour,LAB,2.593,,,224.75456247773596
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,GE 2024,Green Party,ge2024:GRN,Labour,LAB,14.011,,,101.1324907511079
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,GE 2024,SNP,ge2024:SNP,Labour,LAB,0.0,,,33.74881625930973
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,GE 2024,Plaid Cymru,ge2024:PC,Labour,LAB,0.0,,,11.567178445625746
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,GE 2024,Other,ge2024:OTH,Labour,LAB,24.0733,,,38.37016238714298
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,GE 2024,Did not vote,ge2024:WNV,Labour,LAB,15.0358,,,207.48607920509446
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Total,All,total,Liberal Democrats,LD,9.5977,,,1636.487269987098
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Gender,Male,sex:male,Liberal Democrats,LD,8.1908,,,879.5854487318934
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Gender,Female,sex:female,Liberal Democrats,LD,11.2325,,,756.9018212552058
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Age,18-29,age:18-29,Liberal Democrats,LD,10.2926,,,237.48149428532037
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Age,30-39,age:30-39,Liberal Democrats,LD,5.6229,,,277.38186821982947
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Age,40-54,age:40-54,Liberal Democrats,LD,11.2964,,,360.21756130629456
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Age,55-64,age:55-64,Liberal Democrats,LD,9.7818,,,289.30420179544257
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Age,65-74,age:65-74,Liberal Democrats,LD,9.4296,,,242.89117785345485
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Age,75+,age:75+,Liberal Democrats,LD,10.9639,,,229.21096652675675
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,East Midlands,region:east midlands,Liberal Democrats,LD,4.8353,,,95.71796846707501
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,East of England,region:east of england,Liberal Democrats,LD,14.6157,,,145.35942570881937
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,London,region:london,Liberal Democrats,LD,10.6649,,,264.1871437799667
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,North East,region:north east,Liberal Democrats,LD,9.1019,,,65.93626792356436
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,North West,region:north west,Liberal Democrats,LD,5.1108,,,180.0549134392144
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,Scotland,region:scotland,Liberal Democrats,LD,8.7716,,,134.88174725543175
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,South East,region:south east,Liberal Democrats,LD,15.4691,,,240.57518943268596
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,South West,region:south west,Liberal Democrats,LD,14.9715,,,136.5244732853994
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,Wales,region:wales,Liberal Democrats,LD,2.1645,,,83.03512970462295
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,West Midlands,region:west midlands,Liberal Democrats,LD,5.0815,,,151.64026884318048
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,Yorkshire and the Humber,region:yorkshire and the humber,Liberal Democrats,LD,6.3671,,,138.57474214713804
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,GE 2024,Conservative,ge2024:CON,Liberal Democrats,LD,2.7434,,,360.5626304384481
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,GE 2024,Labour,ge2024:LAB,Liberal Democrats,LD,5.8927,,,487.20916487410835
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,GE 2024,Liberal Democrats,ge2024:LD,Liberal Democrats,LD,56.1112,,,171.65618514852486
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,GE 2024,Reform UK,ge2024:REF,Liberal Democrats,LD,1.5438,,,224.75456247773596
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,GE 2024,Green Party,ge2024:GRN,Liberal Democrats,LD,7.9793,,,101.1324907511079
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,GE 2024,SNP,ge2024:SNP,Liberal Democrats,LD,0.0,,,33.74881625930973
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,GE 2024,Plaid Cymru,ge2024:PC,Liberal Democrats,LD,5.2965,,,11.567178445625746
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,GE 2024,Other,ge2024:OTH,Liberal Democrats,LD,4.6674,,,38.37016238714298
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,GE 2024,Did not vote,ge2024:WNV,Liberal Democrats,LD,3.9531,,,207.48607920509446
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Total,All,total,Reform UK,REF,21.6648,,,1636.487269987098
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Gender,Male,sex:male,Reform UK,REF,25.4442,,,879.5854487318934
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Gender,Female,sex:female,Reform UK,REF,17.2728,,,756.9018212552058
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Age,18-29,age:18-29,Reform UK,REF,16.369,,,237.48149428532037
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Age,30-39,age:30-39,Reform UK,REF,14.3499,,,277.38186821982947
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Age,40-54,age:40-54,Reform UK,REF,16.5989,,,360.21756130629456
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Age,55-64,age:55-64,Reform UK,REF,27.3852,,,289.30420179544257
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Age,65-74,age:65-74,Reform UK,REF,30.2044,,,242.89117785345485
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Age,75+,age:75+,Reform UK,REF,27.6955,,,229.21096652675675
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,East Midlands,region:east midlands,Reform UK,REF,22.9531,,,95.71796846707501
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,East of England,region:east of england,Reform UK,REF,21.9311,,,145.35942570881937
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,London,region:london,Reform UK,REF,18.5678,,,264.1871437799667
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,North East,region:north east,Reform UK,REF,24.4188,,,65.93626792356436
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,North West,region:north west,Reform UK,REF,23.0298,,,180.0549134392144
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,Scotland,region:scotland,Reform UK,REF,16.6324,,,134.88174725543175
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,South East,region:south east,Reform UK,REF,19.8976,,,240.57518943268596
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,South West,region:south west,Reform UK,REF,24.8173,,,136.5244732853994
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,Wales,region:wales,Reform UK,REF,15.8873,,,83.03512970462295
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,West Midlands,region:west midlands,Reform UK,REF,27.5737,,,151.64026884318048
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,Yorkshire and the Humber,region:yorkshire and the humber,Reform UK,REF,25.1717,,,138.57474214713804
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,GE 2024,Conservative,ge2024:CON,Reform UK,REF,21.3354,,,360.5626304384481
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,GE 2024,Labour,ge2024:LAB,Reform UK,REF,5.1085,,,487.20916487410835
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,GE 2024,Liberal Democrats,ge2024:LD,Reform UK,REF,4.6933,,,171.65618514852486
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,GE 2024,Reform UK,ge2024:REF,Reform UK,REF,74.7973,,,224.75456247773596
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,GE 2024,Green Party,ge2024:GRN,Reform UK,REF,0.8231,,,101.1324907511079
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,GE 2024,SNP,ge2024:SNP,Reform UK,REF,1.4378,,,33.74881625930973
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,GE 2024,Plaid Cymru,ge2024:PC,Reform UK,REF,0.0,,,11.567178445625746
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,GE 2024,Other,ge2024:OTH,Reform UK,REF,9.9277,,,38.37016238714298
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,GE 2024,Did not vote,ge2024:WNV,Reform UK,REF,34.4269,,,207.48607920509446
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Total,All,total,Green Party,GRN,10.521,,,1636.487269987098
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Gender,Male,sex:male,Green Party,GRN,8.6373,,,879.5854487318934
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Gender,Female,sex:female,Green Party,GRN,12.71,,,756.9018212552058
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Age,18-29,age:18-29,Green Party,GRN,25.1288,,,237.48149428532037
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Age,30-39,age:30-39,Green Party,GRN,18.8103,,,277.38186821982947
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Age,40-54,age:40-54,Green Party,GRN,8.5167,,,360.21756130629456
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Age,55-64,age:55-64,Green Party,GRN,5.8165,,,289.30420179544257
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Age,65-74,age:65-74,Green Party,GRN,1.9788,,,242.89117785345485
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Age,75+,age:75+,Green Party,GRN,3.4943,,,229.21096652675675
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,East Midlands,region:east midlands,Green Party,GRN,13.3307,,,95.71796846707501
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,East of England,region:east of england,Green Party,GRN,7.2906,,,145.35942570881937
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,London,region:london,Green Party,GRN,15.4355,,,264.1871437799667
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,North East,region:north east,Green Party,GRN,9.8475,,,65.93626792356436
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,North West,region:north west,Green Party,GRN,11.4589,,,180.0549134392144
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,Scotland,region:scotland,Green Party,GRN,8.631,,,134.88174725543175
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,South East,region:south east,Green Party,GRN,11.6855,,,240.57518943268596
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,South West,region:south west,Green Party,GRN,8.9567,,,136.5244732853994
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,Wales,region:wales,Green Party,GRN,3.1056,,,83.03512970462295
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,West Midlands,region:west midlands,Green Party,GRN,10.9771,,,151.64026884318048
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,Yorkshire and the Humber,region:yorkshire and the humber,Green Party,GRN,7.0044,,,138.57474214713804
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,GE 2024,Conservative,ge2024:CON,Green Party,GRN,1.1744,,,360.5626304384481
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,GE 2024,Labour,ge2024:LAB,Green Party,GRN,10.7184,,,487.20916487410835
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,GE 2024,Liberal Democrats,ge2024:LD,Green Party,GRN,8.0534,,,171.65618514852486
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,GE 2024,Reform UK,ge2024:REF,Green Party,GRN,1.6175,,,224.75456247773596
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,GE 2024,Green Party,ge2024:GRN,Green Party,GRN,67.612,,,101.1324907511079
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,GE 2024,SNP,ge2024:SNP,Green Party,GRN,9.2166,,,33.74881625930973
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,GE 2024,Plaid Cymru,ge2024:PC,Green Party,GRN,9.1704,,,11.567178445625746
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,GE 2024,Other,ge2024:OTH,Green Party,GRN,20.1028,,,38.37016238714298
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,GE 2024,Did not vote,ge2024:WNV,Green Party,GRN,8.6738,,,207.48607920509446
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Total,All,total,Scottish National Party (SNP),SNP,2.7489,,,1636.487269987098
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Gender,Male,sex:male,Scottish National Party (SNP),SNP,2.2338,,,879.5854487318934
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Gender,Female,sex:female,Scottish National Party (SNP),SNP,3.3475,,,756.9018212552058
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Age,18-29,age:18-29,Scottish National Party (SNP),SNP,1.6907,,,237.48149428532037
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Age,30-39,age:30-39,Scottish National Party (SNP),SNP,2.5048,,,277.38186821982947
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Age,40-54,age:40-54,Scottish National Party (SNP),SNP,3.6733,,,360.21756130629456
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Age,55-64,age:55-64,Scottish National Party (SNP),SNP,4.1168,,,289.30420179544257
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Age,65-74,age:65-74,Scottish National Party (SNP),SNP,2.498,,,242.89117785345485
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Age,75+,age:75+,Scottish National Party (SNP),SNP,1.2273,,,229.21096652675675
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,East Midlands,region:east midlands,Scottish National Party (SNP),SNP,0.0,,,95.71796846707501
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,East of England,region:east of england,Scottish National Party (SNP),SNP,0.6901,,,145.35942570881937
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,London,region:london,Scottish National Party (SNP),SNP,0.0,,,264.1871437799667
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,North East,region:north east,Scottish National Party (SNP),SNP,0.0,,,65.93626792356436
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,North West,region:north west,Scottish National Party (SNP),SNP,0.0,,,180.0549134392144
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,Scotland,region:scotland,Scottish National Party (SNP),SNP,32.608,,,134.88174725543175
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,South East,region:south east,Scottish National Party (SNP),SNP,0.0,,,240.57518943268596
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,South West,region:south west,Scottish National Party (SNP),SNP,0.0,,,136.5244732853994
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,Wales,region:wales,Scottish National Party (SNP),SNP,0.0,,,83.03512970462295
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,West Midlands,region:west midlands,Scottish National Party (SNP),SNP,0.0,,,151.64026884318048
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,Yorkshire and the Humber,region:yorkshire and the humber,Scottish National Party (SNP),SNP,0.0,,,138.57474214713804
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,GE 2024,Conservative,ge2024:CON,Scottish National Party (SNP),SNP,0.0,,,360.5626304384481
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,GE 2024,Labour,ge2024:LAB,Scottish National Party (SNP),SNP,1.2598,,,487.20916487410835
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,GE 2024,Liberal Democrats,ge2024:LD,Scottish National Party (SNP),SNP,1.1811,,,171.65618514852486
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,GE 2024,Reform UK,ge2024:REF,Scottish National Party (SNP),SNP,0.0,,,224.75456247773596
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,GE 2024,Green Party,ge2024:GRN,Scottish National Party (SNP),SNP,0.0,,,101.1324907511079
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,GE 2024,SNP,ge2024:SNP,Scottish National Party (SNP),SNP,82.8302,,,33.74881625930973
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,GE 2024,Plaid Cymru,ge2024:PC,Scottish National Party (SNP),SNP,0.0,,,11.567178445625746
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,GE 2024,Other,ge2024:OTH,Scottish National Party (SNP),SNP,0.0,,,38.37016238714298
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,GE 2024,Did not vote,ge2024:WNV,Scottish National Party (SNP),SNP,4.273,,,207.48607920509446
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Total,All,total,Plaid Cymru,PC,1.7243,,,1636.487269987098
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Gender,Male,sex:male,Plaid Cymru,PC,1.9919,,,879.5854487318934
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Gender,Female,sex:female,Plaid Cymru,PC,1.4132,,,756.9018212552058
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Age,18-29,age:18-29,Plaid Cymru,PC,1.4922,,,237.48149428532037
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Age,30-39,age:30-39,Plaid Cymru,PC,2.7279,,,277.38186821982947
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Age,40-54,age:40-54,Plaid Cymru,PC,1.3899,,,360.21756130629456
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Age,55-64,age:55-64,Plaid Cymru,PC,1.9025,,,289.30420179544257
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Age,65-74,age:65-74,Plaid Cymru,PC,2.1545,,,242.89117785345485
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Age,75+,age:75+,Plaid Cymru,PC,0.5948,,,229.21096652675675
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,East Midlands,region:east midlands,Plaid Cymru,PC,0.0,,,95.71796846707501
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,East of England,region:east of england,Plaid Cymru,PC,0.0,,,145.35942570881937
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,London,region:london,Plaid Cymru,PC,0.0,,,264.1871437799667
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,North East,region:north east,Plaid Cymru,PC,0.0,,,65.93626792356436
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,North West,region:north west,Plaid Cymru,PC,0.0,,,180.0549134392144
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,Scotland,region:scotland,Plaid Cymru,PC,0.0,,,134.88174725543175
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,South East,region:south east,Plaid Cymru,PC,0.0,,,240.57518943268596
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,South West,region:south west,Plaid Cymru,PC,0.0,,,136.5244732853994
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,Wales,region:wales,Plaid Cymru,PC,33.9827,,,83.03512970462295
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,West Midlands,region:west midlands,Plaid Cymru,PC,0.0,,,151.64026884318048
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,Yorkshire and the Humber,region:yorkshire and the humber,Plaid Cymru,PC,0.0,,,138.57474214713804
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,GE 2024,Conservative,ge2024:CON,Plaid Cymru,PC,0.0,,,360.5626304384481
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,GE 2024,Labour,ge2024:LAB,Plaid Cymru,PC,1.8951,,,487.20916487410835
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,GE 2024,Liberal Democrats,ge2024:LD,Plaid Cymru,PC,0.0,,,171.65618514852486
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,GE 2024,Reform UK,ge2024:REF,Plaid Cymru,PC,1.1653,,,224.75456247773596
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,GE 2024,Green Party,ge2024:GRN,Plaid Cymru,PC,3.2529,,,101.1324907511079
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,GE 2024,SNP,ge2024:SNP,Plaid Cymru,PC,0.0,,,33.74881625930973
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,GE 2024,Plaid Cymru,ge2024:PC,Plaid Cymru,PC,79.9192,,,11.567178445625746
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,GE 2024,Other,ge2024:OTH,Plaid Cymru,PC,2.4328,,,38.37016238714298
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,GE 2024,Did not vote,ge2024:WNV,Plaid Cymru,PC,1.3966,,,207.48607920509446
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Total,All,total,Other,OTH,6.4267,,,1636.487269987098
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Gender,Male,sex:male,Other,OTH,7.2136,,,879.5854487318934
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Gender,Female,sex:female,Other,OTH,5.5122,,,756.9018212552058
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Age,18-29,age:18-29,Other,OTH,7.252,,,237.48149428532037
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Age,30-39,age:30-39,Other,OTH,5.7463,,,277.38186821982947
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Age,40-54,age:40-54,Other,OTH,9.6967,,,360.21756130629456
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Age,55-64,age:55-64,Other,OTH,6.6333,,,289.30420179544257
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Age,65-74,age:65-74,Other,OTH,5.8581,,,242.89117785345485
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Age,75+,age:75+,Other,OTH,1.5978,,,229.21096652675675
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,East Midlands,region:east midlands,Other,OTH,5.0973,,,95.71796846707501
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,East of England,region:east of england,Other,OTH,8.3162,,,145.35942570881937
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,London,region:london,Other,OTH,6.8751,,,264.1871437799667
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,North East,region:north east,Other,OTH,3.4727,,,65.93626792356436
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,North West,region:north west,Other,OTH,4.9163,,,180.0549134392144
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,Scotland,region:scotland,Other,OTH,6.0359,,,134.88174725543175
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,South East,region:south east,Other,OTH,3.2685,,,240.57518943268596
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,South West,region:south west,Other,OTH,3.7526,,,136.5244732853994
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,Wales,region:wales,Other,OTH,9.2984,,,83.03512970462295
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,West Midlands,region:west midlands,Other,OTH,8.5061,,,151.64026884318048
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,Region,Yorkshire and the Humber,region:yorkshire and the humber,Other,OTH,12.3776,,,138.57474214713804
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,GE 2024,Conservative,ge2024:CON,Other,OTH,3.1786,,,360.5626304384481
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,GE 2024,Labour,ge2024:LAB,Other,OTH,2.5807,,,487.20916487410835
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,GE 2024,Liberal Democrats,ge2024:LD,Other,OTH,2.7855,,,171.65618514852486
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,GE 2024,Reform UK,ge2024:REF,Other,OTH,12.4197,,,224.75456247773596
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,GE 2024,Green Party,ge2024:GRN,Other,OTH,2.717,,,101.1324907511079
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,GE 2024,SNP,ge2024:SNP,Other,OTH,3.5836,,,33.74881625930973
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,GE 2024,Plaid Cymru,ge2024:PC,Other,OTH,0.0,,,11.567178445625746
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,GE 2024,Other,ge2024:OTH,Other,OTH,26.6964,,,38.37016238714298
+findoutnow-2026-12-23,Headline VI,vi_headline_derived,GE 2024,Did not vote,ge2024:WNV,Other,OTH,16.5032,,,207.48607920509446
